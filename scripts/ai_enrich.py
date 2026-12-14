@@ -18,6 +18,7 @@ import os
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -38,6 +39,22 @@ SYSTEM = (
 )
 
 
+class KeepPost(urllib.request.HTTPRedirectHandler):
+    """urllib đổi POST thành GET khi bị chuyển hướng (và bỏ mất nội dung hỏi).
+    Lớp này giữ nguyên POST và nội dung khi máy chủ AI chuyển sang địa chỉ khác."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        host = urllib.parse.urlsplit(newurl).hostname or ""
+        if not newurl.startswith("https://") or not (host.endswith(".github.ai") or host.endswith(".github.com")
+                                                     or host in ("github.ai", "github.com")):
+            print(f"AI chuyển hướng tới nơi lạ, bỏ qua: {host}", file=sys.stderr)
+            return None
+        return urllib.request.Request(newurl, data=req.data, method=req.get_method(),
+                                      headers=dict(req.header_items()))
+
+
+OPENER = urllib.request.build_opener(KeepPost)
+
+
 def ask(token, prompt, max_tokens, state):
     """Gọi GitHub Models. Trả về dict JSON, hoặc None nếu lỗi."""
     while state["model"] < len(MODELS):
@@ -49,17 +66,17 @@ def ask(token, prompt, max_tokens, state):
         }).encode()
         req = urllib.request.Request(URL, data=body, headers={
             "Authorization": "Bearer " + token, "Content-Type": "application/json",
-            "Accept": "application/json", "Accept-Encoding": "identity",
+            "Accept": "application/vnd.github+json", "Accept-Encoding": "identity",
             "User-Agent": "ban-tin-bot", "X-GitHub-Api-Version": "2022-11-28"})
         state["calls"] += 1
         raw = b""
         try:
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with OPENER.open(req, timeout=90) as r:
                 raw = r.read()
                 if r.headers.get("Content-Encoding") == "gzip":
                     import gzip
                     raw = gzip.decompress(raw)
-                info = f"{r.status} {r.headers.get('Content-Type')}"
+                info = f"{r.status} {r.headers.get('Content-Type')} {r.geturl().split('?')[0]}"
             out = json.loads(raw.decode("utf-8"))
             text = out["choices"][0]["message"]["content"] or ""
             res = json.loads(text[text.index("{"):text.rindex("}") + 1])
