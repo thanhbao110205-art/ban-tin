@@ -57,13 +57,14 @@ def send(token, body, state):
 
 
 def ask(token, prompt, max_tokens, state):
-    """Gọi GitHub Models. Trả về dict JSON, hoặc None nếu lỗi."""
+    """Gọi mẫu AI (Gemini). Trả về dict JSON, hoặc None nếu lỗi."""
     while state["model"] < len(MODELS):
         body = json.dumps({
             "model": MODELS[state["model"]],
             "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}],
-            "temperature": 0.3, "max_tokens": max_tokens,
+            "temperature": 0.3, "max_tokens": max_tokens * 4,   # Gemini "nghĩ" trước khi viết, phần nghĩ cũng tính vào đây
             **({} if state.get("nofmt") else {"response_format": {"type": "json_object"}}),
+            **({} if state.get("nothink") else {"reasoning_effort": "low"}),
         }).encode()
         state["calls"] += 1
         try:
@@ -73,6 +74,9 @@ def ask(token, prompt, max_tokens, state):
         detail = raw[:300].decode("utf-8", "replace")
         if code == "400" and "response_format" in detail and not state.get("nofmt"):
             state["nofmt"] = True                # dịch vụ không nhận kiểu trả JSON: hỏi lại không kèm
+            continue
+        if code == "400" and "reasoning" in detail.lower() and not state.get("nothink"):
+            state["nothink"] = True              # mẫu không nhận mức suy nghĩ: hỏi lại không kèm
             continue
         if code != "200":
             print(f"AI lỗi {code} với {MODELS[state['model']]}: {detail}", file=sys.stderr)
