@@ -49,13 +49,22 @@ def ask(token, prompt, max_tokens, state):
         }).encode()
         req = urllib.request.Request(URL, data=body, headers={
             "Authorization": "Bearer " + token, "Content-Type": "application/json",
-            "Accept": "application/json"})
+            "Accept": "application/json", "Accept-Encoding": "identity",
+            "User-Agent": "ban-tin-bot", "X-GitHub-Api-Version": "2022-11-28"})
         state["calls"] += 1
+        raw = b""
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
-                out = json.loads(r.read())
-            text = out["choices"][0]["message"]["content"]
-            return json.loads(text[text.index("{"):text.rindex("}") + 1])
+                raw = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    import gzip
+                    raw = gzip.decompress(raw)
+                info = f"{r.status} {r.headers.get('Content-Type')}"
+            out = json.loads(raw.decode("utf-8"))
+            text = out["choices"][0]["message"]["content"] or ""
+            res = json.loads(text[text.index("{"):text.rindex("}") + 1])
+            state["bad"] = 0
+            return res
         except urllib.error.HTTPError as e:
             detail = e.read()[:300].decode("utf-8", "replace")
             print(f"AI lỗi {e.code} với {MODELS[state['model']]}: {detail}", file=sys.stderr)
@@ -68,7 +77,10 @@ def ask(token, prompt, max_tokens, state):
                 time.sleep(30)
             return None
         except Exception as e:  # mạng chập chờn, JSON hỏng...
-            print(f"AI lỗi: {type(e).__name__}: {e}", file=sys.stderr)
+            print(f"AI lỗi: {type(e).__name__}: {e} | {locals().get('info', '')} | {raw[:300]!r}", file=sys.stderr)
+            state["bad"] = state.get("bad", 0) + 1
+            if state["bad"] >= 3:                # lỗi liên tục: dừng để khỏi phí lượt miễn phí
+                state["stop"] = True
             return None
     state["stop"] = True
     return None
