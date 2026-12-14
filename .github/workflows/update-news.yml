@@ -1,13 +1,14 @@
 # Tự lấy tin 3 lần mỗi ngày và cập nhật news.json.
 # GitHub chạy theo giờ UTC, giờ Việt Nam = UTC + 7.
-# GitHub có thể chạy trễ vài phút đến khoảng nửa tiếng vào giờ cao điểm.
+# GitHub hay bỏ qua lịch chạy đúng phút 00 vì lúc đó quá đông, nên hẹn lệch sang phút 37,
+# sớm hơn giờ mong muốn một chút để tin kịp có trước 5:00, 10:00 và 19:00.
 name: Cập nhật tin 3 lần mỗi ngày
 
 on:
   schedule:
-    - cron: "0 22 * * *"    # 22:00 UTC = 5:00 sáng giờ Việt Nam
-    - cron: "0 3 * * *"     # 03:00 UTC = 10:00 sáng giờ Việt Nam
-    - cron: "0 12 * * *"    # 12:00 UTC = 19:00 tối giờ Việt Nam
+    - cron: "37 21 * * *"   # 21:37 UTC = 4:37 sáng giờ Việt Nam
+    - cron: "37 2 * * *"    # 02:37 UTC = 9:37 sáng giờ Việt Nam
+    - cron: "37 11 * * *"   # 11:37 UTC = 18:37 tối giờ Việt Nam
   workflow_dispatch:         # cho phép bấm chạy tay trong tab Actions
 
 permissions:
