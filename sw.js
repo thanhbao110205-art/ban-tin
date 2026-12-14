@@ -1,7 +1,7 @@
 // Service worker: lets the page open offline and be installed as an app.
 // Everything is fetched fresh first when online; the last saved copy is used
 // when there is no network.
-const CACHE = 'ban-tin-v3';
+const CACHE = 'ban-tin-v4';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
