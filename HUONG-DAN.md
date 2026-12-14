@@ -5,7 +5,13 @@ Thư mục này là bản trang web chạy độc lập, không cần Claude. Kh
 - hiện ảnh thật của bài báo (trong Claude ảnh bị chặn nên chỉ có hình minh họa),
 - cài được lên màn hình điện thoại như một ứng dụng, mở được cả khi mất mạng.
 
-Phần AI chạy ngay trên GitHub, miễn phí: mỗi lần lấy tin, script `ai_enrich.py` nhờ GitHub Models (AI miễn phí của GitHub, dùng sẵn quyền của kho, không cần khóa) viết tóm tắt 2 câu cho từng tin, dịch tiêu đề và đoạn mở đầu tin tiếng Anh, chọn 3 từ vựng đáng học, và viết "5 ý chính hôm nay". Kết quả lưu trong `ai_cache.json` nên mỗi lần chỉ hỏi AI về tin mới. Lượt miễn phí có giới hạn mỗi ngày; nếu hết lượt, tin vẫn hiện bình thường, chỉ thiếu phần tóm tắt cho tới lần chạy sau.
+Phần AI chạy ngay trên GitHub khi lấy tin: script `ai_enrich.py` nhờ AI của Google (Gemini API) viết tóm tắt 2 câu cho từng tin, dịch tiêu đề và đoạn mở đầu tin tiếng Anh, chọn 3 từ vựng đáng học, và viết "5 ý chính hôm nay". Phần này cần một khóa Gemini API:
+
+1. Vào Google AI Studio, đăng nhập Google, tạo API key.
+2. Vào kho trên GitHub: **Settings → Secrets and variables → Actions → New repository secret**, tên `GEMINI_API_KEY`, dán khóa vào, bấm Add secret.
+3. Vào tab **Actions**, chạy tay "Cập nhật tin 3 lần mỗi ngày" để thử.
+
+Chưa có khóa thì trang vẫn chạy bình thường, chỉ thiếu phần tóm tắt. Kết quả AI lưu trong `ai_cache.json` nên mỗi lần chỉ hỏi về tin mới. (GitHub Models từng miễn phí nhưng GitHub đã ngừng hẳn từ 30/7/2026.)
 
 ## Các tệp trong thư mục
 
@@ -14,7 +20,7 @@ Phần AI chạy ngay trên GitHub, miễn phí: mỗi lần lấy tin, script `
 | `index.html` | Trang chính: giao diện, lọc, lướt tin |
 | `news.json` | Danh sách tin. Script tự ghi lại tệp này |
 | `scripts/fetch_news.py` | Script Python đọc RSS các báo, gộp tin trùng, ghi ra `news.json`. Sửa danh sách báo ở đầu tệp (`FEEDS`) |
-| `scripts/ai_enrich.py` | Thêm tóm tắt, bản dịch, từ vựng và 5 ý chính bằng AI miễn phí của GitHub |
+| `scripts/ai_enrich.py` | Thêm tóm tắt, bản dịch, từ vựng và 5 ý chính bằng Gemini API (cần khóa) |
 | `ai_cache.json` | Phần AI đã làm, để lần sau không làm lại |
 | `.github/workflows/update-news.yml` | Lịch cho GitHub tự chạy script mỗi sáng |
 | `manifest.webmanifest`, `sw.js`, `icon*.png`, `icon.svg` | Để cài lên màn hình điện thoại (PWA) |

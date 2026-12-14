@@ -2,12 +2,15 @@
 """Thêm phần AI cho news.json: tóm tắt tiếng Việt, dịch tiêu đề và đoạn mở đầu
 tiếng Anh, từ vựng tiếng Anh, và 5 ý chính của cả bản tin.
 
-Chạy trong GitHub Actions, dùng GitHub Models miễn phí bằng GITHUB_TOKEN của
-chính kho (workflow cần quyền "models: read"). Không cần khóa API riêng.
+Dùng AI của Google (Gemini API) qua địa chỉ kiểu OpenAI. Cần một khóa API lưu
+trong kho: Settings > Secrets and variables > Actions > New repository secret,
+tên GEMINI_API_KEY. Chưa có khóa thì script bỏ qua phần AI, trang vẫn chạy.
+(GitHub Models từng miễn phí nhưng GitHub đã ngừng hẳn từ 30/7/2026.)
+
+Đổi sang dịch vụ AI khác cùng kiểu OpenAI: đặt AI_URL, AI_KEY, AI_MODEL.
 
 Kết quả của từng tin được lưu trong ai_cache.json, nên mỗi lần chạy chỉ hỏi AI
-về tin mới. Nếu AI lỗi hoặc hết lượt trong ngày, script vẫn kết thúc bình
-thường và trang dùng phần đã có.
+về tin mới. Nếu AI lỗi hoặc hết lượt, script vẫn kết thúc bình thường.
 
 Chạy thử trên máy (không gọi AI, chỉ gắn phần đã lưu):
     python3 scripts/ai_enrich.py --offline
@@ -24,10 +27,12 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-URL = "https://models.github.ai/inference/chat/completions"
-MODELS = ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]   # thử lần lượt
-MAX_CALLS = 24          # số lần gọi AI tối đa mỗi lần chạy (giới hạn miễn phí: 150 lần mỗi ngày)
-PAUSE = 4.5             # giây nghỉ giữa hai lần gọi (giới hạn: 15 lần mỗi phút)
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+URL = os.environ.get("AI_URL") or GEMINI_URL
+KEY = os.environ.get("AI_KEY") or os.environ.get("GEMINI_API_KEY") or ""
+MODELS = [m for m in [os.environ.get("AI_MODEL"), "gemini-3.8-flash"] if m]   # thử lần lượt
+MAX_CALLS = 24          # số lần gọi AI tối đa mỗi lần chạy (3 lần mỗi ngày: tối đa 72 lần)
+PAUSE = 6               # giây nghỉ giữa hai lần gọi, để không vượt giới hạn mỗi phút
 EN_BATCH, VI_BATCH = 5, 10
 VN_TZ = timezone(timedelta(hours=7))
 
@@ -39,65 +44,16 @@ SYSTEM = (
 )
 
 
-class KeepPost(urllib.request.HTTPRedirectHandler):
-    """urllib đổi POST thành GET khi bị chuyển hướng (và bỏ mất nội dung hỏi).
-    Lớp này giữ nguyên POST và nội dung khi máy chủ AI chuyển sang địa chỉ khác."""
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        host = urllib.parse.urlsplit(newurl).hostname or ""
-        if not newurl.startswith("https://") or not (host.endswith(".github.ai") or host.endswith(".github.com")
-                                                     or host in ("github.ai", "github.com")):
-            print(f"AI chuyển hướng tới nơi lạ, bỏ qua: {host}", file=sys.stderr)
-            return None
-        return urllib.request.Request(newurl, data=req.data, method=req.get_method(),
-                                      headers=dict(req.header_items()))
-
-
-OPENER = urllib.request.build_opener(KeepPost)
-
-
-def post_with_curl(token, body):
-    """Gọi AI bằng curl (cách GitHub hướng dẫn). Khóa được ghi vào tệp tạm chỉ
-    mình tiến trình này đọc được, không hiện trên dòng lệnh."""
-    import subprocess, tempfile
-    with tempfile.NamedTemporaryFile("w", delete=False) as h:
-        os.chmod(h.name, 0o600)
-        h.write("Authorization: Bearer " + token + "\n")
-    try:
-        r = subprocess.run(["curl", "-sS", "-L", "--max-time", "90", "-X", "POST", URL,
-                            "-H", "@" + h.name,
-                            "-H", "Accept: application/vnd.github+json",
-                            "-H", "X-GitHub-Api-Version: 2022-11-28",
-                            "-H", "Content-Type: application/json",
-                            "--data-binary", "@-", "-w", "\n%{http_code}"],
-                           input=body, capture_output=True, timeout=120)
-    finally:
-        os.unlink(h.name)
-    out, _, code = r.stdout.rpartition(b"\n")
-    return code.decode().strip(), out
-
-
 def send(token, body, state):
-    """Gửi một yêu cầu. Trả về (mã HTTP, nội dung). Thử urllib trước; nếu máy chủ
-    không trả JSON thì chuyển hẳn sang curl cho các lần sau."""
-    if not state.get("curl"):
-        req = urllib.request.Request(URL, data=body, headers={
-            "Authorization": "Bearer " + token, "Content-Type": "application/json",
-            "Accept": "application/vnd.github+json", "Accept-Encoding": "identity",
-            "User-Agent": "ban-tin-bot", "X-GitHub-Api-Version": "2022-11-28"})
-        try:
-            with OPENER.open(req, timeout=90) as r:
-                code, raw = str(r.status), r.read()
-        except urllib.error.HTTPError as e:
-            code, raw = str(e.code), e.read()
-        if raw.lstrip().startswith(b"{") or state.get("curl") is False:
-            return code, raw
-        print(f"AI: urllib nhận {code} {raw[:60]!r}, chuyển sang curl", file=sys.stderr)
-    code, raw = post_with_curl(token, body)
-    if raw.lstrip().startswith(b"{"):
-        state["curl"] = True
-    elif state.get("curl") is None:
-        state["curl"] = False
-    return code, raw
+    """Gửi một yêu cầu. Trả về (mã HTTP, nội dung)."""
+    req = urllib.request.Request(URL, data=body, headers={
+        "Authorization": "Bearer " + token, "Content-Type": "application/json",
+        "Accept": "application/json", "User-Agent": "ban-tin-bot"})
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            return str(r.status), r.read()
+    except urllib.error.HTTPError as e:
+        return str(e.code), e.read()
 
 
 def ask(token, prompt, max_tokens, state):
@@ -107,7 +63,7 @@ def ask(token, prompt, max_tokens, state):
             "model": MODELS[state["model"]],
             "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}],
             "temperature": 0.3, "max_tokens": max_tokens,
-            "response_format": {"type": "json_object"},
+            **({} if state.get("nofmt") else {"response_format": {"type": "json_object"}}),
         }).encode()
         state["calls"] += 1
         try:
@@ -115,13 +71,17 @@ def ask(token, prompt, max_tokens, state):
         except Exception as e:
             code, raw = "000", repr(e).encode()
         detail = raw[:300].decode("utf-8", "replace")
+        if code == "400" and "response_format" in detail and not state.get("nofmt"):
+            state["nofmt"] = True                # dịch vụ không nhận kiểu trả JSON: hỏi lại không kèm
+            continue
         if code != "200":
             print(f"AI lỗi {code} với {MODELS[state['model']]}: {detail}", file=sys.stderr)
-            if code in ("400", "404", "422") or (code == "429" and "day" in detail.lower()):
+            if code in ("404", "422") or (code == "400" and "model" in detail.lower()) \
+                    or (code == "429" and "day" in detail.lower()):
                 state["model"] += 1          # mẫu này không dùng được hoặc hết lượt ngày: thử mẫu sau
                 continue
             if code in ("401", "403"):
-                state["stop"] = True         # kho chưa được dùng GitHub Models
+                state["stop"] = True         # khóa sai hoặc chưa được phép
             elif code == "429":
                 time.sleep(30)
             bad(state)
@@ -223,10 +183,10 @@ def main():
     links = {it["link"] for it in news["items"]}
     cache = {k: v for k, v in cache.items() if k in links or k == "_digest"}
 
-    token = os.environ.get("GITHUB_TOKEN", "")
+    token = KEY
     state = {"model": 0, "calls": 0, "stop": args.offline or not token}
     if not token and not args.offline:
-        print("Không có GITHUB_TOKEN, bỏ qua phần AI.", file=sys.stderr)
+        print("Chưa có khóa AI (GEMINI_API_KEY), bỏ qua phần AI.", file=sys.stderr)
 
     todo = [it for it in news["items"] if it["link"] not in cache]
     batches = []

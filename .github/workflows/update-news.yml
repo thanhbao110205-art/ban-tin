@@ -13,7 +13,6 @@ on:
 permissions:
   contents: write
   pages: write   # để nhờ GitHub dựng lại trang sau khi có tin mới
-  models: read   # để dùng AI miễn phí của GitHub (GitHub Models) tóm tắt và dịch tin
 
 concurrency:
   group: update-news   # không cho hai lần chạy chồng lên nhau
@@ -29,9 +28,10 @@ jobs:
           python-version: "3.12"
       - name: Lấy tin
         run: python3 scripts/fetch_news.py
-      - name: AI tóm tắt, dịch và chọn từ vựng (miễn phí, bằng GitHub Models)
+      - name: AI tóm tắt, dịch và chọn từ vựng (cần khóa GEMINI_API_KEY trong Secrets)
         env:
-          GITHUB_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
         run: python3 scripts/ai_enrich.py || echo "Phần AI lỗi, trang vẫn dùng tin chưa tóm tắt"
       - name: Lưu news.json nếu có tin mới
         run: |
