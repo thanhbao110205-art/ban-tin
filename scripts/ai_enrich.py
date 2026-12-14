@@ -55,6 +55,51 @@ class KeepPost(urllib.request.HTTPRedirectHandler):
 OPENER = urllib.request.build_opener(KeepPost)
 
 
+def post_with_curl(token, body):
+    """Gọi AI bằng curl (cách GitHub hướng dẫn). Khóa được ghi vào tệp tạm chỉ
+    mình tiến trình này đọc được, không hiện trên dòng lệnh."""
+    import subprocess, tempfile
+    with tempfile.NamedTemporaryFile("w", delete=False) as h:
+        os.chmod(h.name, 0o600)
+        h.write("Authorization: Bearer " + token + "\n")
+    try:
+        r = subprocess.run(["curl", "-sS", "-L", "--max-time", "90", "-X", "POST", URL,
+                            "-H", "@" + h.name,
+                            "-H", "Accept: application/vnd.github+json",
+                            "-H", "X-GitHub-Api-Version: 2022-11-28",
+                            "-H", "Content-Type: application/json",
+                            "--data-binary", "@-", "-w", "\n%{http_code}"],
+                           input=body, capture_output=True, timeout=120)
+    finally:
+        os.unlink(h.name)
+    out, _, code = r.stdout.rpartition(b"\n")
+    return code.decode().strip(), out
+
+
+def send(token, body, state):
+    """Gửi một yêu cầu. Trả về (mã HTTP, nội dung). Thử urllib trước; nếu máy chủ
+    không trả JSON thì chuyển hẳn sang curl cho các lần sau."""
+    if not state.get("curl"):
+        req = urllib.request.Request(URL, data=body, headers={
+            "Authorization": "Bearer " + token, "Content-Type": "application/json",
+            "Accept": "application/vnd.github+json", "Accept-Encoding": "identity",
+            "User-Agent": "ban-tin-bot", "X-GitHub-Api-Version": "2022-11-28"})
+        try:
+            with OPENER.open(req, timeout=90) as r:
+                code, raw = str(r.status), r.read()
+        except urllib.error.HTTPError as e:
+            code, raw = str(e.code), e.read()
+        if raw.lstrip().startswith(b"{") or state.get("curl") is False:
+            return code, raw
+        print(f"AI: urllib nhận {code} {raw[:60]!r}, chuyển sang curl", file=sys.stderr)
+    code, raw = post_with_curl(token, body)
+    if raw.lstrip().startswith(b"{"):
+        state["curl"] = True
+    elif state.get("curl") is None:
+        state["curl"] = False
+    return code, raw
+
+
 def ask(token, prompt, max_tokens, state):
     """Gọi GitHub Models. Trả về dict JSON, hoặc None nếu lỗi."""
     while state["model"] < len(MODELS):
@@ -64,43 +109,41 @@ def ask(token, prompt, max_tokens, state):
             "temperature": 0.3, "max_tokens": max_tokens,
             "response_format": {"type": "json_object"},
         }).encode()
-        req = urllib.request.Request(URL, data=body, headers={
-            "Authorization": "Bearer " + token, "Content-Type": "application/json",
-            "Accept": "application/vnd.github+json", "Accept-Encoding": "identity",
-            "User-Agent": "ban-tin-bot", "X-GitHub-Api-Version": "2022-11-28"})
         state["calls"] += 1
-        raw = b""
         try:
-            with OPENER.open(req, timeout=90) as r:
-                raw = r.read()
-                if r.headers.get("Content-Encoding") == "gzip":
-                    import gzip
-                    raw = gzip.decompress(raw)
-                info = f"{r.status} {r.headers.get('Content-Type')} {r.geturl().split('?')[0]}"
+            code, raw = send(token, body, state)
+        except Exception as e:
+            code, raw = "000", repr(e).encode()
+        detail = raw[:300].decode("utf-8", "replace")
+        if code != "200":
+            print(f"AI lỗi {code} với {MODELS[state['model']]}: {detail}", file=sys.stderr)
+            if code in ("400", "404", "422") or (code == "429" and "day" in detail.lower()):
+                state["model"] += 1          # mẫu này không dùng được hoặc hết lượt ngày: thử mẫu sau
+                continue
+            if code in ("401", "403"):
+                state["stop"] = True         # kho chưa được dùng GitHub Models
+            elif code == "429":
+                time.sleep(30)
+            bad(state)
+            return None
+        try:
             out = json.loads(raw.decode("utf-8"))
             text = out["choices"][0]["message"]["content"] or ""
             res = json.loads(text[text.index("{"):text.rindex("}") + 1])
             state["bad"] = 0
             return res
-        except urllib.error.HTTPError as e:
-            detail = e.read()[:300].decode("utf-8", "replace")
-            print(f"AI lỗi {e.code} với {MODELS[state['model']]}: {detail}", file=sys.stderr)
-            if e.code in (400, 404, 422) or (e.code == 429 and "day" in detail.lower()):
-                state["model"] += 1          # mẫu này không dùng được hoặc hết lượt ngày: thử mẫu sau
-                continue
-            if e.code in (401, 403):
-                state["stop"] = True         # kho chưa được dùng GitHub Models
-            elif e.code == 429:
-                time.sleep(30)
-            return None
-        except Exception as e:  # mạng chập chờn, JSON hỏng...
-            print(f"AI lỗi: {type(e).__name__}: {e} | {locals().get('info', '')} | {raw[:300]!r}", file=sys.stderr)
-            state["bad"] = state.get("bad", 0) + 1
-            if state["bad"] >= 3:                # lỗi liên tục: dừng để khỏi phí lượt miễn phí
-                state["stop"] = True
+        except Exception as e:  # JSON hỏng, AI trả lời thiếu...
+            print(f"AI lỗi: {type(e).__name__}: {e} | {detail!r}", file=sys.stderr)
+            bad(state)
             return None
     state["stop"] = True
     return None
+
+
+def bad(state):
+    state["bad"] = state.get("bad", 0) + 1
+    if state["bad"] >= 3:                        # lỗi liên tục: dừng để khỏi phí lượt miễn phí
+        state["stop"] = True
 
 
 def text(v, n):
