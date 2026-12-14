@@ -30,7 +30,10 @@ ROOT = Path(__file__).resolve().parent.parent
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 URL = os.environ.get("AI_URL") or GEMINI_URL
 KEY = os.environ.get("AI_KEY") or os.environ.get("GEMINI_API_KEY") or ""
-MODELS = [m for m in [os.environ.get("AI_MODEL"), "gemini-3.8-flash"] if m]   # thử lần lượt
+# Gói miễn phí giới hạn số lần gọi mỗi ngày cho TỪNG mẫu (gemini-3.8-flash chỉ khoảng 20 lần/ngày),
+# nên dùng mẫu Lite trước rồi chuyển dần sang mẫu khác khi hết lượt.
+MODELS = list(dict.fromkeys(m for m in [os.environ.get("AI_MODEL"), "gemini-3.5-flash-lite", "gemini-3.8-flash",
+                                         "gemini-3.1-flash-lite", "gemini-3.6-flash"] if m))
 MAX_CALLS = 24          # số lần gọi AI tối đa mỗi lần chạy (3 lần mỗi ngày: tối đa 72 lần)
 PAUSE = 6               # giây nghỉ giữa hai lần gọi, để không vượt giới hạn mỗi phút
 EN_BATCH, VI_BATCH = 5, 10
@@ -71,7 +74,8 @@ def ask(token, prompt, max_tokens, state):
             code, raw = send(token, body, state)
         except Exception as e:
             code, raw = "000", repr(e).encode()
-        detail = raw[:300].decode("utf-8", "replace")
+        full = raw[:4000].decode("utf-8", "replace")
+        detail = full[:300]
         if code == "400" and "response_format" in detail and not state.get("nofmt"):
             state["nofmt"] = True                # dịch vụ không nhận kiểu trả JSON: hỏi lại không kèm
             continue
@@ -80,14 +84,22 @@ def ask(token, prompt, max_tokens, state):
             continue
         if code != "200":
             print(f"AI lỗi {code} với {MODELS[state['model']]}: {detail}", file=sys.stderr)
-            if code in ("404", "422") or (code == "400" and "model" in detail.lower()) \
-                    or (code == "429" and "day" in detail.lower()):
-                state["model"] += 1          # mẫu này không dùng được hoặc hết lượt ngày: thử mẫu sau
+            if code == "429" and "minute" in full.lower() and not state.get("waited"):
+                state["waited"] = True       # vượt giới hạn mỗi phút: nghỉ 1 phút rồi hỏi lại
+                time.sleep(65)
+                continue
+            if code == "503" and not state.get("busy"):
+                state["busy"] = True         # máy chủ đang quá tải: nghỉ chút rồi hỏi lại một lần
+                time.sleep(20)
+                continue
+            if code in ("404", "422", "429", "503") or (code == "400" and "model" in detail.lower()):
+                state["model"] += 1          # mẫu này không dùng được, hết lượt hoặc quá tải: thử mẫu sau
+                state["waited"] = state["busy"] = False
+                if state["model"] < len(MODELS):
+                    print(f"Chuyển sang {MODELS[state['model']]}", file=sys.stderr)
                 continue
             if code in ("401", "403"):
                 state["stop"] = True         # khóa sai hoặc chưa được phép
-            elif code == "429":
-                time.sleep(30)
             bad(state)
             return None
         try:
@@ -95,6 +107,7 @@ def ask(token, prompt, max_tokens, state):
             text = out["choices"][0]["message"]["content"] or ""
             res = json.loads(text[text.index("{"):text.rindex("}") + 1])
             state["bad"] = 0
+            state["waited"] = state["busy"] = False
             return res
         except Exception as e:  # JSON hỏng, AI trả lời thiếu...
             print(f"AI lỗi: {type(e).__name__}: {e} | {detail!r}", file=sys.stderr)
@@ -199,9 +212,20 @@ def main():
         batches += [group[i:i + size] for i in range(0, len(group), size)]
     batches.sort(key=lambda b: b[0]["date"], reverse=True)   # tin mới làm trước
 
+    old = cache.get("_digest") or {}
+    if not state["stop"] and todo:      # có tin mới: viết lại 5 ý chính trước, để chắc chắn có
+        for it in news["items"]:
+            e = cache.get(it["link"])
+            if e and e.get("tvi"):
+                it["tvi"] = e["tvi"]
+        pts = make_digest(token, news["items"], state)
+        if pts:
+            old = {"points": pts, "at": datetime.now(VN_TZ).replace(microsecond=0).isoformat()}
+            cache["_digest"] = old
+
     done = 0
     for b in batches:
-        if state["stop"] or state["calls"] >= MAX_CALLS - 1:
+        if state["stop"] or state["calls"] >= MAX_CALLS:
             break
         if state["calls"]:
             time.sleep(PAUSE)
@@ -214,13 +238,6 @@ def main():
             if e and e.get(k):
                 it[k] = e[k]
 
-    old = cache.get("_digest") or {}
-    if not state["stop"] and (done or not old.get("points")):
-        time.sleep(PAUSE if state["calls"] else 0)
-        pts = make_digest(token, news["items"], state)
-        if pts:
-            old = {"points": pts, "at": datetime.now(VN_TZ).replace(microsecond=0).isoformat()}
-            cache["_digest"] = old
     if old.get("points"):
         news["digest"] = old
     else:
