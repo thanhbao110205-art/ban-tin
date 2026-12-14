@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-14T13:29:29+07:00",
+"updated": "2026-12-14T13:31:30+07:00",
 "items": [
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Cuối năm sôi động, Pinetree tung Margin T+ lãi 0% cho nhà đầu tư",
+"link": "https://cafef.vn/cuoi-nam-soi-dong-pinetree-tung-margin-t-lai-0-cho-nha-dau-tu-188261214102244287.chn",
+"date": "2026-12-14T13:30:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/photo1796902231719-1796902234327637838663-1797218566498106533519.png",
+"desc": "Thị trường cuối năm nhiều nhịp biến động ngắn, Pinetree tung Margin T+ miễn lãi 3 ngày đầu, không giới hạn hạn mức cho toàn bộ khách hàng, đồng thời cuộc thi \"Đua Top Giao Dịch\" bước vào hai tuần nước rút."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Tin cực vui: \"Đại gia\" bán lẻ phát miễn phí 100.000 nồi cơm điện và 1 triệu kg gạo trên cả nước",
+"link": "https://cafef.vn/tin-cuc-vui-dai-gia-ban-le-phat-mien-phi-100000-noi-com-dien-va-1-trieu-kg-gao-tren-ca-nuoc-188261214132727815.chn",
+"date": "2026-12-14T13:27:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/14/avatar1797229626007-1797229626496838575881.jpg",
+"desc": "Chương trình dự kiến trao quà tới 100.000 hộ gia đình có hoàn cảnh khó khăn tại 30 tỉnh, thành phố trước thềm Tết Nguyên đán 2027."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ",
+"link": "https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html",
+"date": "2026-12-14T12:52:02+07:00",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/2024-03-19T230332Z-1447834591-3249-1711-1797227522.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PDCoOahJU2GKbwgu7hONjw",
+"desc": "Vietnam Airlines ký hợp đồng thuê 19 chiếc 737-8 hơn 3 tỷ USD và thỏa thuận hợp tác về động cơ, còn Sun PhuQuoc Airways mua tối đa 20 máy bay Boeing 777X."
+},
 {
 "lang": "vi",
 "topic": "econ",
@@ -8,7 +38,7 @@
 "title": "Cách El Nino biến sa mạc khô cằn nhất hành tinh thành biển hoa",
 "link": "https://vnexpress.net/cach-el-nino-bien-sa-mac-kho-can-nhat-hanh-tinh-thanh-bien-hoa-5155775.html",
 "date": "2026-12-14T12:34:56+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/atacamadesert-cistanthe-pho-17-8836-4178-1797214831.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fcwlykMu0vUo91pyuDXuGQ",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/atacamadesert-cistanthe-pho-17-8836-4178-1797214831.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fcwlykMu0vUo91pyuDXuGQ",
 "desc": "Lượng mưa bất thường tại sa mạc Atacama (Chile) đánh thức những hạt giống ngủ đông, biến vùng đất khô cằn nhất hành tinh thành biển hoa rực rỡ."
 },
 {
@@ -18,7 +48,7 @@
 "title": "T&T và đối tác Mỹ hợp tác sản xuất biocarbon tại Việt Nam",
 "link": "https://vnexpress.net/t-t-va-doi-tac-my-hop-tac-san-xuat-biocarbon-tai-viet-nam-5155926.html",
 "date": "2026-12-14T12:30:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/a-nh-1797224323-1841-1797224414.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=slF_0YV8gyzoqaWFwgCGEA",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/a-nh-1797224323-1841-1797224414.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=slF_0YV8gyzoqaWFwgCGEA",
 "desc": "T&T và hai đối tác Mỹ dự kiến phát triển nhà máy sản xuất biocarbon và khí tổng hợp giàu hydro từ nguyên liệu gỗ rừng trồng và phụ phẩm nông nghiệp.",
 "also": [
 {
@@ -32,21 +62,11 @@
 "lang": "vi",
 "topic": "tech",
 "src": "VnExpress Số hóa",
-"title": "Việt Nam - Mỹ trao văn kiện hợp tác về an toàn bức xạ hạt nhân",
-"link": "https://vnexpress.net/viet-nam-my-trao-van-kien-hop-tac-ve-an-toan-buc-xa-hat-nhan-5155902.html",
-"date": "2026-12-14T12:28:08+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/179721765665819402930893501927-6710-4426-1797221970.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=x1qkcIgWYx1kfixSqoxVvQ",
-"desc": "Việt Nam và các đối tác Mỹ trao ba văn kiện hợp tác về an toàn và bức xạ hạt nhân giúp nâng cao năng lực thẩm định, cấp phép, thanh tra và giám sát trong lĩnh vực này."
-},
-{
-"lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
 "title": "Facebook, Instagram, Messenger đồng loạt gặp lỗi",
 "link": "https://vnexpress.net/facebook-instagram-messenger-dong-loat-gap-loi-5155916.html",
 "date": "2026-12-14T12:11:34+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/dsc03959-jpg-1797224660-4033-1797224732.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-f0FpAo1ghK7e-82Na4V2w",
-"desc": "Người dùng Facebook, Instagram, Messenger và WhatsApp phản ánh truy cập dịch vụ chập chờn, trên cả ứng dụng di động và web."
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/14/dsc03959-jpg-1797224660-4033-1797224732.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-f0FpAo1ghK7e-82Na4V2w",
+"desc": "Người dùng Facebook, Instagram, Messenger và WhatsApp phản ánh truy cập dịch vụ chập chờn, chủ yếu trên ứng dụng di động."
 },
 {
 "lang": "vi",
@@ -65,7 +85,7 @@
 "title": "Thứ hạng giải ngân đầu tư công 2026 của bộ, ngành",
 "link": "https://vnexpress.net/thu-hang-giai-ngan-dau-tu-cong-2026-cua-bo-nganh-5155896.html",
 "date": "2026-12-14T12:10:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/wm1-final2-giainganbonganh-1797225487.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=atapE2AXBrpfFRLDqd3gDw",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/wm1-final2-giainganbonganh-1797225487.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=atapE2AXBrpfFRLDqd3gDw",
 "desc": "Tính đến 3/12, 20 bộ, cơ quan trung ương giải ngân gần 120.000 tỷ đồng, đạt 75,2% kế hoạch Thủ tướng giao, thấp hơn nhiều mức bình quân chung cả nước."
 },
 {
@@ -115,7 +135,7 @@
 "title": "Đề nghị FedEx phát triển đầu mối hàng hóa tại Long Thành, Gia Bình",
 "link": "https://vnexpress.net/de-nghi-fedex-phat-trien-dau-moi-hang-hoa-tai-long-thanh-gia-binh-5155816.html",
 "date": "2026-12-14T11:50:01+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/wm30-wm30-vnapotaltongbithuchutichn-1211-7150-1797219735.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=r79ONFmaE_jhXQ8VNA4J2w",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/wm30-wm30-vnapotaltongbithuchutichn-1211-7150-1797219735.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=r79ONFmaE_jhXQ8VNA4J2w",
 "desc": "Tổng Bí thư, Chủ tịch nước Tô Lâm đề nghị FedEx phát triển đầu mối vận tải hàng hóa hàng không tại sân bay Long Thành, Gia Bình, tăng kết nối Việt Nam với mạng lưới toàn cầu."
 },
 {
@@ -222,7 +242,7 @@
 "title": "Thần đồng Terence Tao: 'Trí tuệ con người không còn là trung tâm'",
 "link": "https://vnexpress.net/than-dong-terence-tao-tri-tue-con-nguoi-khong-con-la-trung-tam-5155872.html",
 "date": "2026-12-14T11:21:03+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/250827terencetao10179575375402-9686-5334-1797221531.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6n5wf9d5RZqymLxHs3c-OQ",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/14/250827terencetao10179575375402-9686-5334-1797221531.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6n5wf9d5RZqymLxHs3c-OQ",
 "desc": "GS Terence Tao cho rằng trong thời AI, quan niệm nhân loại là trung tâm của \"vũ trụ trí tuệ\", vốn tồn tại hàng nghìn năm qua, không còn đúng."
 },
 {
@@ -272,7 +292,7 @@
 "title": "Air 2 có thể là thế hệ cuối của dòng iPhone siêu mỏng",
 "link": "https://vnexpress.net/air-2-co-the-la-the-he-cuoi-cua-dong-iphone-sieu-mong-5155694.html",
 "date": "2026-12-14T10:19:18+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/lsjjjhjigl8oq1q9pvecf5etmwtu08-9194-6072-1797171737.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IJoD-DpiLK5SEggxeoxJ8g",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/13/lsjjjhjigl8oq1q9pvecf5etmwtu08-9194-6072-1797171737.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IJoD-DpiLK5SEggxeoxJ8g",
 "desc": "Apple được cho là không có kế hoạch tiếp tục phát triển iPhone Air 3, cho thấy khả năng dòng smartphone siêu mỏng sẽ dừng lại sau hai thế hệ."
 },
 {
@@ -342,7 +362,7 @@
 "title": "Kangaroo đẩy mạnh đầu tư công nghệ cùng chuyên gia Nhật Bản",
 "link": "https://vnexpress.net/kangaroo-day-manh-dau-tu-cong-nghe-cung-chuyen-gia-nhat-ban-5155828.html",
 "date": "2026-12-14T10:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/1-1797216877-8525-1797216908.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=qCsPs9b0AD2m3j5z2wOshw",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/1-1797216877-8525-1797216908.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=qCsPs9b0AD2m3j5z2wOshw",
 "desc": "Kangaroo tăng cường hợp tác các chuyên gia Nhật Bản, phát triển hệ sinh thái sản phẩm chăm sóc sức khỏe thông minh, mở rộng cơ hội kinh doanh cho hệ thống nhà phân phối."
 },
 {
@@ -412,7 +432,7 @@
 "title": "Khó cho vay vì lãi suất cao, nhân viên ngân hàng chật vật chạy KPI",
 "link": "https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chat-vat-chay-kpi-5154790.html",
 "date": "2026-12-14T09:03:38+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/wm1-wm1-huy-1796916448-7153-1797175193.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=n360pD5RZfjbfU_eHLrUYw",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/13/wm1-wm1-huy-1796916448-7153-1797175193.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=n360pD5RZfjbfU_eHLrUYw",
 "desc": "Vay mua nhà, xe ảm đạm vì lãi suất cao, nhân viên tín dụng cá nhân tìm cách xoay xở chạy KPI bằng mở tài khoản hộ kinh doanh, thẻ tín dụng và bảo hiểm."
 },
 {
@@ -422,7 +442,7 @@
 "title": "Giải pháp phúc lợi trong chiến lược cạnh tranh nhân sự của doanh nghiệp",
 "link": "https://vnexpress.net/giai-phap-phuc-loi-trong-chien-luoc-canh-tranh-nhan-su-cua-doanh-nghiep-5153828.html",
 "date": "2026-12-14T09:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/3-1797212764-9885-1797212850.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=22DwPcC9frMaVqFNhkO8-g",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/3-1797212764-9885-1797212850.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=22DwPcC9frMaVqFNhkO8-g",
 "desc": "Thiết kế chương trình phúc lợi phù hợp với nhu cầu từng nhóm nhân sự giúp doanh nghiệp cân đối ngân sách, nâng cao hiệu quả đãi ngộ và tạo lợi thế trong thu hút, giữ chân nhân tài."
 },
 {
@@ -442,7 +462,7 @@
 "title": "Loạt công nghệ hỗ trợ cấy van tim không cần phẫu thuật mở",
 "link": "https://vnexpress.net/loat-cong-nghe-ho-tro-cay-van-tim-khong-can-phau-thuat-mo-5155686.html",
 "date": "2026-12-14T08:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/7thumb-1797176189-9856-1797202981.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=o0ZNdI6whQA1zBArFC2pwA",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/14/7thumb-1797176189-9856-1797202981.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=o0ZNdI6whQA1zBArFC2pwA",
 "desc": "Trong phòng can thiệp hybrid, hệ thống chụp mạch cánh tay robot xoay 360 độ giúp bác sĩ quan sát từng mạch máu, đưa van nhân tạo từ động mạch đùi đến tim trong khi bệnh nhân vẫn tỉnh táo."
 },
 {
@@ -472,7 +492,7 @@
 "title": "Tại sao AI tự cải tiến chính nó lại gây lo ngại?",
 "link": "https://vnexpress.net/tai-sao-ai-tu-cai-tien-chinh-no-lai-gay-lo-ngai-5155120.html",
 "date": "2026-12-14T07:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/a1-1796979779.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=spOP0bNaZrofk-fGGv2oCg",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/11/a1-1796979779.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=spOP0bNaZrofk-fGGv2oCg",
 "desc": "Việc mô hình AI có thể tự cải tiến chính nó sau khi thực hiện các nhiệm vụ gây lo ngại con người sẽ mất quyền kiểm soát."
 },
 {
@@ -502,7 +522,7 @@
 "title": "Những tâm điểm kinh tế tại G20 tuần này",
 "link": "https://vnexpress.net/nhung-tam-diem-kinh-te-tai-g20-tuan-nay-5155673.html",
 "date": "2026-12-14T05:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/afp-d7uj6me-v1-highres-chinaap-1884-9487-1797166588.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ucusggahn6iXcqY2NWHL4g",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/13/afp-d7uj6me-v1-highres-chinaap-1884-9487-1797166588.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ucusggahn6iXcqY2NWHL4g",
 "desc": "Cuộc gặp lãnh đạo Mỹ - Trung, triển vọng ký kết các thỏa thuận thương mại và hệ lụy từ bê bối CEO Nvidia thu hút chú ý tại G20."
 },
 {
@@ -521,7 +541,7 @@
 "title": "Chuyên gia dự báo giá vàng có thể tăng tuần này",
 "link": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-co-the-tang-tuan-nay-5155630.html",
 "date": "2026-12-14T04:02:21+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/https-archive-images-prod-glob-1386-4478-1797148033.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Vxv95OGLX61HHwEVN-uuog",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/13/https-archive-images-prod-glob-1386-4478-1797148033.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Vxv95OGLX61HHwEVN-uuog",
 "desc": "Sau đà bán tháo tuần trước, giá vàng dự kiến phục hồi tuần này nhờ việc lợi suất trái phiếu giảm, giá dầu đi xuống và tốc độ tăng lãi suất sẽ chậm lại, theo chuyên gia."
 },
 {
@@ -541,7 +561,7 @@
 "title": "Chuỗi bánh ngọt và cà phê nổi tiếng Thái Lan sắp về Việt Nam",
 "link": "https://vnexpress.net/chuoi-banh-ngot-va-ca-phe-noi-tieng-thai-lan-sap-ve-viet-nam-5155712.html",
 "date": "2026-12-14T03:45:12+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/1797186029045-d50f07f1df71102d-9516-1776-1797186207.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CpHVSQdJwwA4OaJhtvYbJg",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/14/1797186029045-d50f07f1df71102d-9516-1776-1797186207.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CpHVSQdJwwA4OaJhtvYbJg",
 "desc": "After You, thương hiệu chuyên về bánh ngọt và cafe nổi tiếng tại Thái Lan, có kế hoạch khai trương cửa hàng đầu tiên tại Việt Nam vào tháng một năm sau."
 },
 {
@@ -575,32 +595,12 @@
 },
 {
 "lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Một nguồn năng lượng thiết yếu dự kiến tăng sản lượng tới 80% trong năm 2027, MBS hé lộ 3 doanh nghiệp hưởng lợi",
-"link": "https://cafef.vn/mot-nguon-nang-luong-thiet-yeu-du-kien-tang-san-luong-toi-80-trong-nam-2027-mbs-he-lo-3-doanh-nghiep-huong-loi-18826121322321434.chn",
-"date": "2026-12-14T00:05:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797175921916-1797175922322424834125.jpg",
-"desc": "Theo kế hoạch vận hành thị trường điện được MBS dẫn lại, sản lượng điện khí năm 2027 có thể đạt khoảng 51,5 tỷ kWh, tăng gần 80% so với năm trước. Đáng chú ý, phần lớn sản lượng tăng thêm sẽ đến từ các nhà máy hiện hữu."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Cơ hội \"tái định giá\" xuất hiện, CTCK dự báo VN-Index có thể lên 1.900 điểm năm 2027",
-"link": "https://cafef.vn/co-hoi-tai-dinh-gia-xuat-hien-ctck-du-bao-vn-index-co-the-len-1900-diem-nam-2027-188261213223313933.chn",
-"date": "2026-12-14T00:02:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/13/avatar1797175969123-17971759701831223839422.png",
-"desc": "Lãi suất kỳ vọng xác lập đỉnh trong nửa đầu năm và hạ nhiệt từ Quý 3/2027, tạo động lực tái định giá thị trường. P/E của VNIndex loại trừ Vingroup kỳ vọng tăng từ 8,8x lên 10,3x, tương ứng mức -2SD so với P/E trung bình lịch sử 15x."
-},
-{
-"lang": "vi",
 "topic": "econ",
 "src": "VnExpress Kinh doanh",
 "title": "Doanh nghiệp cần bỏ tâm lý 'sợ mất quyền' để đón sóng M&A",
 "link": "https://vnexpress.net/doanh-nghiep-can-bo-tam-ly-so-mat-quyen-de-don-song-m-a-5155648.html",
 "date": "2026-12-14T00:01:55+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/dsc08737-jpg-1797168847-2910-1797169936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q60j-1FpagjMSji0pAWmGQ",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/13/dsc08737-jpg-1797168847-2910-1797169936.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q60j-1FpagjMSji0pAWmGQ",
 "desc": "Trong bối cảnh vốn nội chiếm 52% giá trị các thương vụ mua bán - sáp nhập (M&A) tại Việt Nam, chuyên gia cho rằng doanh nghiệp cần thay đổi định kiến sở hữu để liên kết và mở rộng quy mô."
 },
 {
@@ -620,7 +620,7 @@
 "title": "Những công đoạn Việt Nam có thể tham gia sản xuất UAV",
 "link": "https://vnexpress.net/nhung-cong-doan-viet-nam-co-the-tham-gia-san-xuat-uav-5155665.html",
 "date": "2026-12-14T00:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/uav-vn-1797206848-8554-1797206853.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=w04HQJ0k5A5Js20958CBtA",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/14/uav-vn-1797206848-8554-1797206853.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=w04HQJ0k5A5Js20958CBtA",
 "desc": "Việt Nam có cơ hội tham gia nhiều công đoạn trong chuỗi sản xuất UAV, từ bộ điều khiển bay, động cơ đến phần mềm, dịch vụ, theo các chuyên gia."
 },
 {
@@ -747,16 +747,6 @@
 "desc": "Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring the world closer to a critical climate turning point."
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Một khách hàng trúng Jackpot hơn 52 tỷ đồng",
-"link": "https://vnexpress.net/mot-khach-hang-trung-jackpot-hon-52-ty-dong-5155681.html",
-"date": "2026-12-13T20:07:26+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/cg2a7491-1797193758-8954-1797193773.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=24thOdtbUGgZPtsyHUy44g",
-"desc": "Tối 13/12, Vietlott xác định được một khách hàng trúng giải cao nhất của sản phẩm Mega 6/45 trị giá hơn 52,1 tỷ đồng."
-},
-{
 "lang": "en",
 "topic": "tech",
 "src": "The Verge",
@@ -792,7 +782,7 @@
 "title": "Startup có thể kết nối với nhà đầu tư qua nền tảng dữ liệu chung",
 "link": "https://vnexpress.net/startup-co-the-ket-noi-voi-nha-dau-tu-qua-nen-tang-du-lieu-chung-5155676.html",
 "date": "2026-12-13T19:21:21+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/lq-1797162922-1153-1797162958.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IS3SSTpXkMIz89m7zEXBwQ",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/13/lq-1797162922-1153-1797162958.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IS3SSTpXkMIz89m7zEXBwQ",
 "desc": "Nền tảng dữ liệu về hệ sinh thái khởi nghiệp sáng tạo giúp startup tiếp cận chính sách thuận lợi hơn, kết nối doanh nghiệp với nhà đầu tư, chuyên gia và cơ quan quản lý"
 },
 {
@@ -851,7 +841,7 @@
 "title": "Kỳ lân Việt hiến kế phát triển thế hệ startup kỳ lân mới",
 "link": "https://vnexpress.net/ky-lan-viet-hien-ke-phat-trien-the-he-startup-ky-lan-moi-5155652.html",
 "date": "2026-12-13T17:59:44+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/wm1-wm1-lq-1797156072-4461-1797156557.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eEqO5n5G0NNPJe3W7TuNcw",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/13/wm1-wm1-lq-1797156072-4461-1797156557.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eEqO5n5G0NNPJe3W7TuNcw",
 "desc": "Nguyễn Thành Trung, CEO Sky Mavis, cho rằng Việt Nam còn khoảng 2-3 năm để tận dụng làn sóng AI, thu hút dòng vốn và nguồn lực quốc tế, tạo điều kiện cho startup phát triển thành doanh nghiệp tỷ USD."
 },
 {
@@ -871,7 +861,7 @@
 "title": "Nghìn người dân trải nghiệm công nghệ tại triển lãm Techfest",
 "link": "https://vnexpress.net/nghin-nguoi-dan-trai-nghiem-cong-nghe-tai-trien-lam-techfest-5155601.html",
 "date": "2026-12-13T13:28:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/wm1-lq-07166-1797134912-1797135296.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qyvEk6-_-jBHK9pliMM_5Q",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/13/wm1-lq-07166-1797134912-1797135296.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qyvEk6-_-jBHK9pliMM_5Q",
 "desc": "Hàng nghìn người dân và du khách tham quan, tương tác với các sản phẩm, giải pháp khoa học công nghệ, tại các gian hàng triển lãm trên phố đi bộ hồ Hoàn Kiếm."
 },
 {
@@ -899,7 +889,7 @@
 "title": "Cuốn sách bí ẩn hơn 100 năm không thể giải mã",
 "link": "https://vnexpress.net/cuon-sach-bi-an-hon-100-nam-khong-the-giai-ma-5155157.html",
 "date": "2026-12-13T12:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/VNEBook-1796985604-5245-1796985661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aHRNlObUfck3SWB9YWAhEw",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/11/VNEBook-1796985604-5245-1796985661.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aHRNlObUfck3SWB9YWAhEw",
 "desc": "Nhiều chuyên gia hàng đầu thế giới tiến hành 25 phân tích khác nhau về nội dung bản thảo Voynich trong hơn 100 năm qua nhưng tất cả đều không thể giải mã thông điệp trong đó."
 },
 {
@@ -929,17 +919,17 @@
 "title": "Hà Nội thành lập quỹ cho đổi mới sáng tạo",
 "link": "https://vnexpress.net/ha-noi-thanh-lap-quy-cho-doi-moi-sang-tao-5155562.html",
 "date": "2026-12-13T09:41:02+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/wm1-wm1-lq-1797127257-5282-1797127318.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XSb0HQUSBva4Sg8QJe9R9A",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/13/wm1-wm1-lq-1797127257-5282-1797127318.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XSb0HQUSBva4Sg8QJe9R9A",
 "desc": "HANSTIF của Hà Nội được định hướng hỗ trợ nghiên cứu, thương mại hóa công nghệ và phát triển doanh nghiệp đổi mới sáng tạo, cùng hai nền tảng số iHanoi và HanoiNext."
 },
 {
 "lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
+"topic": "tech",
+"src": "VnExpress Số hóa",
 "title": "Máy lọc không khí có lõi lọc Hepa H14 độ bền 5 năm",
 "link": "https://vnexpress.net/may-loc-khong-khi-co-loi-loc-hepa-h14-do-ben-5-nam-5155495.html",
 "date": "2026-12-13T09:18:20+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/DSC2377-2-1797082145.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=yNkAO_ly9Lz6yByLAZURUQ",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/12/DSC2377-2-1797082145.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=yNkAO_ly9Lz6yByLAZURUQ",
 "desc": "Máy lọc không khí TP20 trang bị lõi lọc cao cấp Hepa H14 được Dreame khẳng định có độ bền đến 5 năm, cùng khả năng khử mùi và bụi mịn nhanh chóng."
 },
 {
@@ -987,7 +977,7 @@
 "title": "'Startup giải quyết vấn đề cấp thiết sẽ tăng khả năng gọi vốn'",
 "link": "https://vnexpress.net/startup-giai-quyet-van-de-cap-thiet-se-tang-kha-nang-goi-von-5155461.html",
 "date": "2026-12-13T07:19:14+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/hn-1797120863-5545-1797121095.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=KvTAGA52Fcv5OPwDFm_BSw",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/13/hn-1797120863-5545-1797121095.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=KvTAGA52Fcv5OPwDFm_BSw",
 "desc": "Các chuyên gia cho rằng trước khi vươn ra thế giới, startup có thể tìm cơ hội trong nước bằng cách giải các bài toán cấp thiết và đánh đúng nhu cầu của doanh nghiệp để tiếp cận vốn từ các quỹ đầu tư."
 },
 {
@@ -1007,7 +997,7 @@
 "title": "Tiến sĩ Việt dùng bã trái cây tạo sữa chua 'synbiotic'",
 "link": "https://vnexpress.net/tien-si-viet-dung-ba-trai-cay-tao-sua-chua-synbiotic-5154344.html",
 "date": "2026-12-13T06:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/13/1796735058702-g809368656231990-5647-1512-1797121263.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3RfymWWaj8lz7pNBye9GgQ",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/13/1796735058702-g809368656231990-5647-1512-1797121263.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3RfymWWaj8lz7pNBye9GgQ",
 "desc": "TS Nguyễn Thị Quỳnh Ngọc dùng enzyme xử lý chất xơ trong phụ phẩm trái cây, tạo loại bột giúp sữa chua ít tách nước và giữ được nhiều lợi khuẩn hơn sau bảo quản."
 },
 {
@@ -1094,7 +1084,7 @@
 "title": "Năm 2027 có thể nóng nhất trong lịch sử",
 "link": "https://vnexpress.net/nam-2027-co-the-nong-nhat-trong-lich-su-5155022.html",
 "date": "2026-12-13T00:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/VNEHot-1796965317-2599-1796965389.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6yR-fKX7hQnkdEp1ODgcoA",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/11/VNEHot-1796965317-2599-1796965389.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6yR-fKX7hQnkdEp1ODgcoA",
 "desc": "Các chuyên gia khí tượng dự đoán năm 2027 sẽ lập kỷ lục nhiệt độ mới dưới ảnh hưởng của biến đổi khí hậu do con người gây ra kết hợp với siêu El Nino."
 },
 {
@@ -1140,7 +1130,7 @@
 "title": "Bộ trưởng khuyên sinh viên nuôi khát vọng lớn từ nghiên cứu khoa học",
 "link": "https://vnexpress.net/bo-truong-khuyen-sinh-vien-nuoi-khat-vong-lon-tu-nghien-cuu-khoa-hoc-5155471.html",
 "date": "2026-12-12T19:32:32+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/bt-jpeg-1797078434-1634-1797078594.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VhbioflVxZWfNqDMvAgUtg",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/12/bt-jpeg-1797078434-1634-1797078594.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VhbioflVxZWfNqDMvAgUtg",
 "desc": "Từ trải nghiệm của người theo đuổi nghiên cứu khoa học và nhận giải thưởng Euréka cách đây 30 năm, Bộ trưởng Vũ Hải Quân khuyên sinh viên kiên trì trước thất bại và giữ vững liêm chính khoa học."
 },
 {
@@ -1150,7 +1140,7 @@
 "title": "Đà Nẵng đặt mục tiêu có kỳ lân công nghệ vào năm 2030",
 "link": "https://vnexpress.net/da-nang-dat-muc-tieu-co-ky-lan-cong-nghe-vao-nam-2030-5155489.html",
 "date": "2026-12-12T19:31:10+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/wm1-wm1-techfest-da-nang-179708146-3986-3632-1797082021.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f5l5jU_BXxdJm3DTsJi7PA",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/12/wm1-wm1-techfest-da-nang-179708146-3986-3632-1797082021.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=f5l5jU_BXxdJm3DTsJi7PA",
 "desc": "Đà Nẵng triển khai 17 cơ chế hỗ trợ với mục tiêu có một startup công nghệ định giá tỷ USD vào năm 2030."
 },
 {
@@ -1190,7 +1180,7 @@
 "title": "Bill Gates cảnh báo kịch bản tồi tệ khi hacker tận dụng AI",
 "link": "https://vnexpress.net/bill-gates-canh-bao-kich-ban-toi-te-khi-hacker-tan-dung-ai-5155306.html",
 "date": "2026-12-12T18:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/afp-b6ll8e6-v3-highres-billgat-5635-3415-1797045633.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jgefejNRUCZaxKvyj1XX5g",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/12/afp-b6ll8e6-v3-highres-billgat-5635-3415-1797045633.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jgefejNRUCZaxKvyj1XX5g",
 "desc": "Bill Gates cho rằng những vụ tấn công mạng có thể sẽ xảy ra hàng tuần, khi tin tặc tiếp cận những mô hình AI ngày càng tiên tiến."
 },
 {
@@ -1240,7 +1230,7 @@
 "title": "'Nhiều công nghệ dừng lại trước khi đến doanh nghiệp vì thiếu kinh phí kiểm chứng'",
 "link": "https://vnexpress.net/nhieu-cong-nghe-dung-lai-truoc-khi-den-doanh-nghiep-vi-thieu-kinh-phi-kiem-chung-5155427.html",
 "date": "2026-12-12T16:24:18+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/vinuni-1797067598-7687-1797067644.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=OYLazEvKcjKiZ5Vjw6GH_w",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/12/vinuni-1797067598-7687-1797067644.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=OYLazEvKcjKiZ5Vjw6GH_w",
 "desc": "Theo TS Phạm Huy Hiệu, giai đoạn kiểm chứng công nghệ rất quan trọng để chứng minh cho doanh nghiệp trước khi bỏ vốn đầu tư, nhưng nhiều nhóm nghiên cứu thiếu kinh phí chế tạo mẫu thử, nên giao dịch bị dừng lại."
 },
 {
@@ -1260,7 +1250,7 @@
 "title": "Apple có thể ra bốn phiên bản iPhone Pro 2027",
 "link": "https://vnexpress.net/apple-co-the-ra-bon-phien-ban-iphone-pro-2027-5154808.html",
 "date": "2026-12-12T15:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/iphone-1796951111-8524-1796951117.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_NMRwViU2001ls2Mje0g4g",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/11/iphone-1796951111-8524-1796951117.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_NMRwViU2001ls2Mje0g4g",
 "desc": "Apple được cho là sẽ công bố song song hai phiên bản iPhone Pro và Pro Max với màn hình phẳng và hai điện thoại có màn hình cong bốn cạnh."
 },
 {
@@ -1270,7 +1260,7 @@
 "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
 "link": "https://vnexpress.net/tau-voyager-1-noi-lai-lien-lac-voi-trai-dat-sau-4-tuan-im-lang-5155352.html",
 "date": "2026-12-12T13:42:19+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/12/voyager-1797052552-2738-1797052579.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QA-TVCFKrYEUH_TytQn3Aw",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/12/voyager-1797052552-2738-1797052579.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QA-TVCFKrYEUH_TytQn3Aw",
 "desc": "Voyager 1 bắt đầu chuyển dữ liệu về Trái Đất sau gần một tháng mất kết nối do sự cố bắt nguồn từ lỗi máy tính."
 },
 {
@@ -1300,7 +1290,7 @@
 "title": "iPhone Duo vẫn hoạt động sau một triệu lần gập mở",
 "link": "https://vnexpress.net/iphone-duo-van-hoat-dong-sau-mot-trieu-lan-gap-mo-5154390.html",
 "date": "2026-12-12T10:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/09/iphone-duo-fold-a-phonek-17968-8973-1608-1796827220.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=DW8kOxAFcBYOlMvx1dicaQ",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/09/iphone-duo-fold-a-phonek-17968-8973-1608-1796827220.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=DW8kOxAFcBYOlMvx1dicaQ",
 "desc": "iPhone Duo, điện thoại màn hình gập của Apple, hoạt động ổn định sau hơn một triệu lần gập thử nghiệm, tương đương 27 năm sử dụng thực tế."
 },
 {
@@ -1339,7 +1329,7 @@
 "title": "CEO Anthropic: 'Huang, Zuckerberg không hiểu bản chất AI'",
 "link": "https://vnexpress.net/ceo-anthropic-huang-zuckerberg-khong-hieu-ban-chat-ai-5155136.html",
 "date": "2026-12-12T07:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/11/anthropicceodarioam11748057576-8257-6882-1796982771.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8Xr8ZBf_jMCWlGTI_XX-xA",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/11/anthropicceodarioam11748057576-8257-6882-1796982771.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8Xr8ZBf_jMCWlGTI_XX-xA",
 "desc": "CEO Anthropic Dario Amodei bày tỏ lo ngại rằng nhiều lãnh đạo trong lĩnh vực công nghệ truyền thống không hiểu bản chất AI, vốn phức tạp và khó lường."
 },
 {
@@ -1381,6 +1371,16 @@
 "date": "2026-12-12T05:05:06+07:00",
 "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069535",
 "desc": "As insurance companies face bigger and bigger financial disaster risks, they're trying to reduce risk by pushing for innovation. It's how insurance becomes a force for a more affordable world."
+},
+{
+"lang": "vi",
+"topic": "sci",
+"src": "VnExpress Khoa học",
+"title": "7 dấu mốc đưa điện toán lượng tử tiến gần thực tế năm 2026",
+"link": "https://vnexpress.net/7-dau-moc-dua-dien-toan-luong-tu-tien-gan-thuc-te-nam-2026-5153853.html",
+"date": "2026-12-12T05:00:00+07:00",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/08/TheMicrosoftApproach1024x57628-5077-2414-1796727408.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=1VMnh7G35Jtbr5KzIc1s-g",
+"desc": "Sau nhiều năm đối mặt với những rào cản, điện toán lượng tử ghi nhận loạt đột phá trong năm 2026, mở ra triển vọng ứng dụng thực tế."
 },
 {
 "lang": "en",
