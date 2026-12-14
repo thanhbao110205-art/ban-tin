@@ -1,7 +1,7 @@
 // Service worker: lets the page open offline and be installed as an app.
-// The page shell is cached; news.json is always fetched fresh first, with the
-// last copy used when there is no network.
-const CACHE = 'ban-tin-v2';
+// Everything is fetched fresh first when online; the last saved copy is used
+// when there is no network.
+const CACHE = 'ban-tin-v3';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -26,6 +26,10 @@ self.addEventListener('fetch', e => {
     }).catch(() => caches.match(e.request)));
     return;
   }
-  // cache first for the page itself
-  e.respondWith(caches.match(e.request).then(hit => hit || fetch(e.request)));
+  // the page itself: fresh copy when online, so a new version shows at once;
+  // the saved copy when offline
+  e.respondWith(fetch(e.request).then(r => {
+    if (r.ok) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }
+    return r;
+  }).catch(() => caches.match(e.request)));
 });
