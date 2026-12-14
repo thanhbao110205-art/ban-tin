@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T13:23:00+07:00",
+"updated": "2026-12-14T13:25:14+07:00",
 "items": [
 {
 "lang": "vi",
@@ -47,6 +47,16 @@
 "date": "2026-12-14T12:11:34+07:00",
 "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/dsc03959-jpg-1797224660-4033-1797224732.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-f0FpAo1ghK7e-82Na4V2w",
 "desc": "Người dùng Facebook, Instagram, Messenger và WhatsApp phản ánh truy cập dịch vụ chập chờn, trên cả ứng dụng di động và web."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Facebook, Messenger gặp lỗi, người dùng không gửi được tin nhắn, hình ảnh",
+"link": "https://tuoitre.vn/facebook-messenger-gap-loi-nguoi-dung-khong-gui-duoc-tin-nhan-hinh-anh-100261214115906791.htm",
+"date": "2026-12-14T12:11:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/14/face-mess-loi-edit-17972258664301968210862-76-0-1676-2560-crop-179722592490044796858.jpg",
+"desc": "Sáng 14-12, nhiều người dùng Facebook, Messenger, WhatsApp và Instagram phản ánh tình trạng không thể gửi tin nhắn, hình ảnh, trong khi bảng tin trên các nền tảng mạng xã hội này cũng không thể cập nhật."
 },
 {
 "lang": "vi",
@@ -612,16 +622,6 @@
 "date": "2026-12-14T00:00:00+07:00",
 "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/14/uav-vn-1797206848-8554-1797206853.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=w04HQJ0k5A5Js20958CBtA",
 "desc": "Việt Nam có cơ hội tham gia nhiều công đoạn trong chuỗi sản xuất UAV, từ bộ điều khiển bay, động cơ đến phần mềm, dịch vụ, theo các chuyên gia."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Ấn Độ giải phóng 1 triệu lít rượu whisky bị tạm giữ vì tranh chấp thuế với Anh",
-"link": "https://tuoitre.vn/an-do-giai-phong-1-trieu-lit-ruou-whisky-bi-tam-giu-vi-tranh-chap-thue-voi-anh-100261213233956376.htm",
-"date": "2026-12-13T23:50:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/14/an-do-giai-phong-ruou-edit-17972094117991907574306-109-0-1734-2600-crop-1797209442547213535895.jpg",
-"desc": "Thủ tướng Anh cho biết Ấn Độ đã giải phóng 1 triệu lít rượu whisky Scotch bị tạm giữ do bất đồng về thuế quan giữa hai nước."
 },
 {
 "lang": "en",
@@ -1620,21 +1620,21 @@
 "lang": "en",
 "topic": "econ",
 "src": "NPR Business",
-"title": "Can the lessons of 1929 help us avert another economic crisis?",
-"link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
-"date": "2026-12-11T17:00:00+07:00",
-"img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6070688",
-"desc": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025."
-},
-{
-"lang": "en",
-"topic": "econ",
-"src": "NPR Business",
 "title": "A federal THC ban is a buzzkill for customers and businesses",
 "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
 "date": "2026-12-11T17:00:00+07:00",
 "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdd%2F29%2F9081a29749d7aeb75b51bfc8a1bf%2Fimg-1549.jpg",
 "desc": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles."
+},
+{
+"lang": "en",
+"topic": "econ",
+"src": "NPR Business",
+"title": "Can the lessons of 1929 help us avert another economic crisis?",
+"link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+"date": "2026-12-11T17:00:00+07:00",
+"img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6070688",
+"desc": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025."
 },
 {
 "lang": "vi",
