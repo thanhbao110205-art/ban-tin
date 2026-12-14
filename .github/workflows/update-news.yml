@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  pages: write   # để nhờ GitHub dựng lại trang sau khi có tin mới
 
 jobs:
   update:
@@ -30,3 +31,7 @@ jobs:
           git add news.json
           git diff --cached --quiet || git commit -m "Cập nhật tin $(TZ=Asia/Ho_Chi_Minh date +'%d/%m %H:%M')"
           git push
+      - name: Nhờ GitHub dựng lại trang
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Chưa dựng lại được, GitHub sẽ tự dựng sau"
