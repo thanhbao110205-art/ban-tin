@@ -1,0 +1,17 @@
+{
+  "name": "Bản tin công nghệ và kinh tế",
+  "short_name": "Bản tin",
+  "description": "Tin AI, công nghệ và kinh tế mỗi ngày từ báo Việt và báo nước ngoài.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e6261f",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}

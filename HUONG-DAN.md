@@ -1,0 +1,55 @@
+# Bản tin công nghệ và kinh tế: đưa lên thành trang web thật
+
+Thư mục này là bản trang web chạy độc lập, không cần Claude. Khi đưa lên mạng, trang sẽ:
+- tự lấy tin mới 3 lần mỗi ngày: 5 giờ sáng, 10 giờ sáng và 7 giờ tối (GitHub có thể chạy trễ vài phút),
+- hiện ảnh thật của bài báo (trong Claude ảnh bị chặn nên chỉ có hình minh họa),
+- cài được lên màn hình điện thoại như một ứng dụng, mở được cả khi mất mạng.
+
+Nút Tóm tắt AI và Dịch tiêu đề chỉ chạy trong Claude. Ở bản độc lập, hai nút này tự ẩn đi (muốn có thì cần khóa API trả phí, để sau).
+
+## Các tệp trong thư mục
+
+| Tệp | Dùng để |
+|---|---|
+| `index.html` | Trang chính: giao diện, lọc, lướt tin |
+| `news.json` | Danh sách tin. Script tự ghi lại tệp này |
+| `scripts/fetch_news.py` | Script Python đọc RSS các báo, ghi ra `news.json`. Sửa danh sách báo ở đầu tệp (`FEEDS`) |
+| `.github/workflows/update-news.yml` | Lịch cho GitHub tự chạy script mỗi sáng |
+| `manifest.webmanifest`, `sw.js`, `icon*.png`, `icon.svg` | Để cài lên màn hình điện thoại (PWA) |
+
+## Bước 1. Thử trên máy tính (10 phút)
+
+1. Mở cửa sổ lệnh (Terminal hoặc PowerShell) tại thư mục này.
+2. Lấy tin thật: `python scripts/fetch_news.py` (thấy dòng "Đã ghi ... tin" là được).
+3. Mở trang: `python -m http.server 8000`, rồi vào trình duyệt gõ `http://localhost:8000`.
+   Không mở thẳng tệp `index.html` bằng cách bấm đúp, vì trình duyệt sẽ chặn việc đọc `news.json`.
+
+## Bước 2. Đưa lên GitHub Pages (miễn phí)
+
+1. Tạo kho mới trên GitHub, ví dụ `ban-tin`.
+   - Kho công khai: bật Pages được ngay, nhưng ai cũng xem được mã.
+   - Kho riêng tư: cần GitHub Pro. Sinh viên xin miễn phí qua GitHub Student Developer Pack (dùng email trường).
+   - Dù kho nào, trang web đăng lên thì ai có đường link cũng mở được.
+2. Tải toàn bộ thư mục này lên kho (nhớ cả thư mục ẩn `.github`).
+3. Vào **Settings → Pages**, phần Source chọn `Deploy from a branch`, nhánh `main`, thư mục `/ (root)`, bấm Save.
+4. Vào **Settings → Actions → General**, mục Workflow permissions chọn `Read and write permissions`.
+5. Vào tab **Actions**, chọn "Cập nhật tin mỗi sáng", bấm **Run workflow** để chạy thử lần đầu.
+6. Sau 1–2 phút, trang có ở địa chỉ `https://<tên-github>.github.io/ban-tin/`.
+
+## Bước 3. Cài lên điện thoại
+
+- **Android (Chrome):** mở trang, bấm menu ⋮ → "Thêm vào màn hình chính" hoặc "Cài đặt ứng dụng".
+- **iPhone (Safari):** mở trang, bấm nút Chia sẻ → "Thêm vào MH chính".
+
+## Khi có lỗi
+
+- Tab Actions báo đỏ: bấm vào lần chạy đó để xem dòng `LỖI ...`. Thường là một báo đổi đường RSS hoặc chặn máy GitHub; script vẫn ghi tin của các báo còn lại.
+- Trang không hiện tin mới: điện thoại còn giữ bản cũ, kéo xuống để tải lại hoặc mở lại ứng dụng.
+- Một số báo Việt có thể chặn máy chủ GitHub ở nước ngoài. Nếu vậy cần cách khác (để sau).
+
+## Ý tưởng nâng cấp sau
+
+1. Tóm tắt từng bài bằng AI khi script chạy (cần khóa API trả phí).
+2. Thêm báo: The Verge, BBC, VnExpress Kinh doanh (có sẵn dòng mẫu trong `FEEDS`, bỏ dấu `#` là dùng).
+3. Thông báo đẩy lên điện thoại khi có tin nóng.
+4. Trang "Tuần này": gom tin nổi bật 7 ngày.
