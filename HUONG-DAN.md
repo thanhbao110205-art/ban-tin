@@ -5,7 +5,7 @@ Thư mục này là bản trang web chạy độc lập, không cần Claude. Kh
 - hiện ảnh thật của bài báo (trong Claude ảnh bị chặn nên chỉ có hình minh họa),
 - cài được lên màn hình điện thoại như một ứng dụng, mở được cả khi mất mạng.
 
-Phần AI chạy ngay trên GitHub khi lấy tin: script `ai_enrich.py` nhờ AI của Google (Gemini API) viết tóm tắt 2 câu cho từng tin, dịch tiêu đề và đoạn mở đầu tin tiếng Anh, chọn 3 từ vựng đáng học, và viết "5 ý chính hôm nay". Phần này cần một khóa Gemini API:
+Phần AI chạy ngay trên GitHub khi lấy tin: script `ai_enrich.py` nhờ AI của Google (Gemini API) viết tóm tắt 2 câu cho từng tin, dịch tiêu đề và đoạn mở đầu tin tiếng Anh, chọn 3 từ vựng đáng học, và viết "5 ý chính hôm nay". Gói miễn phí giới hạn số lần gọi mỗi ngày cho từng mẫu AI, nên script dùng mẫu Gemini Flash-Lite trước và tự chuyển sang mẫu khác khi hết lượt; tin chưa kịp tóm tắt sẽ được làm ở lần chạy sau. Phần này cần một khóa Gemini API:
 
 1. Vào Google AI Studio, đăng nhập Google, tạo API key.
 2. Vào kho trên GitHub: **Settings → Secrets and variables → Actions → New repository secret**, tên `GEMINI_API_KEY`, dán khóa vào, bấm Add secret.

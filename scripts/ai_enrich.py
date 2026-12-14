@@ -17,6 +17,7 @@ Chạy thử trên máy (không gọi AI, chỉ gắn phần đã lưu):
 """
 import argparse
 import json
+import re
 import os
 import sys
 import time
@@ -180,7 +181,7 @@ def make_digest(token, items, state):
               "mỗi ý một câu tiếng Việt tối đa 30 chữ, nêu nguồn trong ngoặc ở cuối câu. "
               "Trả về {\"points\": [5 chuỗi]}.\n\n" + "\n".join(rows))
     res = ask(token, prompt, 900, state)
-    pts = [text(p, 260) for p in (res or {}).get("points", []) if text(p, 260)]
+    pts = [re.sub(r"\(\[([^\]]+)\]\)", r"(\1)", text(p, 260)) for p in (res or {}).get("points", []) if text(p, 260)]
     return pts[:5]
 
 
