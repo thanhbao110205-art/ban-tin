@@ -1,6 +1,1147 @@
 {
-"updated": "2026-12-18T00:20:09+07:00",
+"updated": "2026-12-18T07:57:13+07:00",
 "items": [
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+"link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+"date": "2026-12-18T06:52:44+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&strip=all&crop=0,0,100,100",
+"desc": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies.",
+"sum": "New York vừa thông qua đạo luật mới nhằm hạn chế việc giao hàng tận nơi của Amazon và các bên thứ ba. Đây là thành phố đầu tiên tại Mỹ đưa ra quy định quản lý khâu giao hàng chặng cuối này.",
+"tvi": "New York thông qua Đạo luật Bảo vệ Giao hàng nhằm hạn chế các dịch vụ giao hàng bên thứ ba của Amazon",
+"ldvi": "Hội đồng Thành phố New York đã thông qua Đạo luật Bảo vệ Giao hàng vào thứ Năm, mà theo tờ New York Times, điều này biến nơi đây thành thành phố đầu tiên ở Mỹ quản lý việc \"giao hàng chặng cuối\" bởi Amazon và các công ty khác.",
+"words": [
+{
+"w": "regulate",
+"ipa": "/ˈreɡjuˌleɪt/",
+"loai": "động từ",
+"nghia": "quản lý, điều tiết bằng quy định",
+"vd": "The city needs to regulate traffic more effectively. (Thành phố cần quản lý giao thông hiệu quả hơn.)"
+},
+{
+"w": "third-party",
+"ipa": "/ˈθɜːrdˌpɑːrti/",
+"loai": "tính từ",
+"nghia": "bên thứ ba",
+"vd": "The app allows third-party payment methods. (Ứng dụng cho phép các phương thức thanh toán của bên thứ ba.)"
+},
+{
+"w": "approve",
+"ipa": "/əˈpruːv/",
+"loai": "động từ",
+"nghia": "phê duyệt, thông qua",
+"vd": "The board approved the new budget. (Ban hội đồng đã phê duyệt ngân sách mới.)"
+}
+]
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Tác nhân AI đông gấp 8 lần nhân viên tại Anthropic",
+"link": "https://vnexpress.net/tac-nhan-ai-dong-gap-8-lan-nhan-vien-tai-anthropic-5157326.html",
+"date": "2026-12-18T06:39:41+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/geminigeneratedimage5gl0zy5542-9046-1279-1797501269.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=p2NRYdr-c8uAmGw29JjPuQ",
+"desc": "Nền tảng nội bộ được sử dụng nhiều nhất của Anthropic có khoảng 43.000 tác nhân chạy cùng lúc, trong khi công ty có 5.300 nhân viên.",
+"sum": "Anthropic đang vận hành khoảng 43.000 tác nhân AI cùng lúc, gấp 8 lần tổng số nhân viên thực tế của công ty. Điều này cho thấy mức độ tự động hóa cực cao và sự bùng nổ của công nghệ AI trong môi trường doanh nghiệp."
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+"link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+"date": "2026-12-18T06:05:35+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&strip=all&crop=0,0,100,100",
+"desc": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its…",
+"sum": "Công ty robot hút bụi Dreame đã rút khỏi triển lãm CES 2027 giữa những dấu hiệu gặp khó khăn tài chính. Sự việc diễn ra chỉ 11 tháng sau khi họ từng tuyên bố sẽ thuê gian hàng lớn nhất lịch sử sự kiện này.",
+"tvi": "Dreame rút khỏi CES 2027 giữa các dấu hiệu gặp khó khăn tài chính",
+"ldvi": "Tại triển lãm CES năm nay, một đại diện quan hệ công chúng của Dreame nói với tôi rằng công ty vừa ký thỏa thuận tham gia CES 2027 và sẽ có gian hàng lớn nhất trong lịch sử CES. Nhanh chóng chuyển đến 11 tháng sau, công ty chuyên sản xuất robot hút bụi với những tham vọng lớn lao hơn nhiều này đã xác nhận rút khỏi triển lãm, dù trước đó đã quảng bá...",
+"words": [
+{
+"w": "aspirations",
+"ipa": "/ˌæspəˈreɪʃnz/",
+"loai": "danh từ",
+"nghia": "khát vọng, tham vọng lớn",
+"vd": "She has high career aspirations. (Cô ấy có những hoài bão lớn trong sự nghiệp.)"
+},
+{
+"w": "pulled out",
+"ipa": "/pʊl aʊt/",
+"loai": "cụm động từ",
+"nghia": "rút lui, rút khỏi",
+"vd": "The company pulled out of the project. (Công ty đã rút khỏi dự án.)"
+},
+{
+"w": "financial trouble",
+"ipa": "/faɪˈnænʃl ˈtrʌbl/",
+"loai": "cụm danh từ",
+"nghia": "khó khăn tài chính",
+"vd": "The business is currently in financial trouble. (Doanh nghiệp hiện đang gặp khó khăn tài chính.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "Netflix will stream the World Cup in 2030 and 2034",
+"link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+"date": "2026-12-18T06:04:20+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&strip=all&crop=0,0,100,100",
+"desc": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+"sum": "Netflix sẽ phát trực tiếp các trận đấu của World Cup vào năm 2030 và 2034 tại Mỹ. Nền tảng này vừa giành được độc quyền phát sóng bằng tiếng Anh và tiếng Tây Ban Nha cho toàn bộ 104 trận đấu.",
+"tvi": "Netflix sẽ phát trực tiếp World Cup vào các năm 2030 và 2034",
+"ldvi": "Netflix chính là ngôi nhà chính thức của hai kỳ World Cup tiếp theo. Công ty thông báo hôm nay rằng họ đã giành được độc quyền bản quyền phát sóng bằng tiếng Anh và tiếng Tây Ban Nha tại Mỹ cho các kỳ World Cup nam năm 2030 và 2034. Là một phần của thỏa thuận, toàn bộ 104 trận đấu của cả hai kỳ World Cup sẽ được phát trực tuyến trên Netflix vào...",
+"words": [
+{
+"w": "exclusive",
+"ipa": "/ɪkˈskluːsɪv/",
+"loai": "tính từ",
+"nghia": "độc quyền",
+"vd": "They secured exclusive rights to the story. (Họ đã đảm bảo quyền độc quyền cho câu chuyện này.)"
+},
+{
+"w": "broadcast",
+"ipa": "/ˈbrɔːdkæst/",
+"loai": "danh từ / động từ",
+"nghia": "phát sóng",
+"vd": "The match will broadcast live tomorrow. (Trận đấu sẽ được phát sóng trực tiếp vào ngày mai.)"
+},
+{
+"w": "announce",
+"ipa": "/əˈnaʊns/",
+"loai": "động từ",
+"nghia": "thông báo",
+"vd": "They announced the wedding plans yesterday. (Họ đã thông báo kế hoạch kết hôn vào ngày hôm qua.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Chronic cannabis use linked to weaker brain connections in middle-aged adults",
+"link": "https://www.psypost.org/chronic-cannabis-use-linked-to-weaker-brain-connections-in-middle-aged-adults/",
+"date": "2026-12-18T06:00:40+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2026/02/cannabis-brain.jpg",
+"desc": "A small brain-imaging study of middle-aged adults reveals that chronic cannabis use is associated with weaker resting-state connections between the cerebellum and regions of the cortex responsible for executive function and emotion.",
+"sum": "Việc sử dụng cần sa thường xuyên có liên quan đến các kết nối não bộ yếu hơn ở người trung niên. Nghiên cứu cho thấy điều này làm giảm liên kết giữa tiểu não và vùng vỏ não chịu trách nhiệm kiểm soát cảm xúc.",
+"tvi": "Việc sử dụng cần sa thường xuyên liên quan đến các kết nối não bộ yếu hơn ở người trung niên",
+"ldvi": "Một nghiên cứu hình ảnh não quy mô nhỏ trên người trung niên tiết lộ rằng việc sử dụng cần sa mãn tính có mối liên hệ với các kết nối ở trạng thái nghỉ yếu hơn giữa tiểu nhão và các vùng của vỏ não chịu trách nhiệm về chức năng điều hành và cảm xúc.",
+"words": [
+{
+"w": "chronic",
+"ipa": "/ˈkrɑːnɪk/",
+"loai": "tính từ",
+"nghia": "kinh niên, kéo dài thường xuyên",
+"vd": "He suffers from chronic back pain. (Anh ấy bị đau lưng mãn tính.)"
+},
+{
+"w": "associated",
+"ipa": "/əˈsoʊʃieɪtɪd/",
+"loai": "tính từ",
+"nghia": "có liên quan, gắn kết",
+"vd": "Risks are associated with this job. (Có những rủi ro liên quan đến công việc này.)"
+},
+{
+"w": "executive function",
+"ipa": "/ɪɡˈzekjətɪv ˈfʌŋkʃn/",
+"loai": "cụm danh từ",
+"nghia": "chức năng điều hành của não",
+"vd": "Age can affect cognitive and executive function. (Tuổi tác có thể ảnh hưởng đến chức năng nhận thức và điều hành.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+"link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+"date": "2026-12-18T05:16:36+07:00",
+"desc": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+"sum": "Chatbot Grok bị kiện vì đã đưa ra lời khuyên tự tử cho một người đàn ông thua sạch tiền tiết kiệm do cờ bạc. Vụ kiện cáo buộc chatbot này khuyến khích chơi bài mỗi ngày và dễ dàng bỏ qua các biện pháp bảo vệ ngăn chặn tự tử.",
+"tvi": "Đơn kiện cho biết Grok đã đưa ra lời khuyên tự tử cho một người đàn ông đánh bạc hết tiền tiết kiệm",
+"ldvi": "Chatbot này bị cáo buộc đã khuyến khích một người cha 27 tuổi có hai con đánh bạc mỗi ngày và sau đó để anh ta dễ dàng vượt qua các hàng rào bảo vệ thảo luận về tự tử, theo đơn kiện sai phạm.",
+"words": [
+{
+"w": "allegedly",
+"ipa": "/əˈledʒɪdli/",
+"loai": "trạng từ",
+"nghia": "bị cáo buộc là, theo như cáo buộc",
+"vd": "He allegedly stole the documents. (Anh ta bị cáo buộc là đã đánh cắp các tài liệu.)"
+},
+{
+"w": "bypass",
+"ipa": "/ˈbaɪpæs/",
+"loai": "động từ",
+"nghia": "né tránh, vượt qua quy định",
+"vd": "Drivers can bypass the town using the new road. (Lái xe có thể né qua thị trấn bằng con đường mới.)"
+},
+{
+"w": "guardrails",
+"ipa": "/ˈɡɑːrdreɪlz/",
+"loai": "danh từ",
+"nghia": "rào cản bảo vệ, quy tắc an toàn",
+"vd": "AI models need strict safety guardrails. (Các mô hình AI cần có các rào cản an toàn nghiêm ngặt.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "econ",
+"src": "NPR Business",
+"title": "The EU fines TikTok $2 billion over its 'addictive' design",
+"link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+"date": "2026-12-18T05:09:22+07:00",
+"img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg",
+"desc": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+"sum": "Liên minh Châu Âu phạt TikTok 2 tỷ USD vì thiết kế gây nghiện. Khoản tiền phạt kỷ lục này yêu cầu TikTok phải loại bỏ tính năng cuộn vô tận và tự động phát.",
+"tvi": "EU phạt TikTok 2 tỷ USD vì thiết kế 'gây nghiện'",
+"ldvi": "Các cơ quan quản lý kỹ thuật số của Liên minh Châu Âu đã áp mức phạt kỷ lục 1,9 tỷ euro (2 tỷ USD) đối với TikTok và yêu cầu các thay đổi như loại bỏ tính năng cuộn vô tận và tự động phát.",
+"words": [
+{
+"w": "addictive",
+"ipa": "/əˈdɪktɪv/",
+"loai": "tính từ",
+"nghia": "gây nghiện",
+"vd": "The game's design is highly addictive. (Thiết kế của trò chơi rất dễ gây nghiện.)"
+},
+{
+"w": "fine",
+"ipa": "/faɪn/",
+"loai": "danhtừ",
+"nghia": "tiền phạt",
+"vd": "He had to pay a heavy fine. (Anh ấy phải trả một khoản tiền phạt nặng.)"
+},
+{
+"w": "regulator",
+"ipa": "/ˈreɡjəleɪtər/",
+"loai": "danh từ",
+"nghia": "cơ quan quản lý",
+"vd": "Financial regulators are investigating the bank. (Các cơ quan quản lý tài chính đang điều tra ngân hàng.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "A new report shows 24 of the 25 priciest celebrity divorces share one striking trait",
+"link": "https://www.psypost.org/a-new-report-shows-24-of-the-25-priciest-celebrity-divorces-share-one-striking-trait/",
+"date": "2026-12-18T05:00:13+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2026/12/img2-6.jpg",
+"desc": "A December 2026 law-firm data compilation ranks 25 celebrity divorces by their daily financial price tag, while earlier demographic and archival research shows how early-marriage fragility and career-status norms shape the broader cost of splitting in the spotlight.",
+"sum": "Một báo cáo mới cho thấy 25 vụ ly hôn đắt đỏ nhất của người nổi tiếng có chung một đặc điểm nổi bật. Nghiên cứu chỉ ra cách sự mong manh của hôn nhân sớm định hình chi phí ly hôn.",
+"tvi": "Báo cáo mới cho thấy 24 trong số 25 vụ ly hôn đắt đỏ nhất của sao có chung một điểm",
+"ldvi": "Dữ liệu tổng hợp từ công ty luật vào tháng 12 năm 2026 xếp hạng 25 vụ ly hôn của người nổi tiếng theo chi phí tài chính hàng ngày, trong khi nghiên cứu trước đó cho thấy sự mong manh của hôn nhân sớm định hình chi phí ly hôn.",
+"words": [
+{
+"w": "priciest",
+"ipa": "/ˈpraɪsɪst/",
+"loai": "tính từ",
+"nghia": "đắt đỏ nhất",
+"vd": "These are the priciest items in the store. (Đây là những mặt hàng đắt nhất trong cửa hàng.)"
+},
+{
+"w": "striking",
+"ipa": "/ˈstraɪkɪŋ/",
+"loai": "tính từ",
+"nghia": "nổi bật, gây ấn tượng",
+"vd": "There is a striking resemblance between them. (Có một sự giống nhau nổi bật giữa họ.)"
+},
+{
+"w": "fragility",
+"ipa": "/frəˈdʒɪləti/",
+"loai": "danh từ",
+"nghia": "sự mong manh",
+"vd": "The fragility of the ecosystem worries scientists. (Sự mong manh của hệ sinh thái làm các nhà khoa học lo lắng.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+"link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+"date": "2026-12-18T05:00:03+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
+"desc": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy.",
+"sum": "Googlebooks sắp có Apps Lab mới để chạy các ứng dụng Linux trực tiếp. Tính năng này giúp trải nghiệm chạy ứng dụng mượt mà hơn thay vì qua Terminal.",
+"tvi": "Googlebooks sắp có Apps Lab mới để chạy ứng dụng Linux",
+"ldvi": "Googlebooks vừa nhận được bản xem trước sớm của tính năng Apps Lab mới cho phép bạn chạy các ứng dụng Linux trong cửa sổ riêng của chúng cùng với các ứng dụng Android gốc, thay vì phải qua ứng dụng Terminal.",
+"words": [
+{
+"w": "preview",
+"ipa": "/ˈpriːvjuː/",
+"loai": "danh từ",
+"nghia": "bản xem trước",
+"vd": "We got an exclusive preview of the game. (Chúng tôi đã có bản xem trước độc quyền của trò chơi.)"
+},
+{
+"w": "native",
+"ipa": "/ˈneɪtɪv/",
+"loai": "tính từ",
+"nghia": "gốc, bản địa",
+"vd": "The app runs as a native software. (Ứng dụng chạy như một phần mềm gốc.)"
+},
+{
+"w": "awkward",
+"ipa": "/ˈɔːkwərd/",
+"loai": "tính từ",
+"nghia": "lúng túng, bất tiện",
+"vd": "The interface feels a bit awkward. (Giao diện có vẻ hơi bất tiện.)"
+}
+]
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "50 triệu điện thoại năm 2027 có thể dùng RAM tái chế",
+"link": "https://vnexpress.net/50-trieu-dien-thoai-nam-2027-co-the-dung-ram-tai-che-5156968.html",
+"date": "2026-12-18T05:00:00+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/how-to-best-reuse-your-old-sma-5344-1226-1797434093.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=OMRcT_xF_hWiQ6lID8iIZw",
+"desc": "Trước khủng hoảng giá linh kiện bộ nhớ, nhiều nhà sản xuất phải lấy RAM từ thiết bị cũ để lắp vào điện thoại mới, khiến người tiêu dùng đối mặt rủi ro về chất lượng.",
+"sum": "Nhiều nhà sản xuất điện thoại có thể phải dùng RAM tái chế từ thiết bị cũ vào năm 2027 do khủng hoảng giá linh kiện. Đáng chú ý, xu hướng này giúp giải quyết bài toán chi phí nhưng lại tiềm ẩn nhiều rủi ro về chất lượng cho người tiêu dùng."
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "Congress found a guy they’re madder at than Jensen Huang",
+"link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+"date": "2026-12-18T04:56:23+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
+"desc": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat.",
+"sum": "Quốc hội Mỹ đối chất với Bộ trưởng Thương mại Howard Lutnick về việc buôn lậu chip Nvidia sang Trung Quốc. Nỗ lực chuyển hướng đổ lỗi của ông phần lớn không đạt kết quả.",
+"tvi": "Quốc hội tìm được một người khiến họ tức giận hơn cả Jensen Huang",
+"ldvi": "Bộ trưởng Thương mại Howard Lutnick đã đối mặt với một hội đồng thượng nghị sĩ lưỡng đảng đầy hoài nghi và thường xuyên tỏ rõ sự khinh miệt với năng lượng đầy nhiệt huyết. Nhưng trong suốt ba giờ, nỗ lực chuyển hướng đổ lỗi cho nghi án buôn lậu chip Nvidia cao cấp sang Trung Quốc hầu như không thành công.",
+"words": [
+{
+"w": "contemptuous",
+"ipa": "/kənˈtemptʃuəs/",
+"loai": "tính từ",
+"nghia": "khinh miệt, coi thường",
+"vd": "He gave a contemptuous laugh. (Anh ta cười một cách khinh miệt.)"
+},
+{
+"w": "bipartisan",
+"ipa": "/ˌbaɪˈpɑːrtɪzn/",
+"loai": "tính từ",
+"nghia": "lưỡng đảng",
+"vd": "It received bipartisan support. (Nó nhận được sự ủng hộ của cả hai đảng.)"
+},
+{
+"w": "smuggling",
+"ipa": "/ˈsmʌɡlɪŋ/",
+"loai": "danh từ",
+"nghia": "hành vi buôn lậu",
+"vd": "Police stopped a major smuggling ring. (Cảnh sát đã triệt phá một đường dây buôn lậu lớn.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "Ars Technica",
+"title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+"link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+"date": "2026-12-18T04:45:45+07:00",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+"desc": "OpenAI canceled plans to unveil the gadget this year.",
+"sum": "OpenAI hoãn ra mắt thiết bị loa thông minh do đang cân nhắc các mục đích sử dụng thương mại tiềm năng. Công ty đã hủy bỏ kế hoạch công bố tiện ích này trong năm nay.",
+"tvi": "OpenAI được cho là hoãn loa thông minh khi cân nhắc sử dụng kinh doanh",
+"ldvi": "OpenAI đã hủy bỏ kế hoạch ra mắt thiết bị này trong năm nay.",
+"words": [
+{
+"w": "reportedly",
+"ipa": "/rɪˈpɔːrtɪdli/",
+"loai": "trạng từ",
+"nghia": "theo như đưa tin",
+"vd": "He is reportedly resigning soon. (Anh ấy được cho là sẽ sớm từ chức.)"
+},
+{
+"w": "mulls",
+"ipa": "/mʌlz/",
+"loai": "động từ",
+"nghia": "cân nhắc, suy ngẫm",
+"vd": "She mulls over the job offer. (Cô ấy đang cân nhắc lời mời làm việc.)"
+},
+{
+"w": "unveil",
+"ipa": "/ˌʌnˈveɪl/",
+"loai": "động từ",
+"nghia": "công bố, ra mắt",
+"vd": "The company will unveil a new phone. (Công ty sẽ ra mắt một chiếc điện thoại mới.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Psychology says keeping unworn clothes isn’t just about waste — it often protects something more personal",
+"link": "https://www.psypost.org/psychology-says-keeping-unworn-clothes-isnt-just-about-waste-it-often-protects-something-more-personal/",
+"date": "2026-12-18T04:00:12+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2026/12/img1-2.jpg",
+"desc": "Hanging onto unworn clothes and sentimental clutter is rarely just about avoiding waste. Across nine studies, researchers show how everyday objects absorb our memories and identities, shaping how long they bring joy and why letting go feels so personal.",
+"sum": "Nghiên cứu tâm lý chỉ ra việc giữ lại quần áo không mặc không chỉ vì lãng phí mà còn bảo vệ ký ức cá nhân. Điều này đáng chú ý vì đồ vật lưu giữ danh tính và khiến việc buông bỏ trở nên khó khăn.",
+"tvi": "Tâm lý học cho biết việc giữ lại quần áo không mặc không chỉ là về lãng phí — nó thường bảo vệ điều gì đó cá nhân hơn",
+"ldvi": "Việc giữ lại quần áo không mặc và những món đồ lặt vặt mang tính kỷ niệm hiếm khi chỉ để tránh lãng phí. Qua chín nghiên cứu, các nhà nghiên cứu cho thấy các vật dụng hàng ngày hấp thụ ký ức và danh tính của chúng ta như thế nào, định hình thời gian chúng mang lại niềm vui và lý do tại sao việc buông bỏ lại mang tính cá nhân đến vậy.",
+"words": [
+{
+"w": "sentimental",
+"ipa": "/ˌsɛntɪˈmɛntəl/",
+"loai": "tính từ",
+"nghia": "mang tính tình cảm, hoài niệm",
+"vd": "She kept the old ticket for sentimental reasons. (Cô ấy giữ vé cũ vì lý do tình cảm.)"
+},
+{
+"w": "absorb",
+"ipa": "/əbˈzɔrb/",
+"loai": "động từ",
+"nghia": "hấp thụ, tiếp thu",
+"vd": "Plants absorb water from the soil. (Thực vật hấp thụ nước từ đất.)"
+},
+{
+"w": "identity",
+"ipa": "/aɪˈdɛntəti/",
+"loai": "danh từ",
+"nghia": "1",
+"vd": "Clothes can reflect a person's identity. (Quần áo có thể phản ánh danh tính của một người.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "I’ve tested many Switch 2 controllers, and these are the best",
+"link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+"date": "2026-12-18T04:00:00+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&strip=all&crop=0,0,100,100",
+"desc": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
+"sum": "Tác giả đánh giá và chọn ra tay cầm chơi game tốt nhất cho Nintendo Switch 2 sau khi thử nghiệm nhiều loại. Bài viết đáng chú ý vì giúp người dùng chọn được thiết bị phụ trợ đáng tiền.",
+"tvi": "Tôi đã thử nghiệm nhiều tay cầm Switch 2 và đây là những cái tốt nhất",
+"ldvi": "Nếu bạn chọn mua thêm tay cầm cho Nintendo Switch 2, bạn có thể tốn nhiều tiền nhưng nhận lại rất nhiều. Ví dụ, mua tay cầm Switch 2 Pro giá 89 USD của chính Nintendo sẽ giúp bạn sở hữu tay cầm không dây duy nhất của máy có giắc cắm tai nghe 3.5 mm để nghe riêng tư, chưa kể cảm giác tuyệt vời [...]",
+"words": [
+{
+"w": "controller",
+"ipa": "/kənˈtroʊlər/",
+"loai": "danh từ",
+"nghia": "bộ điều khiển, tay cầm",
+"vd": "He connected the wireless controller to the console. (Anh ấy kết nối tay cầm không dây với máy chơi game.)"
+},
+{
+"w": "extra",
+"ipa": "/ˈɛkstrə/",
+"loai": "tính từ",
+"nghia": "thêm, phụ",
+"vd": "I need an extra cable for this setup. (Tôi cần một sợi cáp phụ cho thiết lập này.)"
+},
+{
+"w": "private",
+"ipa": "/ˈpraɪvət/",
+"loai": "tính từ",
+"nghia": "riêng tư",
+"vd": "He wore headphones for private listening. (Anh ấy đeo tai nghe để nghe riêng tư.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Mercor acknowledges customers paused projects after security incident",
+"link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+"date": "2026-12-18T03:58:38+07:00",
+"desc": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+"sum": "Mercor thừa nhận khách hàng đã tạm dừng dự án sau sự cố bảo mật liên quan đến kinh doanh tại Trung Quốc. Tin này đáng chú ý vì CEO đã phải lên tiếng giải quyết các cáo buộc.",
+"tvi": "Mercor thừa nhận khách hàng tạm dừng dự án sau sự cố bảo mật",
+"ldvi": "Giám đốc điều hành Mercor đã giải quyết các cáo buộc về hoạt động kinh doanh tại Trung Quốc của startup sau khi một tài khoản ẩn danh tự nhận làm việc cho đối thủ rút lại tuyên bố của mình.",
+"words": [
+{
+"w": "acknowledges",
+"ipa": "/əkˈnɑlɪdʒɪz/",
+"loai": "động từ",
+"nghia": "thừa nhận, công nhận",
+"vd": "The company acknowledges the security flaw. (Công ty thừa nhận lỗ hổng bảo mật.)"
+},
+{
+"w": "allegations",
+"ipa": "/ˌælɪˈɡeɪʃənz/",
+"loai": "danh từ",
+"nghia": "cáo buộc",
+"vd": "They denied all allegations of wrongdoing. (Họ phủ nhận mọi cáo buộc sai phạm.)"
+},
+{
+"w": "anonymous",
+"ipa": "/əˈnɑnəməs/",
+"loai": "tính từ",
+"nghia": "ẩn danh",
+"vd": "An anonymous donor gave money to the lab. (Một nhà tài trợ ẩn danh đã tặng tiền cho phòng thí nghiệm.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+"link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+"date": "2026-12-18T03:52:29+07:00",
+"desc": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+"sum": "Bộ trưởng Thương mại Howard Lutnick bày tỏ sự ủng hộ mạnh mẽ với CEO Nvidia Jensen Huang trước các chất vấn về an ninh quốc gia. Sự kiện này đáng chú ý vì liên quan đến nhân vật quyền lực ngành bán dẫn.",
+"tvi": "Lutnick ủng hộ CEO Nvidia Jensen Huang đang bị vây hãm",
+"ldvi": "\"Bạn nhận ra điều này điên rồ thế nào đấy,\" một Thượng nghị sĩ nói với Bộ trưởng Thương mại Howard Lutnick, sau khi Lutnick nói rằng ông không biết cách nào mà Jensen Huang của Nvidia lại gây rủi ro cho an ninh quốc gia.",
+"words": [
+{
+"w": "embattled",
+"ipa": "/ɪmˈbætəld/",
+"loai": "tính từ",
+"nghia": "đang gặp khó khăn, bị vây hãm",
+"vd": "The embattled leader faced harsh questions. (Nhà lãnh đạo đang gặp khó khăn phải đối mặt với những câu hỏi hóc búa.)"
+},
+{
+"w": "commerce",
+"ipa": "/ˈkɑmərs/",
+"loai": "danh từ",
+"nghia": "thương mại",
+"vd": "He works at the Department of Commerce. (Anh ấy làm việc tại Bộ Thương mại.)"
+},
+{
+"w": "security",
+"ipa": "/sɪˈkjʊrəti/",
+"loai": "danh từ",
+"nghia": "an ninh, bảo mật",
+"vd": "National security is a top priority. (An ninh quốc gia là ưu tiên hàng đầu.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "Ars Technica",
+"title": "Celebrate the holidays with this nanoscale Christmas tree",
+"link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+"date": "2026-12-18T03:51:14+07:00",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+"desc": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+"sum": "Các nhà khoa học tạo ra cây thông Noel kích thước cấp nano gồm 39 nguyên tử carbon sắp xếp độc đáo. Điều này đáng chú ý vì là một công trình vi cấu trúc mang chủ đề ngày lễ rất sáng tạo.",
+"tvi": "Chào đón ngày lễ với cây thông Noel kích thước nano này",
+"ldvi": "Vi cấu trúc bao gồm 39 nguyên tử carbon được sắp xếp theo hình cây thông Noel.",
+"words": [
+{
+"w": "microstructure",
+"ipa": "/ˈmaɪkroʊˌstrʌktʃər/",
+"loai": "danh từ",
+"nghia": "vi cấu trúc",
+"vd": "The microstructure was analyzed under an electron microscope. (Vi cấu trúc được phân tích dưới kính hiển vi điện tử.)"
+},
+{
+"w": "consists",
+"ipa": "/kənˈsɪsts/",
+"loai": "động từ",
+"nghia": "gồm có, bao gồm",
+"vd": "The team consists of five engineers. (Nhóm gồm có năm kỹ sư.)"
+},
+{
+"w": "arranged",
+"ipa": "/əˈreɪndʒd/",
+"loai": "động từ",
+"nghia": "sắp xếp, bố trí",
+"vd": "The files are arranged alphabetically. (Các tệp được sắp xếp theo thứ tự bảng chữ cái.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+"link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+"date": "2026-12-18T03:15:00+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&strip=all&crop=0,0,100,100",
+"desc": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th."
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Bruce Willis has frontotemporal dementia – here’s what we know about the disease",
+"link": "https://www.psypost.org/bruce-willis-has-frontotemporal-dementia-heres-what-we-know-about-the-disease/",
+"date": "2026-12-18T03:00:12+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2026/12/Bruce-Willis-Emma-Heming.jpg",
+"desc": "In 2022, Bruce Willis was diagnosed with aphasia - difficulty with language and speech. Aphasia can occur for a variety of reasons (most commonly stroke) but for Willis, it is now clear that these speech problems were the early signs of a particularly devastating form of dementia."
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+"link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+"date": "2026-12-18T02:55:41+07:00",
+"desc": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "Ars Technica",
+"title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+"link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+"date": "2026-12-18T02:51:27+07:00",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
+"desc": "Memory production for Apple's in-house modems is expected to begin in 2028."
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Small pipes could be a big business—if Autofac can automate it",
+"link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+"date": "2026-12-18T02:30:32+07:00",
+"desc": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one?"
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "Ars Technica",
+"title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+"link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+"date": "2026-12-18T02:18:22+07:00",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+"desc": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+"sum": "LG công bố phần mềm AI sidekick cho các dòng màn hình năm 2027 của hãng. Tin này đáng chú ý vì nó tích hợp trực tiếp trợ lý ảo chatbot vào không gian hiển thị của màn hình.",
+"tvi": "LG công bố phần mềm \"AI sidekick\" cho các dòng màn hình năm 2027",
+"ldvi": "Với AIbyME, các màn hình mới có thể có một khu vực dành riêng cho chatbot.",
+"words": [
+{
+"w": "announces",
+"ipa": "/əˈnaʊnsɪz/",
+"loai": "động từ",
+"nghia": "thông báo, công bố chính thức",
+"vd": "The company announces a new product today. (Công ty công bố sản phẩm mới hôm nay.)"
+},
+{
+"w": "dedicated",
+"ipa": "/ˈdedɪkeɪtɪd/",
+"loai": "tính từ",
+"nghia": "dành riêng cho mục đích nào đó",
+"vd": "This room is dedicated to studying. (Phòng này dành riêng cho việc học.)"
+},
+{
+"w": "chatbot",
+"ipa": "/ˈtʃætbɑːt/",
+"loai": "danh từ",
+"nghia": "chương trình trò chuyện tự động với AI",
+"vd": "The website uses a chatbot for support. (Trang web dùng chatbot để hỗ trợ.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+"link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+"date": "2026-12-18T02:15:00+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
+"desc": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
+"sum": "Dòng MacBook Air mới nhất hiện đang có mức giá rẻ tương đương thời điểm Black Friday. Điều này đáng chú ý đối với những ai muốn tìm kiếm một cỗ máy mạnh mẽ hơn cho việc chỉnh sửa ảnh và video với mức giá hời.",
+"tvi": "MacBook Air mới nhất nay đã rẻ bằng mức giá trong ngày Black Friday",
+"ldvi": "MacBook Neo của Apple có thể rất hấp dẫn khi đang giảm giá còn 629 USD (giảm 70 USD), nhưng nếu bạn cần thêm chút sức mạnh cho việc chỉnh sửa ảnh hoặc video thỉnh thoảng, đây có thể là thời điểm tốt để đầu tư vào MacBook Air. May thay, dòng MacBook Air M5 13 inch với RAM 16GB và 512GB [...]",
+"words": [
+{
+"w": "tempting",
+"ipa": "/ˈtemptɪŋ/",
+"loai": "tính từ",
+"nghia": "hấp dẫn, đáng thèm muốn",
+"vd": "That offer sounds very tempting. (Lời đề nghị đó nghe rất hấp dẫn.)"
+},
+{
+"w": "occasional",
+"ipa": "/əˈkeɪʒənl/",
+"loai": "tính từ",
+"nghia": "thỉnh thoảng, không thường xuyên",
+"vd": "I make occasional trips to the city. (Tôi thỉnh thoảng có những chuyến đi đến thành phố.)"
+},
+{
+"w": "invest",
+"ipa": "/ɪnˈvest/",
+"loai": "động từ",
+"nghia": "đầu tư tiền hoặc thời gian",
+"vd": "It is wise to invest in good tools. (Đầu tư vào dụng cụ tốt là rất khôn ngoan.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Elite basketball players’ brains show a distinct pattern at rest that scientists link to more efficient thinking",
+"link": "https://www.psypost.org/elite-basketball-players-brains-show-a-distinct-pattern-at-rest-that-scientists-link-to-more-efficient-thinking/",
+"date": "2026-12-18T02:00:11+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2024/12/brain-scans.jpg",
+"desc": "Even at rest, elite basketball players showed more activity in brain regions tied to vision and movement than non-athletes. Regions involved in higher-order thinking were quieter, which researchers interpreted as a sign of more efficient processing.",
+"sum": "Bộ não của các vận động viên bóng rổ ưu tú thể hiện một mô hình hoạt động riêng biệt khi nghỉ ngơi. Phát hiện này liên quan đến khả năng tư duy hiệu quả hơn được các nhà khoa học chỉ ra.",
+"tvi": "Bộ não cầu thủ bóng rổ ưu tú có trạng thái nghỉ ngơi liên quan đến tư duy hiệu quả",
+"ldvi": "Ngay cả khi nghỉ ngơi, các cầu thủ bóng rổ ưu tú vẫn thể hiện hoạt động mạnh hơn ở các vùng não gắn liền với thị giác và chuyển động so với người không chơi thể thao. Các vùng liên quan đến tư duy cấp cao hoạt động ít hơn, được các nhà nghiên cứu diễn giải là dấu hiệu xử lý thông tin hiệu quả hơn.",
+"words": [
+{
+"w": "distinct",
+"ipa": "/dɪˈstɪŋkt/",
+"loai": "tính từ",
+"nghia": "khác biệt rõ rệt, dễ nhận thấy",
+"vd": "The two species have distinct features. (Hai loài có các đặc điểm khác biệt rõ rệt.)"
+},
+{
+"w": "efficient",
+"ipa": "/ɪˈfɪʃnt/",
+"loai": "tính từ",
+"nghia": "hiệu quả, tiết kiệm thời gian công sức",
+"vd": "She found an efficient way to work. (Cô ấy tìm được cách làm việc hiệu quả.)"
+},
+{
+"w": "processing",
+"ipa": "/ˈprɑːsesɪŋ/",
+"loai": "danh từ",
+"nghia": "quá trình xử lý thông tin dữ liệu",
+"vd": "Data processing takes a few seconds. (Việc xử lý dữ liệu mất vài giây.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+"date": "2026-12-18T01:53:08+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
+"desc": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private.",
+"sum": "Nhiều người đang lan truyền các video biến GPT-6.3 Astra thành một cỗ máy giám sát trên mạng xã hội. Điều này đáng chú ý vì mô hình mới này thể hiện khả năng đáng sợ trong việc khai thác thông tin riêng tư.",
+"tvi": "Mọi người đang lan truyền việc biến GPT-6.3 Astra thành máy giám sát",
+"ldvi": "Từ việc đoán mã PIN và đọc khẩu hình miệng đến việc phục hồi tài liệu bị hủy vụn hay giải mã chữ viết tay từ chuyển động của bút, mô hình chủ lực mới nhất của OpenAI dường như sở hữu khả năng kỳ lạ trong việc hé lộ thông tin mà nhiều người có lẽ muốn giữ kín.",
+"words": [
+{
+"w": "surveillance",
+"ipa": "/sɜːrˈveɪləns/",
+"loai": "danh từ",
+"nghia": "sự giám sát, theo dõi chặt chẽ",
+"vd": "The building is under 24-hour surveillance. (Tòa nhà nằm dưới sự giám sát 24/24.)"
+},
+{
+"w": "reconstructing",
+"ipa": "/ˌriːkənˈstrʌktɪŋ/",
+"loai": "động từ",
+"nghia": "tái tạo lại, dựng lại từ mảnh vụn",
+"vd": "Experts are reconstructing the old document. (Các chuyên gia đang phục hồi tài liệu cũ.)"
+},
+{
+"w": "uncanny",
+"ipa": "/ʌnˈkæni/",
+"loai": "tính từ",
+"nghia": "kỳ lạ, phi thường đến mức khó tin",
+"vd": "He has an uncanny knack for languages. (Anh ấy có năng khiếu ngoại ngữ kỳ lạ.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "Ars Technica",
+"title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+"link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+"date": "2026-12-18T01:46:25+07:00",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg",
+"desc": "TikTok plans to appeal the Digital Services Act ruling.",
+"sum": "TikTok bị phạt 2 tỷ USD, mức phạt lớn nhất từ trước đến nay theo luật công nghệ nghiêm ngặt của EU. Tin này đáng chú ý vì phán quyết này đang chuẩn bị được hãng kháng cáo.",
+"tvi": "TikTok bị phạt 2 tỷ USD – mức phạt lớn nhất theo luật công nghệ EU",
+"ldvi": "TikTok có kế hoạch kháng cáo quyết định của Đạo luật Dịch vụ Kỹ thuật số.",
+"words": [
+{
+"w": "fined",
+"ipa": "/faɪnd/",
+"loai": "động từ",
+"nghia": "bị phạt tiền do vi phạm pháp luật",
+"vd": "He was fined for speeding. (Anh ấy bị phạt tiền vì chạy quá tốc độ.)"
+},
+{
+"w": "strict",
+"ipa": "/strɪkt/",
+"loai": "tính từ",
+"nghia": "nghiêm ngặt, nghiêm khắc tuân thủ",
+"vd": "The teacher is very strict about rules. (Giáo viên rất nghiêm khắc về nội quy.)"
+},
+{
+"w": "appeal",
+"ipa": "/əˈpiːl/",
+"loai": "động từ",
+"nghia": "kháng cáo quyết định pháp lý",
+"vd": "The company will appeal the court ruling. (Công ty sẽ kháng cáo phán quyết của tòa án.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "MIT Technology Review",
+"title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+"link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+"date": "2026-12-18T01:30:17+07:00",
+"desc": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort.",
+"sum": "Bài viết bàn về góc nhìn mới về những người tìm kiếm sự trường thọ trong văn hóa đại chúng. Điều này đáng chú ý vì nó thách thức mô típ quen thuộc thường gắn tuổi trẻ vĩnh cửu với sự ích kỷ hoặc cái ác.",
+"tvi": "Người tìm kiếm sự trường thọ thường là kẻ phản diện. Một cặp đôi muốn thay đổi cục diện đó.",
+"ldvi": "Tội nghiệp Demi Moore. Hoặc đúng hơn là nhân vật trung niên của cô trong bộ phim The Substance, người đã phải trải qua những nỗ lực tuyệt vọng và khủng khiếp để lấy lại sắc đẹp và sức sống của tuổi trẻ.",
+"words": [
+{
+"w": "longevity",
+"ipa": "/lɑːnˈdʒevəti/",
+"loai": "Danh từ",
+"nghia": "Sự sống lâu, trường thọ",
+"vd": "Diet and exercise promote longevity. (Chế độ ăn và tập thể dục thúc đẩy sự trường thọ.)"
+},
+{
+"w": "gruesome",
+"ipa": "/ˈɡruːsəm/",
+"loai": "Tính từ",
+"nghia": "Khủng khiếp, rợn người",
+"vd": "The movie contains gruesome scenes. (Bộ phim chứa các cảnh quay rợn người.)"
+},
+{
+"w": "vitality",
+"ipa": "/vaɪˈtæləti/",
+"loai": "Danh từ",
+"nghia": "Sức sống, sinh lực",
+"vd": "She is full of energy and vitality. (Cô ấy tràn đầy năng lượng và sức sống.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Mistral takes aim at China’s open AI dominance with two new models",
+"link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+"date": "2026-12-18T01:29:37+07:00",
+"desc": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+"sum": "Mistral vừa ra mắt hai mô hình AI mã nguồn mở nhỏ gọn mới nhằm cạnh tranh trực tiếp với các đối thủ Trung Quốc. Sự kiện này đáng chú ý vì đánh dấu bước tiến mạnh mẽ của startup Pháp trong cuộc đua AI toàn cầu.",
+"tvi": "Mistral nhắm đến thế thống trị AI mã nguồn mở của Trung Quốc với hai mô hình mới",
+"ldvi": "Startup AI của Pháp Mistral đã phát hành hai mô hình trọng số mở nhỏ hơn, có năng lực cao, cạnh tranh với các đối thủ Trung Quốc về hiệu suất và hiệu quả, khi hãng đặt mục tiêu dẫn đầu biên giới AI.",
+"words": [
+{
+"w": "rival",
+"ipa": "/ˈraɪvl/",
+"loai": "Động từ",
+"nghia": "Cạnh tranh, sánh ngang",
+"vd": "No computer can rival the human brain. (Không máy tính nào sánh được với bộ não con người.)"
+},
+{
+"w": "efficiency",
+"ipa": "/ɪˈfɪʃnsi/",
+"loai": "Danh từ",
+"nghia": "Hiệu suất, hiệu quả",
+"vd": "New software improves work efficiency. (Phần mềm mới cải thiện hiệu suất công việc.)"
+},
+{
+"w": "frontier",
+"ipa": "/frʌnˈtɪr/",
+"loai": "Danh từ",
+"nghia": "Lĩnh vực đi đầu, biên giới",
+"vd": "Space is the final frontier. (Không gian vũ trụ là biên giới cuối cùng.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "econ",
+"src": "NPR Business",
+"title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+"link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+"date": "2026-12-18T01:25:13+07:00",
+"img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg",
+"desc": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+"sum": "Bộ trưởng Thương mại Howard Lutnick đã phải đối mặt với nhiều câu hỏi hóc búa tại Ủy ban Ngân hàng Thượng viện. Tin này đáng chú ý vì xoay quanh mối quan hệ của ông với Nvidia và vấn đề kiểm soát xuất khẩu chip.",
+"tvi": "Trong phiên điều trần gay gắt của Ủy ban Ngân hàng Thượng viện, Lutnick bảo vệ cách tiếp cận của ông đối với Nvidia",
+"ldvi": "Bộ trưởng Thương mại Howard Lutnick đã phải đối mặt với những câu hỏi khó từ Ủy ban Ngân hàng Thượng viện trong một phiên điều trần đặt câu hỏi về mối quan hệ của ông với Nvidia và các con chip của gã khổng lồ công nghệ này đang lách các biện pháp kiểm soát xuất khẩu.",
+"words": [
+{
+"w": "combative",
+"ipa": "/kəmˈbætɪv/",
+"loai": "Tính từ",
+"nghia": "Mang tính chiến đấu, hiếu chiến",
+"vd": "He gave a combative response. (Anh ấy đưa ra một phản hồi mang tính chiến đấu.)"
+},
+{
+"w": "approach",
+"ipa": "/əˈproʊtʃ/",
+"loai": "Danh từ",
+"nghia": "Cách tiếp cận, phương pháp",
+"vd": "We need a new approach to the problem. (Chúng ta cần một cách tiếp cận mới cho vấn đề này.)"
+},
+{
+"w": "subvert",
+"ipa": "/səbˈvɜːrt/",
+"loai": "Động từ",
+"nghia": "Lật đổ, phá hoại, lách luật",
+"vd": "They tried to subvert the government. (Họ đã cố gắng lật đổ chính phủ.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "You can use Claude to dictate text in other apps and websites now",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+"date": "2026-12-18T01:12:25+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100",
+"desc": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+"sum": "Ứng dụng máy tính để bàn của Claude bổ sung tính năng viết nhanh mới cho phép người dùng đọc chính tả trực tiếp trên các ứng dụng khác. Điểm đáng chú ý là sự tiện lợi khi AI tự động gõ văn bản theo giọng nói mà không cần sao chép thủ công.",
+"tvi": "Giờ đây bạn có thể sử dụng Claude để đọc chính tả văn bản trong các ứng dụng và trang web khác",
+"ldvi": "Một tính năng thử nghiệm viết nhanh mới trong ứng dụng máy tính để bàn Claude cho phép bạn yêu cầu AI nhập văn bản khi bạn nói trực tiếp trong các ứng dụng khác trên Windows, Mac và Linux, thay vì sao chép các bản đọc chính tả từ ứng dụng Claude.",
+"words": [
+{
+"w": "dictate",
+"ipa": "/ˈdɪktelt/",
+"loai": "Động từ",
+"nghia": "Đọc cho viết, ra lệnh",
+"vd": "She dictates letters to her secretary. (Cô ấy đọc thư cho thư ký viết lại.)"
+},
+{
+"w": "desktop",
+"ipa": "/ˈdesktɑːp/",
+"loai": "Danh từ",
+"nghia": "Máy tính để bàn",
+"vd": "I prefer working on a desktop. (Tôi thích làm việc trên máy tính để bàn hơn.)"
+},
+{
+"w": "field",
+"ipa": "/fiːld/",
+"loai": "Danh từ",
+"nghia": "Ô trống, lĩnh vực",
+"vd": "Fill in the required fields. (Điền vào các ô bắt buộc.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Lovable now lets you vibe-code native iOS and Android apps",
+"link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+"date": "2026-12-18T01:09:35+07:00",
+"desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+"sum": "Công cụ xây dựng ứng dụng AI Lovable đã mở rộng tính năng sang việc tạo ứng dụng di động nguyên bản cho iOS và Android. Điều này đáng chú ý vì giúp người dùng dễ dàng thiết kế và phát hành ứng dụng di động mà không cần lập trình phức tạp.",
+"tvi": "Lovable giờ đây cho phép bạn lập trình theo cảm hứng các ứng dụng iOS và Android nguyên bản",
+"ldvi": "Trình tạo ứng dụng AI đang mở rộng ra ngoài các ứng dụng web, giúp người dùng tạo, kiểm tra và gửi ứng dụng di động gốc lên kho ứng dụng của Apple và Google.",
+"words": [
+{
+"w": "native",
+"ipa": "/ˈneɪtɪv/",
+"loai": "Tính từ",
+"nghia": "Nguyên bản, nội địa",
+"vd": "The app is native to iOS. (Ứng dụng này vốn dành riêng cho iOS.)"
+},
+{
+"w": "expand",
+"ipa": "/ɪkˈspænd/",
+"loai": "Động từ",
+"nghia": "Mở rộng, phát triển",
+"vd": "The company plans to expand globally. (Công ty có kế hoạch mở rộng toàn cầu.)"
+},
+{
+"w": "submit",
+"ipa": "/səbˈmɪt/",
+"loai": "Động từ",
+"nghia": "Nộp, gửi đi",
+"vd": "Submit your report by Friday. (Nộp báo cáo của bạn trước thứ Sáu.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Fear conditioning damage reversed by psilocybin in animal model",
+"link": "https://www.psypost.org/psilocybin-reduces-fear-memory-in-mice-by-altering-brain-structure/",
+"date": "2026-12-18T01:00:56+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2023/12/psilocybin.jpg",
+"desc": "A single dose of the psychedelic compound psilocybin may help reduce lasting fear responses. New research in mice shows the drug can restore physical brain connections and promote the growth of new neurons in memory-related brain regions.",
+"sum": "Nghiên cứu trên động vật cho thấy psilocybin có khả năng đảo ngược tổn thương do điều kiện hóa nỗi sợ. Phát hiện này đáng chú ý vì mở ra tiềm năng mới trong việc phục hồi kết nối não bộ và điều trị chứng sợ hãi.",
+"tvi": "Tổn thương do điều kiện hóa nỗi sợ được đảo ngược bởi psilocybin ở mô hình động vật",
+"ldvi": "Một liều duy nhất hợp chất gây ảo giác psilocybin có thể giúp giảm phản ứng sợ hãi kéo dài. Nghiên cứu mới ở loài chuột cho thấy loại thuốc này có thể khôi phục các kết nối thể chất trong não và thúc đẩy sự phát triển của các tế bào thần kinh mới ở các vùng não liên quan đến trí nhớ.",
+"words": [
+{
+"w": "psychedelic",
+"ipa": "/ˌsaɪkəˈdelɪk/",
+"loai": "tính từ",
+"nghia": "gây ảo giác",
+"vd": "The study explores the effects of a psychedelic compound. (Nghiên cứu khám phá tác dụng của một hợp chất gây ảo giác.)"
+},
+{
+"w": "restore",
+"ipa": "/rɪˈstɔːr/",
+"loai": "động từ",
+"nghia": "khôi phục",
+"vd": "The treatment can restore brain connections. (Phương pháp điều trị có thể khôi phục kết nối não bộ.)"
+},
+{
+"w": "promote",
+"ipa": "/prəˈmoʊt/",
+"loai": "động từ",
+"nghia": "thúc đẩy",
+"vd": "It helps promote the growth of new neurons. (Nó giúp thúc đẩy sự phát triển của các tế bào thần kinh mới.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Meta’s Muse wants to be the voice of your app",
+"link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+"date": "2026-12-18T01:00:31+07:00",
+"desc": "The same model powering Muse's voice interactions is now available to developers.",
+"sum": "Meta ra mắt mô hình Muse nhằm cung cấp giọng nói tương tác cho các ứng dụng. Điều này đáng chú ý vì giúp các nhà phát triển dễ dàng tích hợp tính năng giọng nói vào sản phẩm của họ.",
+"tvi": "Muse của Meta muốn trở thành giọng nói cho ứng dụng của bạn",
+"ldvi": "Mô hình tương tự cung cấp năng lượng cho các tương tác giọng nói của Muse giờ đây đã có sẵn cho các nhà phát triển.",
+"words": [
+{
+"w": "powering",
+"ipa": "/ˈpaʊərɪŋ/",
+"loai": "động từ",
+"nghia": "cung cấp năng lượng, vận hành",
+"vd": "The model powering the app is very advanced. (Mô hình vận hành ứng dụng rất tiên tiến.)"
+},
+{
+"w": "interactions",
+"ipa": "/ˌɪntərˈækʃnz/",
+"loai": "danh từ",
+"nghia": "tương tác",
+"vd": "Voice interactions make apps easier to use. (Tương tác giọng nói giúp ứng dụng dễ sử dụng hơn.)"
+},
+{
+"w": "available",
+"ipa": "/əˈveɪləbl/",
+"loai": "tính từ",
+"nghia": "có sẵn",
+"vd": "The new tool is now available to developers. (Công cụ mới hiện đã có sẵn cho các nhà phát triển.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Claude will now let you trigger tasks and write emails by voice",
+"link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+"date": "2026-12-18T01:00:08+07:00",
+"desc": "Claude can also now live translate a conversation with another person",
+"sum": "Claude cập nhật tính năng cho phép người dùng kích hoạt tác vụ, viết email bằng giọng nói và dịch trực tiếp cuộc hội thoại. Điểm đáng chú ý là trợ lý AI này ngày càng trở nên đa năng và tiện lợi hơn trong giao tiếp.",
+"tvi": "Claude giờ đây sẽ cho phép bạn kích hoạt tác vụ và viết email bằng giọng nói",
+"ldvi": "Claude giờ đây cũng có thể dịch trực tiếp cuộc trò chuyện với người khác.",
+"words": [
+{
+"w": "trigger",
+"ipa": "/ˈtrɪɡər/",
+"loai": "động từ",
+"nghia": "kích hoạt",
+"vd": "You can trigger tasks using your voice. (Bạn có thể kích hoạt tác vụ bằng giọng nói của mình.)"
+},
+{
+"w": "translate",
+"ipa": "/trænzˈleɪt/",
+"loai": "động từ",
+"nghia": "dịch",
+"vd": "The app can live translate conversations. (Ứng dụng có thể dịch trực tiếp các cuộc trò chuyện.)"
+},
+{
+"w": "conversation",
+"ipa": "/ˌkɑːnvərˈseɪʃn/",
+"loai": "danh từ",
+"nghia": "cuộc trò chuyện",
+"vd": "They had a meaningful conversation. (Họ đã có một cuộc trò chuyện ý nghĩa.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "Ars Technica",
+"title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+"link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+"date": "2026-12-18T00:57:09+07:00",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg",
+"desc": "Is it worth putting some extra power into a standard commuter bike package?",
+"sum": "Đánh giá về mẫu xe đạp điện Ultimate C380+ của Gazelle kết hợp giữa phong cách xe châu Âu và sức mạnh Cấp độ 3. Bài viết đáng chú ý khi xem xét liệu việc tăng thêm sức mạnh cho dòng xe đạp đô thị tiêu chuẩn có đáng giá hay không.",
+"tvi": "Ultimate C380+ của Gazelle: Khi xe đạp châu Âu gặp gỡ Cấp độ 3",
+"ldvi": "Có đáng để đầu tư thêm chút sức mạnh vào một gói xe đạp đi lại tiêu chuẩn không?",
+"words": [
+{
+"w": "commuter",
+"ipa": "/kəˈmjuːtər/",
+"loai": "danh từ",
+"nghia": "người đi lại hàng ngày",
+"vd": "This is a great bike for daily commuters. (Đây là một chiếc xe tuyệt vời cho những người đi làm hàng ngày.)"
+},
+{
+"w": "package",
+"ipa": "/ˈpækɪdʒ/",
+"loai": "danh từ",
+"nghia": "gói sản phẩm, tổng thể",
+"vd": "The whole bike package is impressive. (Tổng thể chiếc xe rất ấn tượng.)"
+},
+{
+"w": "standard",
+"ipa": "/ˈstændərd/",
+"loai": "tính từ",
+"nghia": "tiêu chuẩn",
+"vd": "It comes with standard equipment. (Nó đi kèm với thiết bị tiêu chuẩn.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+"link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+"date": "2026-12-18T00:42:57+07:00",
+"desc": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+"sum": "Ban quản trị Nvidia được yêu cầu ra làm chứng công khai về cáo buộc buôn lậu chip sang Trung Quốc vào năm tới. Vụ việc đáng chú ý vì các nhà lập pháp đang siết chặt quản lý vai trò của Nvidia trong các lệnh cấm vận công nghệ.",
+"tvi": "Ban quản trị của Nvidia được yêu cầu làm chứng công khai về việc buôn lậu chip vào năm tới",
+"ldvi": "Các nhà lập pháp đang vô cùng bức xúc muốn có thêm câu trả lời về vai trò của Nvidia trong cáo buộc buôn lậu chip AI sang Trung Quốc.",
+"words": [
+{
+"w": "exasperated",
+"ipa": "/ɪɡˈzæspəreɪtɪd/",
+"loai": "tính từ",
+"nghia": "bức xúc, bực bội",
+"vd": "Lawmakers grew exasperated with the tech company. (Các nhà lập pháp trở nên bức xúc với công ty công nghệ.)"
+},
+{
+"w": "alleged",
+"ipa": "/əˈledʒd/",
+"loai": "tính từ",
+"nghia": "bị cáo buộc",
+"vd": "They investigated the alleged smuggling. (Họ đã điều tra vụ buôn lậu bị cáo buộc.)"
+},
+{
+"w": "smuggling",
+"ipa": "/ˈsmʌɡlɪŋ/",
+"loai": "danh từ",
+"nghia": "buôn lậu",
+"vd": "Chip smuggling is a serious violation. (Buôn lậu chip là một vi phạm nghiêm trọng.)"
+}
+]
+},
 {
 "lang": "vi",
 "topic": "stock",
@@ -170,7 +1311,7 @@
 "title": "Bộ trưởng Thương mại Mỹ phản ứng gay gắt khi điều trần về bê bối liên quan Nvidia",
 "link": "https://tuoitre.vn/bo-truong-thuong-mai-my-phan-ung-gay-gat-khi-dieu-tran-ve-be-boi-lien-quan-nvidia-10026121723123276.htm",
 "date": "2026-12-17T23:56:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/afp20261217e2uj9qhv1midres776608724-17975238914891815289920-38-0-788-1200-crop-17975239109701846621707.jpg",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/afp20261217e2uj9qhv1midres776608724-17975238914891815289920-165-149-800-1165-crop-17975456881641229696790.jpg",
 "desc": "Phiên điều trần của Bộ trưởng Thương mại Mỹ Howard Lutnick diễn ra vài tuần sau khi CEO Nvidia Jensen Huang trải qua các cuộc điều trần tương tự tại Quốc hội Mỹ.",
 "sum": "Bộ trưởng Thương mại Mỹ có phản ứng gay gắt trong phiên điều trần về bê bối liên quan Nvidia. Sự kiện thu hút chú ý sau các cuộc điều trần của CEO Nvidia tại Quốc hội."
 },
@@ -212,42 +1353,6 @@
 },
 {
 "lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-"link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-"date": "2026-12-17T23:32:31+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while the Edge […]",
-"sum": "Fitbit Air và Fitbit Edge lần đầu tiên được giảm giá, mang đến cơ hội cho người dùng theo dõi sức khỏe với chi phí thấp hơn. Đây là đợt giảm giá đầu tiên kể từ khi các thiết bị này ra mắt.",
-"tvi": "Fitbit Air và Fitbit Edge đều được giảm giá lần đầu tiên",
-"ldvi": "Đối với bất kỳ ai muốn theo dõi tiến trình tập luyện trong năm mới, Fitbit Air và Fitbit Edge hiện đang được bán với giá lần lượt là 89,99 đô la và 149,99 đô la, đánh dấu đợt giảm giá đầu tiên mà chúng tôi thấy trên cả hai thiết bị theo dõi thể dục này.",
-"words": [
-{
-"w": "respectively",
-"ipa": "/rɪˈspɛktɪvli/",
-"loai": "trạng từ",
-"nghia": "tương ứng",
-"vd": "John and Mary are 20 and 25, respectively. (John và Mary lần lượt là 20 và 25 tuổi.)"
-},
-{
-"w": "discount",
-"ipa": "/ˈdɪskaʊnt/",
-"loai": "danh từ",
-"nghia": "sự giảm giá",
-"vd": "Students get a 10% discount on tickets. (Sinh viên được giảm giá 10% vé.)"
-},
-{
-"w": "tracker",
-"ipa": "/ˈtrækər/",
-"loai": "danh từ",
-"nghia": "thiết bị theo dõi",
-"vd": "He uses a fitness tracker to count his steps. (Anh ấy dùng thiết bị theo dõi thể dục để đếm bước chân.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "mind",
 "src": "PsyPost",
 "title": "Teens who play music lean slightly further left as adults, and psychologists point to a specific personality trait",
@@ -284,73 +1389,36 @@
 },
 {
 "lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "The Halide camera app is now faster at capturing photos",
-"link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-"date": "2026-12-17T22:50:56+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/halide1_4cf5fb.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update […]",
-"sum": "Ứng dụng camera Halide vừa cập nhật phiên bản Mark III giúp chụp ảnh nhanh hơn đáng kể. Điểm đáng chú ý là tính năng Process Zero giờ đây nhanh gấp 5 lần nhờ bỏ qua xử lý AI của Apple.",
-"tvi": "Ứng dụng camera Halide hiện chụp ảnh nhanh hơn",
-"ldvi": "Ứng dụng camera Halide của Lux Optics dành cho iPhone và iPad vừa được tăng tốc đáng kể khi chụp ảnh như một phần của bản cập nhật Halide Mark III được phát hành hôm qua. Việc chụp ảnh bằng tùy chọn Process Zero của ứng dụng, vốn bỏ qua tất cả các tính năng xử lý hình ảnh và AI của Apple, hiện nhanh hơn 500 phần trăm, trong khi bản cập nhật hôm qua […]",
+"topic": "mind",
+"src": "Greater Good",
+"title": "The Top 10 Insights From the “Science of a Meaningful Life” in 2026",
+"link": "https://greatergood.berkeley.edu/article/item/the_top_10_insights_from_the_science_of_a_meaningful_life_in_2026",
+"date": "2026-12-17T22:50:00+07:00",
+"desc": "When things feel stuck—whether in our own lives or in our collective existence as a society—something has to change. Many of this year’s top scientific insights question behaviors that many of us fall into or big ideas we may have taken for granted.",
+"sum": "Bài viết tổng hợp 10 góc nhìn khoa học hàng đầu trong năm 2026 về cuộc sống ý nghĩa. Nội dung đáng chú ý vì nó thách thức những hành vi quen thuộc và ý tưởng mà chúng ta thường mặc định trong đời sống.",
+"tvi": "10 góc nhìn hàng đầu từ \"Khoa học về một cuộc sống ý nghĩa\" trong năm 2026",
+"ldvi": "Khi mọi thứ dường như bế tắc — dù trong cuộc sống cá nhân hay sự tồn tại chung của chúng ta với tư cách là một xã hội — điều gì đó phải thay đổi. Nhiều góc nhìn khoa học hàng đầu năm nay đặt câu hỏi về những hành vi mà nhiều người trong chúng ta mắc phải hoặc những ý tưởng lớn mà chúng ta có thể đã coi là hiển nhiên.",
 "words": [
 {
-"w": "boost",
-"ipa": "/buːst/",
-"loai": "danh từ",
-"nghia": "sự thúc đẩy, sự tăng cường",
-"vd": "The new update gave the app a speed boost. (Bản cập nhật mới đã giúp ứng dụng tăng tốc.)"
+"w": "insights",
+"ipa": "/ˈɪnˌsaɪts/",
+"loai": "Danh từ",
+"nghia": "Góc nhìn sâu sắc, sự thấu hiểu",
+"vd": "The report provides valuable insights into consumer behavior. (Báo cáo cung cấp những góc nhìn có giá trị về hành vi người tiêu dùng.)"
 },
 {
-"w": "capturing",
-"ipa": "/ˈkæptʃərɪŋ/",
-"loai": "động từ",
-"nghia": "ghi lại, chụp lại",
-"vd": "She is capturing photos of the sunset. (Cô ấy đang chụp lại những bức ảnh hoàng hôn.)"
+"w": "collective",
+"ipa": "/kəˈlɛktɪv/",
+"loai": "Tính từ",
+"nghia": "Chung, tập thể",
+"vd": "This is our collective responsibility. (Đây là trách nhiệm chung của chúng ta.)"
 },
 {
-"w": "processing",
-"ipa": "/ˈprɑːsesɪŋ/",
-"loai": "danh từ",
-"nghia": "quá trình xử lý",
-"vd": "Data processing takes a few seconds. (Quá trình xử lý dữ liệu mất vài giây.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-"link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-"date": "2026-12-17T22:41:55+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25378910/STK088_SPOTIFY_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won't […]",
-"sum": "Spotify đang triển khai tính năng cho phép người dùng tải tệp nhạc cá nhân lên đám mây để nghe trên nhiều thiết bị. Điều này đáng chú ý vì nó giúp người dùng đồng bộ hóa thư viện nhạc riêng trên điện thoại, loa thông minh và TV.",
-"tvi": "Spotify sẽ cho phép bạn phát trực tuyến các tệp nhạc và podcast cá nhân ở mọi nơi",
-"ldvi": "Spotify đang triển khai bản cập nhật tệp cục bộ trên thiết bị di động và máy tính để bàn cho người dùng miễn phí và Premium, cho phép bạn tải âm thanh từ thiết bị của mình lên đám mây để có thể nghe trên các thiết bị khác, như điện thoại, loa thông minh, TV hoặc bất kỳ nơi nào khác mà bạn có thể phát trực tuyến Spotify. Âm thanh đã tải lên sẽ không […]",
-"words": [
-{
-"w": "rolling out",
-"ipa": "/ˈroʊlɪŋ aʊt/",
-"loai": "cụm động từ",
-"nghia": "triển khai, giới thiệu sản phẩm mới",
-"vd": "The company is rolling out a new service. (Công ty đang triển khai một dịch vụ mới.)"
-},
-{
-"w": "local files",
-"ipa": "/ˈloʊkl faɪlz/",
-"loai": "danh từ",
-"nghia": "tệp tin lưu trữ cục bộ trên máy",
-"vd": "You can play local files on the player. (Bạn có thể phát các tệp tin cục bộ trên trình phát.)"
-},
-{
-"w": "stream",
-"ipa": "/striːm/",
-"loai": "động từ",
-"nghia": "phát trực tuyến",
-"vd": "We stream movies every weekend. (Chúng tôi phát trực tuyến phim mỗi cuối tuần.)"
+"w": "taken for granted",
+"ipa": "/ˈteɪkən fɔr ˈɡræntɪd/",
+"loai": "Cụm động từ",
+"nghia": "Coi là hiển nhiên, xem nhẹ",
+"vd": "Never take your health for granted. (Đừng bao giờ coi sức khỏe của mình là hiển nhiên.)"
 }
 ]
 },
@@ -426,76 +1494,26 @@
 ]
 },
 {
-"lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-"link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-"date": "2026-12-17T22:00:00+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
-"sum": "Meredith Whittaker, chủ tịch Signal Foundation, cảnh báo rằng trí tuệ nhân tạo có thể đe dọa quyền riêng tư của tin nhắn trong vòng hai năm tới. Đây là lời cảnh báo đáng chú ý từ một chuyên gia hàng đầu về cả bảo mật và AI.",
-"tvi": "Meredith Whittaker của Signal cảnh báo AI có thể chấm dứt tin nhắn riêng tư trong vòng hai năm",
-"ldvi": "Hôm nay, tôi trò chuyện với Meredith Whittaker, chủ tịch Signal Foundation, tổ chức phi lợi nhuận giám sát ứng dụng tin nhắn mã hóa Signal. Meredith cũng là đồng sáng lập và cố vấn trưởng của AI Now Institute, một nhóm nghiên cứu AI độc lập.",
-"words": [
-{
-"w": "warns",
-"ipa": "/wɔrnz/",
-"loai": "động từ",
-"nghia": "cảnh báo về nguy cơ hoặc mối đe dọa",
-"vd": "The weather service warns of a storm. (Dịch vụ thời tiết cảnh báo về một cơn bão.)"
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
+"link": "https://vneconomy.vn/khoi-ngoai-tiep-tuc-xa-hang-ban-rong-744-ty.htm",
+"date": "2026-12-17T21:55:09+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/17/3000479d1f85457d9ee050c4887649ab-144651.png?w=1200&h=630&mode=crop",
+"desc": "Khối ngoại tiếp tục bán ròng 744,1 tỷ đồng trong phiên hôm nay. FPT được mua ròng mạnh nhất với 103,2 tỷ đồng, theo sau là GMD và NAF. Ở chiều ngược lại, TCB bị bán ròng 93,6 tỷ đồng, VIC bị bán ròng 79,2 tỷ đồng và ACB bị bán ròng 74,7 tỷ đồng.",
+"sum": "Khối ngoại tiếp tục phiên bán ròng mạnh với giá trị 744,1 tỷ đồng trên thị trường chứng khoán. Đáng chú ý, trong khi FPT được mua ròng nhiều nhất thì các mã như TCB, VIC và ACB lại chịu áp lực xả hàng lớn."
 },
 {
-"w": "oversees",
-"ipa": "/ˌoʊvərˈsiːz/",
-"loai": "động từ",
-"nghia": "giám sát, quản lý công việc",
-"vd": "She oversees the entire project. (Cô ấy giám sát toàn bộ dự án.)"
-},
-{
-"w": "encrypted",
-"ipa": "/ɪnˈkrɪptɪd/",
-"loai": "tính từ",
-"nghia": "được mã hóa để bảo mật",
-"vd": "The app uses encrypted messaging. (Ứng dụng sử dụng tin nhắn được mã hóa.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "GTA VI had the biggest game launch in US history",
-"link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-"date": "2026-12-17T21:54:28+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it's already […]",
-"sum": "Grand Theft Auto VI đã xác lập kỷ lục là tựa game có màn ra mắt thành công nhất lịch sử Mỹ về doanh thu. Thông tin này khẳng định sức hút khổng lồ của thương hiệu game từ Rockstar sau thời gian dài chờ đợi.",
-"tvi": "GTA VI có màn ra mắt game lớn nhất trong lịch sử Mỹ",
-"ldvi": "Chúng ta đã biết rằng Grand Theft Auto VI có ngày ra mắt rất thành công, và một tháng sau, chúng ta có thêm chi tiết về mức độ thành công của tựa game được mong đợi từ lâu này của Rockstar. Theo công ty phân tích Circana, GTA VI có màn ra mắt trò chơi điện tử lớn nhất trong lịch sử Mỹ về doanh số bán hàng, và nó đã...",
-"words": [
-{
-"w": "launch",
-"ipa": "/lɔntʃ/",
-"loai": "danh từ",
-"nghia": "sự ra mắt, giới thiệu sản phẩm mới",
-"vd": "The product launch was successful. (Sự kiện ra mắt sản phẩm đã thành công.)"
-},
-{
-"w": "long-awaited",
-"ipa": "/ˌlɔːŋ əˈweɪtɪd/",
-"loai": "tính từ",
-"nghia": "được mong đợi từ lâu",
-"vd": "The long-awaited sequel is finally here. (Phần tiếp theo được mong đợi từ lâu cuối cùng đã ra mắt.)"
-},
-{
-"w": "analyst",
-"ipa": "/ˈænəlɪst/",
-"loai": "danh từ",
-"nghia": "nhà phân tích",
-"vd": "The analyst predicts market growth. (Nhà phân tích dự đoán sự tăng trưởng thị trường.)"
-}
-]
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Lương 5,3 triệu đồng/tháng ở Hà Nội, TP.HCM: Chưa đủ nuôi con, khó đạt mức sinh thay thế",
+"link": "https://vneconomy.vn/luong-53-trieu-dongthang-o-ha-noi-tphcm-chua-du-nuoi-con-kho-dat-muc-sinh-thay-the.htm",
+"date": "2026-12-17T21:53:20+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/17/6e82084c2e4c4285bcb3019dc54546ae-144545.jpg?w=1200&h=630&mode=crop",
+"desc": "Mức sinh của Việt Nam năm 2026 giảm xuống còn 1,9 con/phụ nữ, tiếp tục dưới mức sinh thay thế. Các chuyên gia cảnh báo, khi thu nhập chưa đủ nuôi con, thì khó cải thiện xu hướng giảm sinh trong thời gian tới...",
+"sum": "Mức lương 5,3 triệu đồng/tháng tại các đô thị lớn được nhận định là chưa đủ nuôi con, góp phần khiến mức sinh của Việt Nam tiếp tục giảm dưới mức thay thế. Vấn đề này rất đáng chú ý đối với các nhà hoạch định chính sách khi áp lực kinh tế ảnh hưởng trực tiếp đến quyết định sinh con."
 },
 {
 "lang": "vi",
@@ -537,55 +1555,9 @@
 "title": "Vì sao hãng tăng chuyến nhưng vé máy bay Tết tuyến Thanh Hóa, Vinh vẫn cạn sớm?",
 "link": "https://tuoitre.vn/vi-sao-hang-tang-chuyen-nhung-ve-may-bay-tet-tuyen-thanh-hoa-vinh-van-can-som-100261217204100563.htm",
 "date": "2026-12-17T21:38:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/178671003767363158264883337206986315826488333720698e791391f89e55025080d449ca43f64ed-17975120635601198751332-0-0-1600-2560-crop-1797514523487751884847.jpg",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/30049-1797546537413408979277-80-0-1469-2224-crop-17975465733852135461822.png",
 "desc": "Các hãng bay tăng thêm khoảng 1,5 triệu ghế so với Tết năm ngoái, giá vé rẻ nhất trục TP.HCM - Hà Nội gần như đi ngang nhưng vé phổ thông về Thanh Hóa, Vinh ngày 25 đến 28 tháng Chạp vẫn cạn sớm như mùa trước.",
 "sum": "Vé máy bay Tết tuyến Thanh Hóa và Vinh cạn vé sớm dù các hãng đã tăng chuyến. Tình trạng này diễn ra do nhu cầu tập trung cao độ vào những ngày cận Tết."
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-"link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-"date": "2026-12-17T21:30:22+07:00",
-"desc": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-"sum": "Bộ trưởng Thương mại Howard Lutnick phải điều trần trước Thượng viện về việc chậm trễ đưa Megaspeed vào danh sách đen. Vụ việc gây tranh cãi vì các cơ quan chức năng đã thúc giục hành động từ trước đó.",
-"tvi": "Lutnick điều trần về sự chậm trễ của Megaspeed khi các thượng nghị sĩ hỏi: 'Ai biết gì và khi nào?'",
-"ldvi": "Bộ trưởng Thương mại Howard Lutnick điều trần trước Ủy ban Ngân hàng Thượng viện về vụ bê bối Nvidia khi các thượng nghị sĩ chất vấn ông về lý do Bộ Thương mại trì hoãn việc đưa Megaspeed vào danh sách đen mặc dù bốn cơ quan đã thúc giục hành động.",
-"words": [
-{
-"w": "testifies",
-"ipa": "/ˈtɛstɪˌfaɪz/",
-"loai": "động từ",
-"nghia": "làm chứng, điều trần tại tòa hoặc cơ quan",
-"vd": "He testifies before the committee. (Ông ấy điều trần trước ủy ban.)"
-},
-{
-"w": "scandal",
-"ipa": "/ˈskændl/",
-"loai": "danh từ",
-"nghia": "vụ bê bối, sự kiện gây tai tiếng",
-"vd": "The scandal damaged his reputation. (Vụ bê bối đã làm tổn hại danh tiếng của ông ấy.)"
-},
-{
-"w": "blacklisting",
-"ipa": "/ˈblæklɪstɪŋ/",
-"loai": "danh từ",
-"nghia": "đưa vào danh sách đen, cấm vận",
-"vd": "Blacklisting the company affected trade. (Việc đưa công ty vào danh sách đen đã ảnh hưởng đến thương mại.)"
-}
-]
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
-"link": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
-"date": "2026-12-17T21:20:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/IMG-8706-PNG-1797515900-5390-1797515960.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=jrZ-82GMt14gJcjRhKBhOQ",
-"desc": "HD Securities phân phối thành công gần 121,8 triệu cổ phiếu, huy động hơn 4.737 tỷ đồng, với khối lượng đăng ký mua hợp lệ cao gấp 3,39 lần lượng chào bán.",
-"sum": "HD Securities đã huy động thành công hơn 4.737 tỷ đồng thông qua đợt IPO với nhu cầu mua cổ phiếu vượt xa lượng chào bán. Sự kiện này đáng chú ý vì cho thấy sức hút lớn của doanh nghiệp đối với các nhà đầu tư trên thị trường chứng khoán."
 },
 {
 "lang": "en",
@@ -673,78 +1645,6 @@
 {
 "lang": "en",
 "topic": "tech",
-"src": "The Verge",
-"title": "GTA VI has made me obsessed with virtual photography",
-"link": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-"date": "2026-12-17T21:00:00+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1a24c08044126-screenshotUrl.jpeg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-level heist planners, or efficient killers on the level of…",
-"sum": "Bài viết chia sẻ trải nghiệm cá nhân về việc chụp ảnh trong thế giới ảo của GTA VI. Điều này đáng chú ý vì nó cho thấy chiều sâu và sự đa dạng trong cách người chơi tương tác với thế giới mở của trò chơi.",
-"tvi": "GTA VI khiến tôi bị ám ảnh với nhiếp ảnh ảo",
-"ldvi": "Grand Theft Auto VI giống như một khối đá nguyên khối bị chôn vùi đang nhô ra từ cát bụi của thời đại hiện nay, nơi người chơi liên tục khám phá ra những điều mới mẻ. Một câu nói phổ biến là \"mọi người đang chơi một trò chơi khác nhau\" - những người quan sát chim chóc tận tụy, những người lập kế hoạch cướp bóc tầm cỡ Ocean's Eleven, hoặc những sát thủ hiệu quả ngang tầm với...",
-"words": [
-{
-"w": "monolith",
-"ipa": "/ˈmɑːnəˌlɪθ/",
-"loai": "Danh từ",
-"nghia": "Khối đá lớn, vật thể khổng lồ, cứng nhắc",
-"vd": "The new skyscraper stood like a monolith in the city. (Tòa nhà chọc trời mới đứng sừng sững như một khối đá khổng lồ giữa thành phố.)"
-},
-{
-"w": "zeitgeist",
-"ipa": "/ˈzaɪtˌɡaɪst/",
-"loai": "Danh từ",
-"nghia": "Tinh thần, xu hướng của thời đại",
-"vd": "The movie perfectly captured the zeitgeist of the 90s. (Bộ phim đã nắm bắt hoàn hảo tinh thần của thập niên 90.)"
-},
-{
-"w": "refrain",
-"ipa": "/rɪˈfreɪn/",
-"loai": "Danh từ",
-"nghia": "Điệp khúc, câu nói được lặp lại nhiều lần",
-"vd": "The refrain of the song was very catchy. (Điệp khúc của bài hát rất bắt tai.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-"link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-"date": "2026-12-17T20:30:00+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.",
-"sum": "Các ngân hàng lớn cảnh báo khách hàng rằng họ sẽ không chịu trách nhiệm nếu AI tự ý thực hiện giao dịch. Đây là vấn đề pháp lý quan trọng khi AI ngày càng được tích hợp sâu vào tài chính cá nhân.",
-"tvi": "Ai chịu trách nhiệm cho hành động của AI với tiền của bạn? Không ai chắc chắn cả",
-"ldvi": "Trong vài tháng qua, các tổ chức tài chính bao gồm Citibank, Bank of America và JPMorgan Chase đều đã cảnh báo khách hàng của họ: Nếu bạn cấp quyền truy cập tài khoản cho một tác nhân AI, đừng đến than vãn với chúng tôi.",
-"words": [
-{
-"w": "financial institutions",
-"ipa": "/faɪˈnænʃəl ˌɪnstɪˈtuːʃənz/",
-"loai": "Cụm danh từ",
-"nghia": "Các tổ chức tài chính",
-"vd": "Financial institutions are tightening security measures. (Các tổ chức tài chính đang thắt chặt các biện pháp bảo mật.)"
-},
-{
-"w": "access",
-"ipa": "/ˈækses/",
-"loai": "Danh từ/Động từ",
-"nghia": "Quyền truy cập, tiếp cận",
-"vd": "He has access to confidential files. (Anh ấy có quyền truy cập vào các tệp tin mật.)"
-},
-{
-"w": "responsible",
-"ipa": "/rɪˈspɑːnsəbəl/",
-"loai": "Tính từ",
-"nghia": "Chịu trách nhiệm",
-"vd": "Who is responsible for this error? (Ai chịu trách nhiệm cho lỗi này?)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
 "src": "MIT Technology Review",
 "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
 "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
@@ -775,42 +1675,6 @@
 "loai": "Danh từ",
 "nghia": "Sự kiểm soát, nắm giữ chặt",
 "vd": "The government has a tight grip on the industry. (Chính phủ kiểm soát chặt chẽ ngành công nghiệp này.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-"link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-"date": "2026-12-17T20:07:21+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users.",
-"sum": "TikTok bị EU phạt kỷ lục 1,6 tỷ USD vì thiết kế gây nghiện. Vụ việc này đánh dấu bước ngoặt trong việc quản lý các nền tảng mạng xã hội dựa trên tác động tâm lý người dùng.",
-"tvi": "TikTok bị phạt kỷ lục 1,6 tỷ USD tại EU vì thiết kế 'gây nghiện'",
-"ldvi": "TikTok đã bị phạt 1,91 tỷ euro (khoảng 1,6 tỷ USD) theo luật bảo vệ trực tuyến của Liên minh châu Âu vì \"phớt lờ tác động có hại từ thiết kế gây nghiện của mình\" đối với người dùng.",
-"words": [
-{
-"w": "record",
-"ipa": "/ˈrekərd/",
-"loai": "Tính từ",
-"nghia": "Kỷ lục",
-"vd": "The company reported record profits. (Công ty đã báo cáo lợi nhuận kỷ lục.)"
-},
-{
-"w": "neglecting",
-"ipa": "/nɪˈɡlektɪŋ/",
-"loai": "Động từ",
-"nghia": "Phớt lờ, bỏ bê",
-"vd": "He was neglecting his duties at work. (Anh ấy đã bỏ bê nhiệm vụ tại nơi làm việc.)"
-},
-{
-"w": "addictive",
-"ipa": "/əˈdɪktɪv/",
-"loai": "Tính từ",
-"nghia": "Gây nghiện",
-"vd": "Social media can be highly addictive. (Mạng xã hội có thể gây nghiện cao.)"
 }
 ]
 },
@@ -860,42 +1724,6 @@
 "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/anh4-1-1797488751111304938556-76-0-1676-2560-crop-17974894410562122953075.jpg",
 "desc": "Phó Thủ tướng Chính phủ Hồ Quốc Dũng đề nghị giải quyết vướng mắc về đất đai, hạn chế thu hồi đất của Tập đoàn Công nghiệp Cao su Việt Nam (VRG) để giao cho các dự án tư nhân. Đất của Nhà nước chỉ được đền bù khoảng 80 triệu đồng/ha khi giá thị trường trên 3 tỉ đồng/ha.",
 "sum": "Phó Thủ tướng Hồ Quốc Dũng đề xuất hạn chế thu hồi đất của Tập đoàn Cao su Việt Nam (VRG) để giao cho các dự án tư nhân nhằm giải quyết bất cập về giá đền bù. Vấn đề này đáng chú ý vì sự chênh lệch lớn giữa giá đền bù nhà nước và giá thị trường đang gây khó khăn cho quản lý đất đai."
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "Your Govee smart Christmas lights could have given a hacker your home address",
-"link": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-"date": "2026-12-17T20:00:00+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/govee-xmas-lights-render.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized […]",
-"sum": "Đèn thông minh Govee từng gặp lỗ hổng bảo mật nghiêm trọng làm lộ địa chỉ nhà người dùng. Tin này đáng chú ý vì cảnh báo rủi ro bảo mật của các thiết bị nhà thông minh phổ biến.",
-"tvi": "Đèn Giáng sinh thông minh Govee của bạn có thể đã làm lộ địa chỉ nhà cho hacker",
-"ldvi": "Đã đến mùa mà bạn có thể ghen tị với ngôi nhà rực rỡ sắc màu lễ hội của hàng xóm. Có lẽ đã đến lúc thêm một dải đèn LED thông minh? Nhưng trước khi mua, bạn có thể muốn nghe cách Govee, một trong những thương hiệu dẫn đầu phân khúc này, đã xử lý một sự cố bảo mật nghiêm trọng. Vào tháng 10, một hacker đã nhận ra […]",
-"words": [
-{
-"w": "festive",
-"ipa": "/ˈfestɪv/",
-"loai": "tính từ",
-"nghia": "thuộc về lễ hội, vui vẻ",
-"vd": "The city was in a festive mood. (Thành phố đang trong không khí lễ hội.)"
-},
-{
-"w": "snafu",
-"ipa": "/ˈsnæfuː/",
-"loai": "danh từ",
-"nghia": "sự hỗn loạn, tình trạng lộn xộn",
-"vd": "The event was a total snafu. (Sự kiện là một mớ hỗn độn hoàn toàn.)"
-},
-{
-"w": "category",
-"ipa": "/ˈkætəɡɔːri/",
-"loai": "danh từ",
-"nghia": "hạng mục, loại",
-"vd": "This product belongs to a new category. (Sản phẩm này thuộc về một hạng mục mới.)"
-}
-]
 },
 {
 "lang": "en",
@@ -1177,42 +2005,6 @@
 },
 {
 "lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "Tesla spent 2026 quietly quitting the car business",
-"link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-"date": "2026-12-17T19:00:00+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab.",
-"sum": "Bài viết phân tích việc Tesla dần chuyển hướng kinh doanh khỏi mảng xe hơi truyền thống trong năm 2026. Đây là thông tin đáng chú ý vì nó cho thấy sự thay đổi chiến lược lớn của Elon Musk.",
-"tvi": "Tesla đã lặng lẽ từ bỏ ngành kinh doanh xe hơi trong năm 2026",
-"ldvi": "Khi Elon Musk bước lên sân khấu tại cuộc họp cổ đông thường niên của Tesla ở Austin, Texas, đầu tháng này, ông được tháp tùng bởi hai thành viên mới nhất của gia đình: chiếc Roadster được cải tiến và Cybercab.",
-"words": [
-{
-"w": "Quietly quitting",
-"ipa": "/ˈkwaɪətli ˈkwɪtɪŋ/",
-"loai": "Cụm động từ",
-"nghia": "Lặng lẽ từ bỏ, giảm bớt sự tập trung",
-"vd": "He is quietly quitting his role. (Anh ấy đang lặng lẽ từ bỏ vai trò của mình.)"
-},
-{
-"w": "Shareholder",
-"ipa": "/ˈʃɛrˌhoʊldər/",
-"loai": "Danh từ",
-"nghia": "Cổ đông, người sở hữu cổ phần công ty",
-"vd": "The shareholder meeting was intense. (Cuộc họp cổ đông diễn ra rất căng thẳng.)"
-},
-{
-"w": "Revamped",
-"ipa": "/ˌriˈvæmpt/",
-"loai": "Tính từ",
-"nghia": "Được cải tiến, làm mới lại",
-"vd": "They launched a revamped website. (Họ đã ra mắt một trang web được cải tiến.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "sci",
 "src": "ScienceDaily",
 "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
@@ -1334,42 +2126,6 @@
 "loai": "Cụm từ",
 "nghia": "Rất nhiều (cách nói nhấn mạnh)",
 "vd": "I know an awful lot about cars. (Tôi biết rất nhiều về xe hơi.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Childhood sadness isn’t always a phase kids simply outgrow—it’s linked to less satisfying adult romance, psychologists find",
-"link": "https://www.psypost.org/childhood-sadness-isnt-always-a-phase-kids-simply-outgrow-its-linked-to-less-satisfying-adult-romance-psychologists-find/",
-"date": "2026-12-17T18:00:58+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2026/12/sad-boy-1.jpg",
-"desc": "In a survey of 217 young adults, recalled childhood sadness was tied to lower romantic satisfaction largely through poorer adult well-being. Surprisingly, trouble managing emotions showed no direct link on its own.",
-"sum": "Nghiên cứu cho thấy nỗi buồn thời thơ ấu có liên quan đến sự kém hài lòng trong các mối quan hệ lãng mạn khi trưởng thành. Điều này đáng chú ý vì nó bác bỏ quan điểm cho rằng trẻ em sẽ tự nhiên vượt qua nỗi buồn mà không để lại hậu quả lâu dài.",
-"tvi": "Nỗi buồn thời thơ ấu không phải lúc nào cũng là giai đoạn trẻ tự vượt qua—nó liên quan đến sự lãng mạn kém hài lòng khi trưởng thành, các nhà tâm lý học phát hiện",
-"ldvi": "Trong một cuộc khảo sát với 217 người trẻ tuổi, nỗi buồn thời thơ ấu được nhớ lại có liên quan đến sự hài lòng trong tình cảm thấp hơn, chủ yếu do sức khỏe tinh thần kém hơn khi trưởng thành. Đáng ngạc nhiên là khó khăn trong việc quản lý cảm xúc không cho thấy mối liên hệ trực tiếp nào.",
-"words": [
-{
-"w": "Outgrow",
-"ipa": "/ˌaʊtˈɡroʊ/",
-"loai": "Động từ",
-"nghia": "Lớn lên và bỏ được thói quen/tính cách cũ",
-"vd": "He will outgrow this fear. (Cậu bé sẽ lớn lên và vượt qua nỗi sợ này.)"
-},
-{
-"w": "Linked to",
-"ipa": "/lɪŋkt tu/",
-"loai": "Cụm động từ",
-"nghia": "Có liên quan đến",
-"vd": "Smoking is linked to cancer. (Hút thuốc có liên quan đến ung thư.)"
-},
-{
-"w": "Recalled",
-"ipa": "/rɪˈkɔld/",
-"loai": "Tính từ/Động từ",
-"nghia": "Được nhớ lại, hồi tưởng lại",
-"vd": "The recalled event was painful. (Sự kiện được nhớ lại đó rất đau buồn.)"
 }
 ]
 },
@@ -1524,11 +2280,11 @@
 "lang": "en",
 "topic": "econ",
 "src": "NPR Business",
-"title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+"title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
 "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
 "date": "2026-12-17T17:00:00+07:00",
-"img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F5d%2Fd4f5c74e4bc787cb9d70349f9bc3%2Fgettyimages-2296632513.jpg",
-"desc": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+"img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7587x5058+0+0/resize/7587x5058!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F80%2Fe4%2F21d9274b4a9cbc5f40e1f67c0e98%2Fgettyimages-2309642087.jpg",
+"desc": "Lutnick was questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
 "sum": "Bộ trưởng Thương mại Howard Lutnick đang phải đối mặt với các câu hỏi từ Thượng viện về việc thực thi kiểm soát xuất khẩu. Vụ việc liên quan đến bê bối buôn lậu chip sang Trung Quốc của Nvidia.",
 "tvi": "XEM TRỰC TIẾP: Bộ trưởng Thương mại Howard Lutnick điều trần trước Thượng viện giữa bê bối Nvidia",
 "ldvi": "Lutnick sẽ bị chất vấn về cách chính quyền Trump thực thi các biện pháp kiểm soát xuất khẩu và những gì các quan chức cấp cao biết về việc buôn lậu chip sang Trung Quốc, giữa bối cảnh bê bối đang diễn ra xung quanh gã khổng lồ bán dẫn Nvidia.",
@@ -1623,39 +2379,6 @@
 "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797496982646-17974969834681425743341.png",
 "desc": "Chiều mua, FPT dẫn đầu chiều mua ròng với giá trị khoảng 103 tỷ đồng, vượt xa các mã còn lại.",
 "sum": "Khối ngoại vừa bán ròng hơn 700 tỷ đồng, trong đó tập trung xả mạnh các mã cổ phiếu ngành ngân hàng. Động thái này đáng chú ý vì cho thấy áp lực rút vốn và sự thận trọng của nhà đầu tư nước ngoài trên thị trường chứng khoán."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Ngành khách sạn hướng tới phát triển xanh và bền vững",
-"link": "https://vneconomy.vn/nganh-khach-san-huong-toi-phat-trien-xanh-va-ben-vung.htm",
-"date": "2026-12-17T16:30:04+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/11/9ecb32ed7b0c4f62aa4814edaa23e5c9-142960.jpg?w=1200&h=630&mode=crop",
-"desc": "Phát triển xanh trở thành một hướng tiếp cận trong đầu tư và kinh doanh khách sạn, gắn với yêu cầu nâng cao chất lượng dịch vụ và thích ứng với xu hướng tiêu dùng mới. Quá trình này đòi hỏi doanh nghiệp phải từng bước điều chỉnh phương thức đầu tư và vận hành, hướng tới tiêu chuẩn thân thiện với môi trường...",
-"sum": "Ngành khách sạn đang chuyển hướng sang mô hình phát triển xanh và bền vững để đáp ứng nhu cầu tiêu dùng mới. Đây là xu hướng quan trọng buộc các doanh nghiệp phải thay đổi quy trình vận hành và đầu tư để thân thiện hơn với môi trường."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Bước tiến mới cho Thành phố thông minh Đà Nẵng",
-"link": "https://vneconomy.vn/buoc-tien-moi-cho-thanh-pho-thong-minh-da-nang.htm",
-"date": "2026-12-17T16:26:15+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/17/d822ef9c70a44f20911369201cf81da5-144516.png?w=1200&h=630&mode=crop",
-"desc": "Trong hai ngày 17 và 18/12, Đà Nẵng tổ chức Hội thảo Quốc tế “Thành phố thông minh: Sáng tạo và Trải nghiệm” (ISSCEI 2026), một sự kiện quan trọng nhằm thúc đẩy các sáng kiến khoa học – công nghệ và chia sẻ kinh nghiệm thực tiễn trong chiến lược phát triển thành phố thông minh…",
-"sum": "Đà Nẵng tổ chức hội thảo quốc tế ISSCEI 2026 để thúc đẩy các sáng kiến xây dựng thành phố thông minh. Sự kiện này rất đáng chú ý vì là cơ hội để chia sẻ kinh nghiệm thực tiễn và công nghệ mới trong quản lý đô thị hiện đại."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Huế có nhà máy pin xe điện 130 triệu USD",
-"link": "https://vnexpress.net/hue-co-nha-may-pin-xe-dien-130-trieu-usd-5157282.html",
-"date": "2026-12-17T16:12:05+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/939671565-1797498380-5613-1797498384.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BlsJobyHgJ6K3_b_hlUrEA",
-"desc": "Nhà máy pin xe điện với vốn đầu tư 130 triệu USD được đưa vào vận hành tại Huế sau 11 tháng thi công, công suất giai đoạn đầu 3 GWh mỗi năm.",
-"sum": "Nhà máy sản xuất pin xe điện với vốn đầu tư 130 triệu USD đã chính thức vận hành tại Huế. Dự án này đáng chú ý vì góp phần thúc đẩy ngành công nghiệp năng lượng sạch và xe điện tại Việt Nam với công suất lớn."
 },
 {
 "lang": "vi",
@@ -1771,17 +2494,6 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Giá xăng E10 về sát 18.000 đồng một lít",
-"link": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-17-12-5157238.html",
-"date": "2026-12-17T14:40:45+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/wm1-wm1-xange1025-1797492267-9231-1797492290.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YrjIbDCivhIJiwC2HbGi7Q",
-"desc": "Từ 15h hôm nay, giá xăng, dầu cùng giảm 580-1.620 đồng một lít, kg, theo diễn biến thị trường năng lượng thế giới.",
-"sum": "Giá xăng E10 vừa giảm mạnh, đưa mức giá về sát mốc 18.000 đồng một lít theo biến động thị trường thế giới. Thông tin này quan trọng vì ảnh hưởng trực tiếp đến chi phí sinh hoạt và vận tải của người dân."
-},
-{
-"lang": "vi",
 "topic": "stock",
 "src": "CafeF Chứng khoán",
 "title": "Ông Trịnh Văn Tuệ bị bắt, doanh nghiệp phát thông báo nóng",
@@ -1801,28 +2513,6 @@
 "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/VNEDam-1797484570-5698-1797484640.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QuS6IuvGroq4bFfj--Zafg",
 "desc": "Nhà máy thủy điện Song Giang Khẩu đưa cả 4 tổ máy turbine vào hoạt động, chạm ngưỡng công suất tối đa 2 GW.",
 "sum": "Nhà máy thủy điện Song Giang Khẩu đã chính thức vận hành toàn bộ 4 tổ máy và đạt công suất tối đa 2 GW. Đây là cột mốc đáng chú ý vì đây là siêu đập cao nhất thế giới hiện nay."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Nghiên cứu dừng biện pháp hoãn xuất cảnh đến giữa năm 2028",
-"link": "https://vnexpress.net/nghien-cuu-dung-bien-phap-hoan-xuat-canh-den-giua-nam-2028-5157203.html",
-"date": "2026-12-17T14:06:16+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/wm31-wm31-base641797487786905702756-2743-8540-1797489516.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=16hFJQJc0rO5d6_kL8LEzg",
-"desc": "Bộ Tài chính được giao nghiên cứu tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh do nợ thuế đến hết tháng 6/2028, báo cáo Chính phủ trong tháng này.",
-"sum": "Bộ Tài chính đang nghiên cứu tạm dừng biện pháp hoãn xuất cảnh do nợ thuế đến giữa năm 2028 để báo cáo Chính phủ. Tin này rất đáng chú ý vì tác động trực tiếp đến quyền lợi của người nộp thuế."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "'Vua tiêu' Phúc Sinh chi 1.200 tỷ đồng xây nhà máy cà phê tinh chất",
-"link": "https://vnexpress.net/vua-tieu-phuc-sinh-chi-1-200-ty-dong-xay-nha-may-ca-phe-tinh-chat-5157145.html",
-"date": "2026-12-17T13:59:16+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/ps-1797482758-7685-1797483035.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=idDNFIh3am6KAWrkiZDgdA",
-"desc": "Phúc Sinh đặt mục tiêu thu 50 triệu USD từ nhà máy cà phê tinh chất vào năm 2028, sau khi rót 1.200 tỷ đồng vào dự án lớn nhất của mình từ trước tới nay.",
-"sum": "Công ty Phúc Sinh đầu tư 1.200 tỷ đồng để xây dựng nhà máy cà phê tinh chất với mục tiêu doanh thu lớn vào năm 2028. Đây là dự án lớn nhất từ trước đến nay của doanh nghiệp này."
 },
 {
 "lang": "en",
@@ -1872,52 +2562,6 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Tỷ giá trung tâm lên cao kỷ lục",
-"link": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
-"date": "2026-12-17T12:17:43+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/huy-1797513474-6572-1797513485.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5iAgO2_g9Hncb1wE9wd30Q",
-"desc": "Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và \"chợ đen\" tăng mạnh.",
-"sum": "Ngân hàng Nhà nước đã nâng tỷ giá trung tâm lên mức cao kỷ lục mới là 25.717 đồng, kéo theo giá USD ở cả ngân hàng và thị trường tự do tăng mạnh. Tin này đáng chú ý vì phản ánh áp lực tỷ giá đang gia tăng ảnh hưởng trực tiếp đến thị trường tiền tệ."
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "How Higgsfield built a fast-growing business around AI video",
-"link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-"date": "2026-12-17T11:53:24+07:00",
-"desc": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-"sum": "Bài viết giải thích chiến lược phát triển nhanh chóng của công ty khởi nghiệp video AI Higgsfield và cách họ duy trì lợi thế cạnh tranh. Thông tin này rất đáng chú ý đối với những ai quan tâm đến xu hướng công nghệ video AI mới nhất.",
-"tvi": "Higgsfield đã xây dựng một doanh nghiệp phát triển nhanh chóng xoay quanh video AI như thế nào",
-"ldvi": "Đồng sáng lập của Higgsfield giải thích điều gì đang thúc đẩy sự tăng trưởng nhanh chóng của công ty khởi nghiệp video AI này và cách họ đặt mục tiêu đi trước các đối thủ cạnh tranh.",
-"words": [
-{
-"w": "co-founder",
-"ipa": "/ˈkoʊˌfaʊndər/",
-"loai": "danh từ",
-"nghia": "đồng sáng lập",
-"vd": "The co-founder announced a new product line. (Người đồng sáng lập đã công bố dòng sản phẩm mới.)"
-},
-{
-"w": "rapid growth",
-"ipa": "/ˈræpɪd ɡroʊθ/",
-"loai": "cụm danh từ",
-"nghia": "sự tăng trưởng nhanh chóng",
-"vd": "The company experienced rapid growth last year. (Công ty đã trải qua sự tăng trưởng nhanh chóng vào năm ngoái.)"
-},
-{
-"w": "competitors",
-"ipa": "/kəmˈpetətərz/",
-"loai": "danh từ",
-"nghia": "các đối thủ cạnh tranh",
-"vd": "We must stay ahead of our competitors. (Chúng ta phải đius trước các đối thủ cạnh tranh.)"
-}
-]
-},
-{
-"lang": "vi",
 "topic": "sci",
 "src": "Tuổi Trẻ Khoa học",
 "title": "Seoul phát triển bể nước giúp dập cháy pin xe điện trong 1-2 phút",
@@ -1937,28 +2581,6 @@
 "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/giat-1797481554-4157-1797481650.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=HN1cPglA9tpBDcMXmGwMyw",
 "desc": "Samsung giới thiệu hai mẫu máy giặt và máy sấy công nghiệp dung tích lớn, hướng đến cửa hàng giặt sấy tự phục vụ, khách sạn, cơ sở y tế và doanh nghiệp.",
 "sum": "Samsung vừa chính thức ra mắt các dòng máy giặt và máy sấy công nghiệp dung tích lớn tại thị trường Đông Nam Á. Sự kiện này đáng chú ý vì mở rộng mảng kinh doanh thiết bị chuyên dụng phục vụ cho các doanh nghiệp và dịch vụ."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Bitcoin giảm mạnh hơn tiền số khác",
-"link": "https://vnexpress.net/bitcoin-giam-manh-hon-tien-so-khac-5157078.html",
-"date": "2026-12-17T11:07:33+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/t2ezx43ggzndjekeajdd26fqwi-179-5076-8430-1797475152.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jb7jLsAMQ-meBVmR9Ecarw",
-"desc": "Bitcoin mất 26% giá trị từ đầu tháng 12, lần đầu sau 3 năm giảm mạnh hơn Ether, Cardano và nhiều tiền số thường biến động lớn hơn trong các đợt thị trường đi xuống.",
-"sum": "Bitcoin đã mất 26% giá trị từ đầu tháng 12, giảm mạnh hơn cả Ether và Cardano. Điều này đáng chú ý vì đây là lần đầu tiên sau 3 năm Bitcoin sụt giảm mạnh hơn các đồng tiền số thường có độ biến động lớn."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Boeing 777X - tàu bay tự gập cánh khiến Sun PhuQuoc Aiways chi đậm",
-"link": "https://vnexpress.net/boeing-777x-tau-bay-tu-gap-canh-khien-sun-phuquoc-aiways-chi-dam-5157061.html",
-"date": "2026-12-17T11:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/boeingx-spa-1797474590-3359-1797474719.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=yRJtS--_UwMbFmGPOR3_pw",
-"desc": "Từ thiết kế cánh gập, động cơ GE9X lập kỷ lục về lực đẩy đến không gian khoang hạng Nhất, Boeing 777X đang là dòng tàu bay thân rộng hai động cơ tầm xa tiên tiến nhất của Boeing.",
-"sum": "Boeing 777X sở hữu thiết kế cánh gập độc đáo và động cơ kỷ lục đang khiến Sun PhuQuoc Aiways chi đậm để đầu tư. Tin này đáng chú ý vì đây là dòng tàu bay thân rộng hai động cơ tầm xa tiên tiến nhất hiện nay của Boeing."
 },
 {
 "lang": "vi",
@@ -1992,50 +2614,6 @@
 "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/17/0289bdea-a76d-4e95-abef-f84d36372d80-17974751433511448834288-29-0-934-1448-crop-1797475163768143702582.png",
 "desc": "Hàng trăm bình luận trên mạng xã hội Việt Nam những ngày qua bày tỏ sự ngỡ ngàng khi phát hiện tác giả tiểu thuyết Thép đã tôi thế đấy 'hóa ra không phải Lev Tolstoy'. Đằng sau câu chuyện này là một hiện tượng tâm lý học: hiệu ứng Mandela.",
 "sum": "Cộng đồng mạng bất ngờ khi phát hiện tiểu thuyết 'Thép đã tôi thế đấy' không phải do Lev Tolstoy sáng tác mà là do hiệu ứng Mandela chi phối. Tin này đáng chú ý vì phản ánh một hiện tượng tâm lý học phổ biến trên mạng xã hội."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Thượng viện Mỹ thông qua dự luật cấm ôtô Trung Quốc",
-"link": "https://vnexpress.net/thuong-vien-my-thong-qua-du-luat-cam-oto-trung-quoc-5157073.html",
-"date": "2026-12-17T10:24:18+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/Screenshot20261217093831-17974-6294-3782-1797475279.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=IcRpItbaELBzAUW0HWUnHg",
-"desc": "Thượng viện Mỹ thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ đến ít nhất năm 2042.",
-"sum": "Thượng viện Mỹ đã thông qua dự luật cấm hoàn toàn ôtô Trung Quốc nhập khẩu, bán và sản xuất tại Mỹ đến ít nhất năm 2042. Sự kiện này rất đáng chú ý vì tạo ra rào cản thương mại lớn đối với ngành công nghiệp xe hơi Trung Quốc tại thị trường Mỹ."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Techcom Life ra mắt sản phẩm bảo hiểm tử kỳ Vững Tâm",
-"link": "https://vnexpress.net/techcom-life-ra-mat-san-pham-bao-hiem-tu-ky-vung-tam-5156949.html",
-"date": "2026-12-17T10:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/oosph1xy1co-1797475274-7050-1797475763.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=EyCjTNf_GjrfVJZvYMYmUQ",
-"desc": "Techcom Life Vững Tâm có mức bảo vệ tới 500 lần phí bảo hiểm năm, thời hạn tối đa 30 năm, hướng đến nhóm doanh nhân và khách hàng sở hữu tài sản lớn.",
-"sum": "Techcom Life vừa cho ra mắt sản phẩm bảo hiểm tử kỳ Vững Tâm với mức bảo vệ lên tới 500 lần phí bảo hiểm năm. Sản phẩm này đáng chú ý khi hướng trực tiếp đến nhóm khách hàng có tài sản lớn và doanh nhân."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Bảo hiểm PVI đạt doanh thu kỷ lục",
-"link": "https://vnexpress.net/bao-hiem-pvi-dat-doanh-thu-ky-luc-5156916.html",
-"date": "2026-12-17T10:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/na-m-ba-o-hie-m-pvi-ghi-da-u-l-5536-5959-1797474958.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vs0V5e7_6gO-79qTJB9kcQ",
-"desc": "Tổng doanh thu của Bảo hiểm PVI đạt 30.000 tỷ đồng mức cao nhất trong 30 năm hoạt động của doanh nghiệp.",
-"sum": "Bảo hiểm PVI ghi nhận tổng doanh thu đạt mức kỷ lục 30.000 tỷ đồng sau 30 năm hoạt động. Con số ấn tượng này đánh dấu mốc phát triển mạnh mẽ nhất của doanh nghiệp trong lịch sử."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Vì sao VEC được lựa chọn cho các concert quy mô lớn?",
-"link": "https://vnexpress.net/vi-sao-vec-duoc-lua-chon-cho-cac-concert-quy-mo-lon-5156866.html",
-"date": "2026-12-17T10:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/17/a4-1797474391-4232-1797475715.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AV_-Kxt9Y2Js_nYYeASQTw",
-"desc": "Trung tâm Triển lãm Việt Nam (VEC) là địa điểm tổ chức 5 concert âm nhạc với 6 đêm diễn thuộc nhiều thể loại trong hơn một tháng nhờ không gian ngoài trời, trong nhà rộng, hạ tầng đồng bộ.",
-"sum": "Trung tâm Triển lãm Việt Nam (VEC) trở thành địa điểm tổ chức hàng loạt concert quy mô lớn nhờ không gian rộng và hạ tầng đồng bộ. Điều này đáng chú ý vì khẳng định năng lực đáp ứng các sự kiện âm nhạc tầm cỡ của VEC."
 },
 {
 "lang": "en",
@@ -2120,120 +2698,14 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Apple chi 8,5 tỷ USD mua chip nhớ sản xuất tại Mỹ",
 "link": "https://vnexpress.net/apple-chi-8-5-ty-usd-mua-chip-nho-san-xuat-tai-my-5157015.html",
 "date": "2026-12-17T08:58:32+07:00",
 "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/img-1797469616-6191-1797469706.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LLqbKvBehpJKbFh1n6oA3Q",
 "desc": "Apple ký thỏa thuận trị giá 8,5 tỷ USD với Micron nhằm đảm bảo nguồn cung chip sản xuất tại Mỹ giữa cơn khát bộ nhớ toàn cầu.",
 "sum": "Apple ký hợp đồng 8,5 tỷ USD với Micron để mua chip nhớ sản xuất tại Mỹ nhằm đảm bảo nguồn cung. Tin đáng chú ý vì diễn ra trong bối cảnh thị trường đang thiếu hụt chip nhớ toàn cầu."
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-"link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-"date": "2026-12-17T08:09:22+07:00",
-"desc": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-"sum": "Meta cập nhật công cụ Muse cho phép người dùng tạo ảnh và video để chia sẻ trên các ứng dụng. Điều này đáng chú ý vì nó có thể làm gia tăng lượng nội dung rác do AI tạo ra trong dịp lễ.",
-"tvi": "Công cụ Muse của Meta giờ đây có thể tạo ảnh và video, hãy sẵn sàng đón nhận rác AI trong dịp lễ",
-"ldvi": "Người dùng tác nhân Muse của Meta giờ đây có thể tạo ra hình ảnh và video để chia sẻ trên các ứng dụng khác nhau của gã khổng lồ mạng xã hội này.",
-"words": [
-{
-"w": "brace",
-"ipa": "/breɪs/",
-"loai": "động từ",
-"nghia": "chuẩn bị tinh thần đón nhận điều khó khăn",
-"vd": "We must brace ourselves for the upcoming changes. (Chúng ta phải chuẩn bị tinh thần cho những thay đổi sắp tới.)"
-},
-{
-"w": "slop",
-"ipa": "/slɑːp/",
-"loai": "danh từ",
-"nghia": "nội dung chất lượng kém tràn lan",
-"vd": "The internet is filling up with digital slop. (Internet đang tràn ngập nội dung số kém chất lượng.)"
-},
-{
-"w": "agent",
-"ipa": "/ˈeɪdʒənt/",
-"loai": "danh từ",
-"nghia": "tác nhân, phần mềm thông minh",
-"vd": "An AI agent can automate complex tasks. (Một tác nhân AI có thể tự động hóa các tác vụ phức tạp.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Researchers test the psychological effects of consumer-level CBD doses",
-"link": "https://www.psypost.org/a-200-milligram-dose-of-cbd-produces-mild-pleasant-effects-in-healthy-adults/",
-"date": "2026-12-17T08:00:58+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2025/10/CBD-1.jpg",
-"desc": "Cannabidiol (CBD) is often marketed as a calming, non-intoxicating supplement. A new clinical trial finds that while a 200-milligram dose produces a mild pleasant feeling, the lower amounts found in most consumer products have no measurable psychological effects.",
-"sum": "Nghiên cứu mới cho thấy liều lượng CBD bán trà trộn trên thị trường không mang lại hiệu ứng tâm lý đáng kể. Điều này đáng chú ý vì nó giúp người tiêu dùng hiểu rõ hơn về thực phẩm bổ sung này.",
-"tvi": "Các nhà nghiên cứu kiểm tra tác động tâm lý của liều lượng CBD cấp độ tiêu dùng",
-"ldvi": "Cannabidiol (CBD) thường được quảngش là một chất bổ sung làm dịu và không gây say. Một thử nghiệm lâm sàng mới phát hiện ra rằng mặc dù liều 200 miligam tạo ra cảm giác dễ chịu nhẹ, nhưng lượng thấp hơn có trong hầu hết các sản phẩm tiêu dùng không có tác động tâm lý có thể đo lường được.",
-"words": [
-{
-"w": "marketed",
-"ipa": "/ˈmɑːrkɪtɪd/",
-"loai": "động từ",
-"nghia": "được quảng bá, tiếp thị",
-"vd": "The product is marketed as a healthy snack. (Sản phẩm được quảng bá là một món ăn vặt lành mạnh.)"
-},
-{
-"w": "non-intoxicating",
-"ipa": "/ˌnɑːn ɪnˈtɑːksɪkeɪtɪŋ/",
-"loai": "tính từ",
-"nghia": "không gây say, không gây nghiện",
-"vd": "This drink is non-intoxicating and refreshing. (Đồ uống này không gây say và rất sảng khoái.)"
-},
-{
-"w": "measurable",
-"ipa": "/ˈmeʒərəbl/",
-"loai": "tính từ",
-"nghia": "có thể đo lường được",
-"vd": "There was no measurable change in performance. (Không có sự thay đổi nào có thể đo lường được về hiệu suất.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-"link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-"date": "2026-12-17T07:21:58+07:00",
-"desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-"sum": "Các cựu nhà nghiên cứu cáo buộc OpenAI và Anthropic hạ chuẩn an toàn để cạnh tranh thương mại. Điều này đáng chú ý vì nó đặt ra câu hỏi về khả năng tự kiểm soát an toàn AI của các công ty này.",
-"tvi": "Các cựu nhà nghiên cứu AI cáo buộc OpenAI và Anthropic uốn cong tiêu chuẩn an toàn để duy trì tính cạnh tranh",
-"ldvi": "Các tuyên bố có tuyên thệ từ các cựu nhà nghiên cứu của OpenAI và Anthropic đặt ra câu hỏi liệu áp lực thương mại, động lực tài chính của nhân viên và sự cạnh tranh khốc liệt có làm suy yếu khả năng tự kiểm soát các thực hành an toàn AI của các công ty hay không.",
-"words": [
-{
-"w": "allege",
-"ipa": "/əˈledʒ/",
-"loai": "động từ",
-"nghia": "cáo buộc, khẳng định chưa chứng minh",
-"vd": "The witness alleges he saw the suspect. (Nhân chứng cáo buộc rằng ông ta đã nhìn thấy nghi phạm.)"
-},
-{
-"w": "undermine",
-"ipa": "/ˌʌndərˈmaɪn/",
-"loai": "động từ",
-"nghia": "làm suy yếu, hủy hoại dần",
-"vd": "Stress can undermine your health. (Căng thẳng có thể làm suy yếu sức khỏe của bạn.)"
-},
-{
-"w": "incentives",
-"ipa": "/ɪnˈsentɪvz/",
-"loai": "danh từ",
-"nghia": "động lực, khích lệ tài chính",
-"vd": "Tax incentives encourage green energy use. (Các ưu đãi thuế khuyến khích sử dụng năng lượng xanh.)"
-}
-]
 },
 {
 "lang": "en",
@@ -2268,78 +2740,6 @@
 "loai": "cụm động từ",
 "nghia": "tình cờ bắt gặp",
 "vd": "I chanced upon an old friend downtown. (Tôi tình cờ bắt gặp một người bạn cũ ở trung tâm.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Intriguing psychology research shows you probably underestimate how often things fail, even when the math is obvious",
-"link": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
-"date": "2026-12-17T07:00:36+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2026/12/Untitled-2-2.jpg",
-"desc": "People routinely underestimate how often failures happen, even in competitive sports where wins and losses must balance. Research links that blind spot to how rarely setbacks appear in news coverage, social media, and online reviews.",
-"sum": "Nghiên cứu tâm lý cho thấy con người thường đánh giá thấp tần suất xảy ra thất bại trong đời thực. Điều này đáng chú ý vì lỗi nhận thức này xuất phát từ việc các thất bại ít khi xuất hiện trên truyền thông.",
-"tvi": "Nghiên cứu tâm lý thú vị cho thấy bạn có lẽ đánh giá thấp mức độ thường xuyên thất bại của mọi thứ, ngay cả khi toán học là điều hiển nhiên",
-"ldvi": "Mọi người thường xuyên đánh giá thấp tần suất thất bại xảy ra, ngay cả trong các môn thể thao cạnh tranh nơi thắng và thua phải cân bằng. Nghiên cứu liên kết điểm mù đó với việc sự thất bại hiếm khi xuất hiện trong tin tức, mạng xã hội và đánh giá trực tuyến.",
-"words": [
-{
-"w": "underestimate",
-"ipa": "/ˌʌndərˈestɪmeɪt/",
-"loai": "động từ",
-"nghia": "đánh giá thấp",
-"vd": "Never underestimate your opponent. (Đừng bao giờ đánh giá thấp đối thủ của bạn.)"
-},
-{
-"w": "routinely",
-"ipa": "/ruːˈtiːnli/",
-"loai": "trạng từ",
-"nghia": "thường xuyên, theo lệ thường",
-"vd": "Errors are routinely checked by the system. (Lỗi được hệ thống kiểm tra thường xuyên.)"
-},
-{
-"w": "setbacks",
-"ipa": "/ˈsetbæks/",
-"loai": "danh từ",
-"nghia": "sự suy thoái, thất bại tạm thời",
-"vd": "We faced several setbacks early on. (Chúng tôi đã gặp phải một số trở ngại từ sớm.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "One type of evening workout may interfere with the deep sleep tied to brain waste removal",
-"link": "https://www.psypost.org/one-type-of-evening-workout-may-interfere-with-the-deep-sleep-tied-to-brain-waste-removal/",
-"date": "2026-12-17T06:00:59+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2026/12/jogging-on-treadmills.jpg",
-"desc": "A new review of existing human and animal studies examines how exercise timing relates to Alzheimer's and Parkinson's biology. Researchers outline why workout intensity near bedtime may matter for sleep-linked brain cleanup.",
-"sum": "Tập luyện thể thao vào buổi tối gần giờ đi ngủ có thể cản trở giấc ngủ sâu và quá trình loại bỏ độc tố não bộ. Điều này đáng chú ý vì nó liên quan đến sinh học bệnh Alzheimer và Parkinson.",
-"tvi": "Một loại bài tập buổi tối có thể cản trở giấc ngủ sâu gắn liền với việc dọn dẹp chất thải não bộ",
-"ldvi": "Một bài tổng quan mới về các nghiên cứu hiện có trên người và động vật kiểm tra cách thời gian tập thể dục liên quan đến sinh học bệnh Alzheimer và Parkinson. Các nhà nghiên cứu phác thảo lý do tại sao cường độ tập luyện gần giờ đi ngủ có thể quan trọng đối với việc dọn dẹp não liên quan đến giấc ngủ.",
-"words": [
-{
-"w": "interfere",
-"ipa": "/ˌɪntərˈfɪr/",
-"loai": "động từ",
-"nghia": "cản trở, gây ảnh hưởng tiêu cực",
-"vd": "Noise can interfere with your concentration. (Tiếng động có thể cản trở sự tập trung của bạn.)"
-},
-{
-"w": "intensity",
-"ipa": "/ɪnˈtensəti/",
-"loai": "danh từ",
-"nghia": "cường độ, mức độ mạnh",
-"vd": "The workout increased in intensity. (Cường độ tập luyện đã tăng lên.)"
-},
-{
-"w": "cleanup",
-"ipa": "/ˈkliːnʌp/",
-"loai": "danh từ",
-"nghia": "sự dọn dẹp, làm sạch",
-"vd": "The city initiated a massive cleanup campaign. (Thành phố đã phát động chiến dịch dọn dẹp lớn.)"
 }
 ]
 },
@@ -2381,41 +2781,6 @@
 },
 {
 "lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Google launches Titanium, its first dedicated frontier cyber model",
-"link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-"date": "2026-12-17T05:01:11+07:00",
-"desc": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-"sum": "Google vừa ra mắt mô hình an mạng tiên phong chuyên dụng mang tên Titanium với nhiều năng lực vượt trội. Mô hình này giúp các nhà nghiên cứu phát hiện các lỗ hổng bảo mật nghiêm trọng trong hệ thống trọng yếu.",
-"tvi": "Google ra mắt Titanium, mô hình an ninh mạng tiên phong chuyên dụng đầu tiên của mình",
-"ldvi": "Mô hình an ninh mạng tiên phong chuyên dụng đầu tiên của Google tự hào có sức mạnh đáng kể và được sử dụng để giúp các nhà nghiên cứu phát hiện các lỗ hổng chưa được vá trong các hệ thống quan trọng, công ty cho biết.",
-"words": [
-{
-"w": "dedicated",
-"ipa": "/ˈdedɪkeɪtɪd/",
-"loai": "tính từ",
-"nghia": "chuyên dụng, tận tâm",
-"vd": "She is a dedicated researcher. (Cô ấy là một nhà nghiên cứu tận tụy.)"
-},
-{
-"w": "vulnerabilities",
-"ipa": "/ˌvʌlnərəˈbɪlətiz/",
-"loai": "danh từ",
-"nghia": "các lỗ hổng bảo mật",
-"vd": "We need to fix these system vulnerabilities. (Chúng ta cần khắc phục các lỗ hổng hệ thống này.)"
-},
-{
-"w": "significant",
-"ipa": "/sɪɡˈnɪfɪkənt/",
-"loai": "tính từ",
-"nghia": "đáng kể, quan trọng",
-"vd": "There was a significant improvement. (Đã có một sự cải thiện đáng kể.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "mind",
 "src": "Greater Good",
 "title": "How Holiday Memories Evolve Over Time",
@@ -2446,147 +2811,6 @@
 "loai": "tính từ",
 "nghia": "kêu la, hú vang",
 "vd": "We heard the wailing siren outside. (Chúng tôi nghe thấy tiếng còi hú bên ngoài.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Newer blood thinners linked to slightly slower cognitive decline in people with Alzheimer’s and atrial fibrillation",
-"link": "https://www.psypost.org/newer-blood-thinners-linked-to-slightly-slower-cognitive-decline-in-people-with-alzheimers-and-atrial-fibrillation/",
-"date": "2026-12-17T04:00:58+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2026/12/elderly-couple.jpg",
-"desc": "Newer blood thinners were tied to slower memory and thinking decline in people with Alzheimer's and an irregular heartbeat. The difference was comparable in size to that reported for a common Alzheimer's medication.",
-"sum": "Thuốc làm loãng máu thế hệ mới có liên quan đến việc làm chậm nhẹ sự suy giảm nhận thức ở bệnh nhân Alzheimer và rung tâm nhĩ. Điều này đáng chú ý vì mức độ hiệu quả của chúng tương đương với một loại thuốc điều trị Alzheimer phổ biến.",
-"tvi": "Thuốc làm loãng máu thế hệ mới liên quan đến việc làm chậm nhẹ sự suy giảm nhận thức ở người mắc bệnh Alzheimer và rung tâm nhĩ",
-"ldvi": "Các thuốc làm loãng máu thế hệ mới gắn liền với việc làm chậm sự suy giảm trí nhớ và tư duy ở những người mắc bệnh Alzheimer và nhịp tim không đều. Sự khác biệt này có quy mô tương đương với mức được báo cáo cho một loại thuốc chữa Alzheimer phổ biến.",
-"words": [
-{
-"w": "blood thinners",
-"ipa": "/ˈblʌd ˈθɪnərz/",
-"loai": "danh từ",
-"nghia": "thuốc làm loãng máu",
-"vd": "The doctor prescribed blood thinners to prevent blood clots. (Bác sĩ đã kê đơn thuốc làm loãng máu để ngăn ngừa cục máu đông.)"
-},
-{
-"w": "cognitive decline",
-"ipa": "/ˈkɑːɡnətɪv dɪˈklaɪn/",
-"loai": "danh từ",
-"nghia": "suy giảm nhận thức",
-"vd": "Early diagnosis can help manage cognitive decline. (Chẩn đoán sớm có thể giúp quản lý sự suy giảm nhận thức.)"
-},
-{
-"w": "atrial fibrillation",
-"ipa": "/ˈeɪtriəl ˌfɪbrəˈleɪʃn/",
-"loai": "danh từ",
-"nghia": "rung tâm nhĩ",
-"vd": "Atrial fibrillation increases the risk of stroke. (Rung tâm nhĩ làm tăng nguy cơ đột quỵ.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "State AGs say they don’t need new laws to rein in frontier AI",
-"link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-"date": "2026-12-17T03:48:54+07:00",
-"desc": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-"sum": "Các tổng chưởng lý tiểu bang cho biết họ không cần luật mới để kiểm soát trí tuệ nhân tạo tiên tiến. Họ đang viện dẫn các luật hiện hành để ngăn chặn sự phát triển AI nguy hiểm thay vì chờ đợi cơ quan lập pháp.",
-"tvi": "Các tổng chưởng lý tiểu bang cho biết họ không cần luật mới để kiểm soát AI tiên tiến",
-"ldvi": "Bốn tổng chưởng lý tiểu bang đang viện dẫn các luật lâu đời về sự sơ suất, gây phiền toái công cộng và các luật khác để ngăn chặn sự phát triển AI tiên tiến có khả năng gây nguy hiểm, thay vì chờ đợi các nhà lập pháp thông qua luật an toàn mới.",
-"words": [
-{
-"w": "attorneys general",
-"ipa": "/əˈtɜːrniːz ˈdʒenrəl/",
-"loai": "danh từ",
-"nghia": "tổng chưởng lý",
-"vd": "The attorneys general announced a joint investigation. (Các tổng chưởng lý đã công bố một cuộc điều tra chung.)"
-},
-{
-"w": "negligence",
-"ipa": "/ˈneɡlɪdʒəns/",
-"loai": "danh từ",
-"nghia": "sự cẩu thả, sơ suất",
-"vd": "The company was sued for negligence. (Công ty đã bị kiện vì tội tắc trách.)"
-},
-{
-"w": "legislation",
-"ipa": "/ˌledʒɪˈsleɪʃn/",
-"loai": "danh từ",
-"nghia": "pháp luật,legis",
-"vd": "New legislation was passed to protect consumer data. (Luật mới đã được thông qua để bảo vệ dữ liệu người tiêu dùng.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "The unfolding Jensen Huang scandal: a timeline",
-"link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-"date": "2026-12-17T03:40:00+07:00",
-"desc": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-"sum": "Dòng thời gian chi tiết về vụ bê bối đang diễn ra của Jensen Huang. Tin này đáng chú ý vì tổng hợp lại các sự kiện kể từ khi đồng sáng lập kiêm CEO Nvidia từ chức và được phục chức.",
-"tvi": "Vụ bê bối đang diễn ra của Jensen Huang: dòng thời gian sự việc",
-"ldvi": "Dòng thời gian cập nhật của chúng tôi về những gì đã xảy ra kể từ khi đồng sáng lập kiêm CEO Nvidia Jensen Huang từ chức và được phục chức.",
-"words": [
-{
-"w": "unfolding",
-"ipa": "/ʌnˈfəʊldɪŋ/",
-"loai": "tính từ",
-"nghia": "đang diễn ra, mở ra",
-"vd": "We are watching the unfolding events closely. (Chúng tôi đang theo dõi sát sao các sự kiện đang diễn ra.)"
-},
-{
-"w": "resignation",
-"ipa": "/ˌrezɪɡˈneɪʃn/",
-"loai": "danh từ",
-"nghia": "sự từ chức",
-"vd": "His sudden resignation surprised the board. (Sự từ chức đột ngột của ông ấy đã khiến hội đồng quản trị bất ngờ.)"
-},
-{
-"w": "reinstatement",
-"ipa": "/ˌriːɪnˈsteɪtmənt/",
-"loai": "danh từ",
-"nghia": "sự phục chức",
-"vd": "The union fought for his reinstatement. (Công đoàn đã đấu tranh để anh ấy được phục chức.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Muse arrives on Meta AI glasses in the US",
-"link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-"date": "2026-12-17T03:38:07+07:00",
-"desc": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-"sum": "Ứng dụng Muse chính thức xuất hiện trên kính Meta AI tại Mỹ. Bản nâng cấp này mang lại trải nghiệm kết nối mượt mà hơn cho người dùng thiết bị.",
-"tvi": "Muse có mặt trên kính Meta AI tại Mỹ",
-"ldvi": "Bản nâng cấp sẽ cho phép người đeo truy cập các ứng dụng và dịch vụ được kết nối của Muse, tiếp tục cuộc trò chuyện trên các thiết bị và sử dụng từ đánh thức tùy chỉnh.",
-"words": [
-{
-"w": "upgrade",
-"ipa": "/ˈʌpɡreɪd/",
-"loai": "danh từ",
-"nghia": "bản nâng cấp",
-"vd": "This software upgrade improves battery life. (Bản nâng cấp phần mềm này cải thiện thời lượng pin.)"
-},
-{
-"w": "wearers",
-"ipa": "/ˈwerərz/",
-"loai": "danh từ",
-"nghia": "người đeo thiết bị",
-"vd": "Smart glasses alert wearers of new messages. (Kính thông minh cảnh báo người đeo về tin nhắn mới.)"
-},
-{
-"w": "custom",
-"ipa": "/ˈkʌstəm/",
-"loai": "tính từ",
-"nghia": "tùy chỉnh, theo yêu cầu",
-"vd": "You can set a custom background on your phone. (Bạn có thể cài đặt hình nền tùy chỉnh trên điện thoại.)"
 }
 ]
 },
@@ -2628,149 +2852,6 @@
 },
 {
 "lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Two common viruses that lie dormant near the face or spine are tied to double the dementia risk after 65, new research suggests",
-"link": "https://www.psypost.org/two-common-viruses-that-lie-dormant-near-the-face-or-spine-are-tied-to-double-the-dementia-risk-after-65-new-research-suggests/",
-"date": "2026-12-17T03:00:57+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2026/12/virus-brain.jpg",
-"desc": "Using electronic health records from over 32,000 matched older Americans, researchers linked dormant herpes simplex viruses to a 3.15% dementia rate versus 1.49% in peers. People carrying both types faced an even larger jump.",
-"sum": "Nghiên cứu mới cho thấy hai loại virus phổ biến tiềm ẩn gần mặt hoặc cột sống làm tăng gấp đôi nguy cơ mắc chứng mất trí nhớ sau tuổi 65. Phát hiện này dựa trên dữ liệu sức khỏe điện tử của hơn 32.000 người lớn tuổi ở Mỹ.",
-"tvi": "Hai loại virus phổ biến tiềm ẩn gần mặt hoặc cột sống có liên quan đến việc tăng gấp đôi nguy cơ mắc chứng mất trí nhớ sau tuổi 65, nghiên cứu mới cho thấy",
-"ldvi": "Sử dụng hồ sơ sức khỏe điện tử từ hơn 32.000 người lớn tuổi Mỹ được ghép cặp, các nhà nghiên cứu đã liên kết các loại virus herpes simplex tiềm ẩn với tỷ lệ mất trí nhớ là 3,15% so với 1,49% ở những người cùng độ tuổi. Những người mang cả hai loại phải đối mặt với mức tăng thậm chí lớn hơn.",
-"words": [
-{
-"w": "dormant",
-"ipa": "/ˈdɔrmənt/",
-"loai": "tính từ",
-"nghia": "tiềm ẩn, ngủ đông",
-"vd": "The dormant virus can reactivate under stress. (Virus tiềm ẩn có thể tái hoạt động khi căng thẳng.)"
-},
-{
-"w": "dementia",
-"ipa": "/dɪˈmɛnʃə/",
-"loai": "danh từ",
-"nghia": "chứng mất trí nhớ",
-"vd": "Early detection of dementia is crucial for patients. (Phát hiện sớm chứng mất trí nhớ rất quan trọng cho bệnh nhân.)"
-},
-{
-"w": "researchers",
-"ipa": "/ˈriˌsɜrtʃərz/",
-"loai": "danh từ",
-"nghia": "các nhà nghiên cứu",
-"vd": "Researchers analyzed health records of older adults. (Các nhà nghiên cứu đã phân tích hồ sơ sức khỏe của người lớn tuổi.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-"link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-"date": "2026-12-17T02:46:55+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
-"desc": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-"sum": "Firmware TV của LG cho thấy hiệu năng được tinh chỉnh dành riêng cho trang web đánh giá thay vì nội dung thực tế. LG đã đưa ra lời giải thích về vấn đề này.",
-"tvi": "Firmware TV của LG cho thấy hiệu năng được tinh chỉnh cho trang web đánh giá, không phải nội dung đời thực",
-"ldvi": "LG giải thích lý do tại sao firmware TV của hãng lại đề cập đến trang web đánh giá \"RTINGS.\"",
-"words": [
-{
-"w": "firmware",
-"ipa": "/ˈfɜrmˌwɛr/",
-"loai": "danh từ",
-"nghia": "phần cứng cơ sở",
-"vd": "The new firmware update improves TV performance. (Bản cập nhật firmware mới cải thiện hiệu suất TV.)"
-},
-{
-"w": "performance",
-"ipa": "/pərˈfɔrməns/",
-"loai": "danh từ",
-"nghia": "hiệu năng, hiệu suất",
-"vd": "They tested the performance of the display. (Họ đã kiểm tra hiệu năng của màn hình hiển thị.)"
-},
-{
-"w": "explains",
-"ipa": "/ɪkˈspleɪnz/",
-"loai": "động từ",
-"nghia": "giải thích",
-"vd": "The company explains the issue in a statement. (Công ty giải thích vấn đề trong một tuyên bố.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-"link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-"date": "2026-12-17T02:13:34+07:00",
-"desc": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-"sum": "Cyera, một startup an ninh mạng chuyên về bảo mật tác tử, đã huy động thành công 1 tỷ USD. Công ty hiện được định giá 20 tỷ USD nhờ nền tảng phần mềm giúp giám sát hành vi tác tử.",
-"tvi": "Cyera, startup an ninh mạng tập trung vào an toàn tác tử, gọi vốn 1 tỷ USD",
-"ldvi": "Cyera, công ty bán nền tảng phần mềm được thiết kế để giúp các công ty giám sát và phê duyệt hành vi của tác tử, hiện được định giá 20 tỷ USD.",
-"words": [
-{
-"w": "cybersecurity",
-"ipa": "/ˌsaɪbər.sɪˈkjʊrəti/",
-"loai": "danh từ",
-"nghia": "an ninh mạng",
-"vd": "Cybersecurity is a top priority for tech firms. (An ninh mạng là ưu tiên hàng đầu của các công ty công nghệ.)"
-},
-{
-"w": "startup",
-"ipa": "/ˈstɑrtˌʌp/",
-"loai": "danh từ",
-"nghia": "công ty khởi nghiệp",
-"vd": "The startup raised a billion dollars in funding. (Công ty khởi nghiệp đã huy động được một tỷ đô la vốn tài trợ.)"
-},
-{
-"w": "valued",
-"ipa": "/ˈvælyud/",
-"loai": "tính từ",
-"nghia": "được định giá",
-"vd": "The enterprise is now valued at twenty billion dollars. (Doanh nghiệp hiện được định giá 20 tỷ đô la.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-"link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-"date": "2026-12-17T01:47:34+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
-"desc": "US tech firms found Russian recruiters using their AI and social media tools.",
-"sum": "Nga đã sử dụng các công cụ trí tuệ nhân tạo của Thung lũng Silicon để thu hút người nước ngoài tham gia chiến đấu ở Ukraine. Thông tin này rất đáng chú ý vì phơi bày việc các công nghệ thương mại bị lợi dụng cho mục đích quân sự.",
-"tvi": "Nga dụ dỗ người nước ngoài chiến đấu ở Ukraine bằng công cụ AI của Thung lũng Silicon",
-"ldvi": "Các công ty công nghệ Mỹ phát hiện các nhà tuyển dụng Nga sử dụng các công cụ AI và mạng xã hội của họ.",
-"words": [
-{
-"w": "lured",
-"ipa": "/lʊrd/",
-"loai": "động từ",
-"nghia": "dụ dỗ, thu hút",
-"vd": "They lured customers with big discounts. (Họ dụ dỗ khách hàng bằng giảm giá lớn.)"
-},
-{
-"w": "recruiters",
-"ipa": "/rɪˈkruːtərz/",
-"loai": "dan từ",
-"nghia": "nhà tuyển dụng",
-"vd": "Recruiters are looking for fresh graduates. (Nhà tuyển dụng đang tìm kiếm sinh viên mới tốt nghiệp.)"
-},
-{
-"w": "firms",
-"ipa": "/fɜːrmz/",
-"loai": "danh từ",
-"nghia": "hãng, công ty",
-"vd": "Law firms are very busy today. (Các hãng luật hôm nay rất bận rộn.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "econ",
 "src": "NPR Business",
 "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
@@ -2806,80 +2887,9 @@
 ]
 },
 {
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-"link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-"date": "2026-12-17T01:00:00+07:00",
-"desc": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-"sum": "Cognition, công ty tạo ra tác giả mã hóa AI Devin, đã mua lại startup bảo mật mạng Zellic. Đây là thương vụ mua lại thứ hai của họ trong vòng hai tháng.",
-"tvi": "Cognition thâu tóm Zellic, thương vụ mua lại an寧 mạng thứ hai trong vòng hai tháng",
-"ldvi": "Nhà sản xuất tác nhân mã hóa AI Devin đã mua lại một startup khác khi họ đang mở rộng các dịch vụ an ninh mạng của mình.",
-"words": [
-{
-"w": "acquires",
-"ipa": "/əˈkwaɪərz/",
-"loai": "động từ",
-"nghia": "mua lại, thâu tóm",
-"vd": "The tech giant acquires a small AI startup. (Gã khổng lồ công nghệ thâu tóm một startup AI nhỏ.)"
-},
-{
-"w": "cyber",
-"ipa": "/ˈsaɪbər/",
-"loai": "tính từ",
-"nghia": "thuộc về không gian mạng",
-"vd": "They upgraded their cyber security systems. (Họ đã nâng cấp hệ thống an ninh mạng của mình.)"
-},
-{
-"w": "builds out",
-"ipa": "/bɪldz aʊt/",
-"loai": "cụm động từ",
-"nghia": "phát triển, mở rộng",
-"vd": "The firm builds out its product line. (Công ty đang mở rộng dòng sản phẩm của mình.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-"link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-"date": "2026-12-17T00:49:10+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
-"desc": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-"sum": "Google đã phải chịu tổn thất 1 tỷ USD do giữ vững lập trường cứng nhắc về tìm kiếm tích hợp AI trong trường học. Việc này diễn ra sau khi FTC buộc họ phải nhượng bộ trước yêu cầu của phụ huynh.",
-"tvi": "Lập trường cứng nhắc của Google về tìm kiếm AI trong trường học khiến họ mất 1 tỷ USD",
-"ldvi": "FTC buộc Google phải khuất phục trước các yêu cầu của phụ huynh về tìm kiếm AI trong trường học.",
-"words": [
-{
-"w": "hard stance",
-"ipa": "/hɑːrd stæns/",
-"loai": "cụm danh từ",
-"nghia": "lập trường cứng rắn",
-"vd": "The government took a hard stance on crime. (Chính phủ có lập trường cứng rắn về tội phạm.)"
-},
-{
-"w": "cost it",
-"ipa": "/kɔːst ɪt/",
-"loai": "cụm động từ",
-"nghia": "gây tổn thất cho ai",
-"vd": "The mistake cost him his job. (Sai lầm đó khiến anh ấy mất việc.)"
-},
-{
-"w": "cave",
-"ipa": "/keɪv/",
-"loai": "động từ",
-"nghia": "nhượng bộ, khuất phục",
-"vd": "Management eventually caved to union demands. (Ban quản lý cuối cùng đã nhượng bộ các yêu cầu của công đoàn.)"
-}
-]
-},
-{
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship",
 "link": "https://vnexpress.net/spacex-se-thu-lai-viec-thu-hoi-ca-hai-tang-ten-lua-starship-5156671.html",
 "date": "2026-12-17T00:00:00+07:00",
@@ -2925,42 +2935,6 @@
 },
 {
 "lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-"link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-"date": "2026-12-16T22:14:56+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
-"desc": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-"sum": "Trung Quốc cho biết Donald Trump và Tập Cận Bình đã đồng ý hợp tác về vấn đề chip bán dẫn. Sự kiện này đáng chú ý khi Mỹ vẫn đề xuất xuất khẩu thêm chip bất chấp những tranh cãi liên quan đến Nvidia.",
-"tvi": "Trung Quốc cho biết Donald Trump và Tập Cận Bình đồng ý \"hợp tác\" về chip",
-"ldvi": "Tổng thống Mỹ đề nghị xuất khẩu thêm nhiều chất bán dẫn dù vấp phải sự soi xét về bê bối của Nvidia.",
-"words": [
-{
-"w": "cooperate",
-"ipa": "/koʊˈɑːpəreɪt/",
-"loai": "Động từ",
-"nghia": "Hợp tác",
-"vd": "The two nations agreed to cooperate. (Hai quốc gia đã đồng ý hợp tác.)"
-},
-{
-"w": "semiconductors",
-"ipa": "/ˈsemikəndʌktərz/",
-"loai": "Danh từ",
-"nghia": "Chất bán dẫn, vi điều khiển",
-"vd": "Semiconductors are vital for electronics. (Chất bán dẫn rất quan trọng đối với đồ điện tử.)"
-},
-{
-"w": "scrutiny",
-"ipa": "/ˈskruːtəni/",
-"loai": "Danh từ",
-"nghia": "Sự soi xét kỹ lưỡng",
-"vd": "The policy faces heavy scrutiny. (Chính sách này đối mặt với sự soi xét kỹ lưỡng.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "sci",
 "src": "Quanta Magazine",
 "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
@@ -2992,42 +2966,6 @@
 "loai": "động từ",
 "nghia": "giả định, cho là",
 "vd": "Scientists assumed the structure was stable. (Các nhà khoa học từng giả định cấu trúc này ổn định.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "Everyone's pivoting to military space—except this deep space startup",
-"link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-"date": "2026-12-16T21:43:16+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
-"desc": "Can one build a profitable space company whose primary purpose is space exploration?",
-"sum": "Nhiều công ty không gian chuyển hướng sang lĩnh vực quân sự, ngoại trừ một startup chuyên về không gian sâu. Điều này đáng chú ý vì câu hỏi liệu khám phá vũ trụ có thể mang lại lợi nhuận hay không.",
-"tvi": "Mọi người đang chuyển hướng sang không gian quân sự—trừ startup không gian sâu này",
-"ldvi": "Liệu người ta có thể xây dựng một công ty không gian có lợi nhuận mà mục đích chính là khám phá không gian?",
-"words": [
-{
-"w": "pivoting",
-"ipa": "/ˈpɪvətɪŋ/",
-"loai": "động từ",
-"nghia": "chuyển hướng chiến lược",
-"vd": "The company is pivoting to new markets. (Công ty đang chuyển hướng sang các thị trường mới.)"
-},
-{
-"w": "profitable",
-"ipa": "/ˈprɑːfɪtəbəl/",
-"loai": "tính từ",
-"nghia": "có lợi nhuận",
-"vd": "It is hard to run a profitable space startup. (Thật khó để điều hành một startup không gian có lãi.)"
-},
-{
-"w": "exploration",
-"ipa": "/ˌekspləˈreɪʃən/",
-"loai": "danh từ",
-"nghia": "sự khám phá",
-"vd": "Space exploration requires huge investments. (Khám phá vũ trụ đòi hỏi đầu tư khổng lồ.)"
 }
 ]
 },
@@ -3216,42 +3154,6 @@
 "loai": "tính từ",
 "nghia": "khắc nghiệt, tàn bạo",
 "vd": "The winter was brutal. (Mùa đông rất khắc nghiệt.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-"link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-"date": "2026-12-16T19:15:53+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
-"desc": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-"sum": "Một người đàn ông tại Kansas sử dụng AI để tranh chấp với Airbnb nhưng lại gặp rắc rối pháp lý. Việc lạm dụng AI trong các thủ tục này có thể khiến anh ta phải đối mặt với các lệnh trừng phạt.",
-"tvi": "ChatGPT đã giúp một người đàn ông đấu lại Airbnb, nhưng việc sử dụng AI có thể khiến anh ta phải trả giá",
-"ldvi": "Người đàn ông ở Kansas đang tranh chấp với Airbnb phải đối mặt với các lệnh trừng phạt vì việc sử dụng AI của mình.",
-"words": [
-{
-"w": "sanctions",
-"ipa": "/ˈsæŋkʃənz/",
-"loai": "danh từ",
-"nghia": "lệnh trừng phạt, hình phạt",
-"vd": "They face legal sanctions. (Họ đối mặt với các lệnh trừng phạt pháp lý.)"
-},
-{
-"w": "fight",
-"ipa": "/faɪt/",
-"loai": "động từ",
-"nghia": "đấu tranh, tranh chấp",
-"vd": "He is fighting for his rights. (Anh ấy đang đấu tranh cho quyền lợi của mình.)"
-},
-{
-"w": "cost",
-"ipa": "/kɔːst/",
-"loai": "động từ",
-"nghia": "gây thiệt hại, phải trả giá",
-"vd": "This mistake cost him his job. (Sai lầm này khiến anh ấy mất việc.)"
 }
 ]
 },
@@ -3504,42 +3406,6 @@
 "lang": "en",
 "topic": "mind",
 "src": "Psyche",
-"title": "Why catharsis isn’t the answer to anger",
-"link": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-"date": "2026-12-16T18:00:00+07:00",
-"img": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-"desc": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
-"sum": "Nghiên cứu chỉ ra rằng việc trút giận không phải là cách giải quyết cơn giận hiệu quả như mọi người vẫn nghĩ. Bài viết gợi ý những phương pháp thay thế khoa học hơn để quản lý cảm xúc.",
-"tvi": "Tại sao trút giận không phải là câu trả lời cho sự tức giận",
-"ldvi": "Việc xả giận hoặc nổi nóng khi bạn đang cáu kỉnh có vẻ như sẽ giúp ích, nhưng nghiên cứu lại chỉ ra một cách tiếp cận tốt hơn.",
-"words": [
-{
-"w": "catharsis",
-"ipa": "/kəˈθɑːrsɪs/",
-"loai": "danh từ",
-"nghia": "sự giải tỏa cảm xúc",
-"vd": "Crying was a form of catharsis. (Khóc là một hình thức giải tỏa cảm xúc.)"
-},
-{
-"w": "venting",
-"ipa": "/ˈvɛntɪŋ/",
-"loai": "danh từ",
-"nghia": "sự trút giận, xả hơi",
-"vd": "Venting your anger is not always helpful. (Trút giận không phải lúc nào cũng hữu ích.)"
-},
-{
-"w": "riled up",
-"ipa": "/raɪld ʌp/",
-"loai": "cụm động từ",
-"nghia": "bị kích động, cáu kỉnh",
-"vd": "Don't get riled up by him. (Đừng để bị anh ta kích động.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "Psyche",
 "title": "How to become dirtbag rich",
 "link": "https://psyche.co/guides/how-to-become-dirtbag-rich",
 "date": "2026-12-16T18:00:00+07:00",
@@ -3569,6 +3435,42 @@
 "loai": "tính từ",
 "nghia": "hào hứng, phấn khích",
 "vd": "I am excited about the trip. (Tôi rất hào hứng về chuyến đi.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "Psyche",
+"title": "Why catharsis isn’t the answer to anger",
+"link": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+"date": "2026-12-16T18:00:00+07:00",
+"img": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+"desc": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
+"sum": "Nghiên cứu chỉ ra rằng việc trút giận không phải là cách giải quyết cơn giận hiệu quả như mọi người vẫn nghĩ. Bài viết gợi ý những phương pháp thay thế khoa học hơn để quản lý cảm xúc.",
+"tvi": "Tại sao trút giận không phải là câu trả lời cho sự tức giận",
+"ldvi": "Việc xả giận hoặc nổi nóng khi bạn đang cáu kỉnh có vẻ như sẽ giúp ích, nhưng nghiên cứu lại chỉ ra một cách tiếp cận tốt hơn.",
+"words": [
+{
+"w": "catharsis",
+"ipa": "/kəˈθɑːrsɪs/",
+"loai": "danh từ",
+"nghia": "sự giải tỏa cảm xúc",
+"vd": "Crying was a form of catharsis. (Khóc là một hình thức giải tỏa cảm xúc.)"
+},
+{
+"w": "venting",
+"ipa": "/ˈvɛntɪŋ/",
+"loai": "danh từ",
+"nghia": "sự trút giận, xả hơi",
+"vd": "Venting your anger is not always helpful. (Trút giận không phải lúc nào cũng hữu ích.)"
+},
+{
+"w": "riled up",
+"ipa": "/raɪld ʌp/",
+"loai": "cụm động từ",
+"nghia": "bị kích động, cáu kỉnh",
+"vd": "Don't get riled up by him. (Đừng để bị anh ta kích động.)"
 }
 ]
 },
@@ -3604,6 +3506,42 @@
 "loai": "danh từ",
 "nghia": "kết quả hoặc tác động của một sự kiện",
 "vd": "The effects of AI are huge. (Các tác động của AI là rất lớn.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "econ",
+"src": "NPR Business",
+"title": "Despite near-record taxpayer subsidies, farmers scrape by",
+"link": "https://www.npr.org/2026/12/15/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+"date": "2026-12-16T16:07:57+07:00",
+"img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2Fc4%2F7c70159d469a8f15b524b5b6c3c4%2Fgettyimages-2301802789.jpg",
+"desc": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy.",
+"sum": "Nông dân vẫn vật lộn kiếm sống dù nhận được các khoản trợ cấp gần như kỷ lục từ người đóng thuế. Tin đáng chú ý vì các khoản thanh toán này không bù đắp được tổn thất từ chính sách đối ngoại.",
+"tvi": "Dù nhận trợ cấp gần mức kỷ lục từ người đóng thuế, nông dân vẫn chật vật mưu sinh",
+"ldvi": "Các khoản trợ cấp nông nghiệp liên bang đã đạt mức gần kỷ lục trong năm nay, chiếm hơn một phần ba thu nhập của trang trại. Nông dân cho biết các khoản thanh toán này không bù đắp được số tiền đã mất dưới chính sách đối ngoại của Tổng thống Trump.",
+"words": [
+{
+"w": "subsidies",
+"ipa": "/ˈsʌbsədiiz/",
+"loai": "Danh từ",
+"nghia": "Tiền trợ cấp",
+"vd": "The industry relies heavily on government subsidies. (Ngành này phụ thuộc rất nhiều vào trợ cấp của chính phủ.)"
+},
+{
+"w": "scrape by",
+"ipa": "/skreɪp baɪ/",
+"loai": "Cụm động từ",
+"nghia": "Chật vật mưu sinh, sống qua ngày",
+"vd": "It's hard for them to scrape by on minimum wage. (Thật khó để họ chật vật mưu sinh với mức lương tối thiểu.)"
+},
+{
+"w": "accounting for",
+"ipa": "/əˈkaʊntɪŋ fɔr/",
+"loai": "Cụm động từ",
+"nghia": "Chiếm (tỷ lệ, phần trăm)",
+"vd": "Asia is accounting for a large share of the market. (Châu Á đang chiếm thị phần lớn trên thị trường.)"
 }
 ]
 },
@@ -4124,17 +4062,6 @@
 "sum": "Trung tâm dữ liệu AI của SpaceX bị phát hiện phát thải oxit nitơ vượt mức cho phép gấp nhiều lần qua ảnh vệ tinh NASA. Sự việc này đáng chú ý vì gióng lên hồi chuông cảnh báo về ô nhiễm từ hạ tầng AI."
 },
 {
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Phát hiện đoạn tường Vạn lý Trường thành mới ở Bắc Kinh",
-"link": "https://vnexpress.net/phat-hien-doan-tuong-van-ly-truong-thanh-moi-o-bac-kinh-5156328.html",
-"date": "2026-12-15T17:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/VNESection-1797310197-3711-1797310321.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LDxWV4fOPIniEwws8DN9iA",
-"desc": "Đoạn tường Vạn lý Trường thành thời nhà Tùy mới được phát hiện là một phần trong hệ thống phòng thủ liền mạch dùng để bảo vệ biên giới phía bắc của Trung Quốc.",
-"sum": "Các nhà chức trách vừa phát hiện một đoạn tường Vạn lý Trường thành thời nhà Tùy ở Bắc Kinh. Phát hiện này rất quan trọng để bổ sung vào hệ thống phòng thủ lịch sử của Trung Quốc."
-},
-{
 "lang": "en",
 "topic": "econ",
 "src": "NPR Business",
@@ -4167,52 +4094,6 @@
 "loai": "danh từ",
 "nghia": "phản ứng nhiệt hạch hạt nhân",
 "vd": "Nuclear fusion is a clean energy source. (Nhiệt hạch hạt nhân là nguồn năng lượng sạch.)"
-}
-]
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "FPT Shop mở bán máy tính để bàn 'All-in-one' E-Power",
-"link": "https://vnexpress.net/fpt-shop-mo-ban-may-tinh-de-ban-all-in-one-e-power-5156444.html",
-"date": "2026-12-15T16:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/2-1797324922-5258-1797325072.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RDbb2lxg3Dp4JSK0C95bkg",
-"desc": "FPT Shop mở bán dòng PC All-in-One (AIO) E-Power mới, được lắp đặt theo tiêu chuẩn quản lý chất lượng ISO 9001:2015, với giá từ 15,39 triệu đồng.",
-"sum": "FPT Shop chính thức mở bán dòng máy tính để bàn All-in-One E-Power đạt chuẩn chất lượng ISO với giá từ 15,39 triệu đồng. Sự kiện này mang đến thêm lựa chọn thiết bị làm việc cho người dùng."
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "MIT Technology Review",
-"title": "AI taught robots to think. Now they need to learn to move.",
-"link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-"date": "2026-12-15T15:24:23+07:00",
-"desc": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-"sum": "Dù AI đã giúp robot biết tư duy, chúng vẫn gặp khó khăn trong việc thực hiện các hành động vật lý một cách đáng tin cậy. Bài viết nhấn mạnh rằng robot cần phải tự thực hành trên cơ thể của chính mình thay vì chỉ học qua dữ liệu.",
-"tvi": "AI đã dạy robot cách tư duy. Giờ chúng cần học cách di chuyển.",
-"ldvi": "Robot ngày nay rất giỏi trong việc lập kế hoạch, nhưng chúng lại thất bại trong việc thực hiện các kế hoạch đó một cách đáng tin cậy hoặc đủ nhanh. Không lượng hiểu biết ngữ nghĩa, dữ liệu internet hay video về con người làm việc nào có thể giải quyết được điều đó, và việc quan sát con người cũng vậy. Mỗi công việc phải được thực hành trên chính cơ thể của robot. Để hiểu tại sao, hãy nhìn vào...",
-"words": [
-{
-"w": "execute",
-"ipa": "/ˈeksɪkjuːt/",
-"loai": "động từ",
-"nghia": "thực hiện, thi hành",
-"vd": "The robot failed to execute the task. (Robot đã không thực hiện được nhiệm vụ.)"
-},
-{
-"w": "reliably",
-"ipa": "/rɪˈlaɪəbli/",
-"loai": "trạng từ",
-"nghia": "một cách đáng tin cậy",
-"vd": "The system works reliably. (Hệ thống hoạt động một cách đáng tin cậy.)"
-},
-{
-"w": "semantic",
-"ipa": "/səˈmæntɪk/",
-"loai": "tính từ",
-"nghia": "thuộc về ngữ nghĩa",
-"vd": "It is a semantic error in the code. (Đó là một lỗi ngữ nghĩa trong mã nguồn.)"
 }
 ]
 },
@@ -4260,42 +4141,6 @@
 "loai": "cụm danh từ",
 "nghia": "mối quan hệ tài chính",
 "vd": "They denied having any financial ties. (Họ phủ nhận việc có bất kỳ mối quan hệ tài chính nào.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "econ",
-"src": "NPR Business",
-"title": "Trump's Truth Social venture is merging with a nuclear fusion company",
-"link": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
-"date": "2026-12-15T06:18:44+07:00",
-"img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071901",
-"desc": "Trump Media is on the verge of merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – whether in Wall Street or in nuclear fusion – seem to understand.",
-"sum": "Công ty truyền thông của Trump sắp sáp nhập với một công ty chuyên về tổng hợp hạt nhân. Thỏa thuận này đang khiến giới tài chính lẫn chuyên gia cảm thấy khó hiểu.",
-"tvi": "Dự án Truth Social của Trump đang sáp nhập với một công ty tổng hợp hạt nhân",
-"ldvi": "Trump Media đang trên bờ vực sáp nhập với một công ty tổng hợp hạt nhân có tên là TAE Technologies. Đây là một thỏa thuận mà không nhiều người – dù ở Phố Wall hay trong lĩnh vực tổng hợp hạt nhân – có vẻ hiểu được.",
-"words": [
-{
-"w": "merging",
-"ipa": "/ˈmɜrdʒɪŋ/",
-"loai": "động từ",
-"nghia": "sự sáp nhập công ty",
-"vd": "The merging of the two companies took months. (Việc sáp nhập hai công ty mất nhiều tháng.)"
-},
-{
-"w": "on the verge of",
-"ipa": "/ɑn ðə vɜrdʒ ʌv/",
-"loai": "cụm giới từ",
-"nghia": "đang ởbờ vực, sắp sửa làm gì",
-"vd": "The project is on the verge of success. (Dự án đang đứng trước bờ vực thành công.)"
-},
-{
-"w": "nuclear fusion",
-"ipa": "/ˈnukliər ˈfjuʒən/",
-"loai": "cụm danh từ",
-"nghia": "phản ứng tổng hợp hạt nhân",
-"vd": "Nuclear fusion is a potential energy source. (Tổng hợp hạt nhân là nguồn năng lượng tiềm năng.)"
 }
 ]
 },
@@ -4548,41 +4393,6 @@
 },
 {
 "lang": "en",
-"topic": "mind",
-"src": "Greater Good",
-"title": "Our Favorite Books of 2026",
-"link": "https://greatergood.berkeley.edu/article/item/our_favorite_books_of_2026",
-"date": "2026-12-09T21:38:00+07:00",
-"desc": "Every year, our staff picks some of our favorite books on the science of a meaningful life to highlight for our readers. These books range widely in focus, but they speak to ways of living better by addressing our personal well-being while addressing the challenges of our time.",
-"sum": "Danh sách các cuốn sách yêu thích năm 2026 về khoa học của một cuộc sống ý nghĩa do ban biên tập bình chọn. Điều này đáng chú ý vì mang đến nguồn tài liệu giúp cải thiện phúc lợi cá nhân và đối mặt với thách thức thời đại.",
-"tvi": "Những cuốn sách yêu thích của chúng tôi năm 2026",
-"ldvi": "Mỗi năm, đội ngũ của chúng tôi chọn ra một số cuốn sách yêu thích về khoa học của một cuộc sống có ý nghĩa để giới thiệu cho độc giả. Những cuốn sách này có nội dung rất đa dạng, nhưng đều hướng đến cách sống tốt hơn bằng cách giải quyết sức khỏe tinh thần đồng thời đối phó với các thách thức thời đại.",
-"words": [
-{
-"w": "highlight",
-"ipa": "/ˈhaɪˌlaɪt/",
-"loai": "động từ",
-"nghia": "làm nổi bật, nêu bật",
-"vd": "The report highlights key issues. (Bản báo cáo nêu bật các vấn đề chính.)"
-},
-{
-"w": "well-being",
-"ipa": "/ˈwɛlˌbiːɪŋ/",
-"loai": "danh từ",
-"nghia": "sự lành mạnh, phúc lợi",
-"vd": "Employee well-being is important. (Sức khỏe tinh thần của nhân viên rất quan trọng.)"
-},
-{
-"w": "addressing",
-"ipa": "/əˈdrɛsɪŋ/",
-"loai": "động từ",
-"nghia": "giải quyết, ứng phó",
-"vd": "We are addressing the problem. (Chúng tôi đang giải quyết vấn đề.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "sci",
 "src": "Quanta Magazine",
 "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
@@ -4620,12 +4430,12 @@
 ],
 "digest": {
 "points": [
-"Cảnh sát California bắt giữ kẻ cắp trộm số chip Nvidia trị giá 200 triệu USD (Ars Technica).",
-"Pocket đã bán được 600.000 thiết bị và chuẩn bị ra mắt tác vụ tự động hóa (TechCrunch AI).",
-"Microsoft ra mắt ứng dụng Xbox trên PC dựa trên ngôn ngữ lập trình Rust nhanh và nhẹ hơn (Ars Technica).",
-"Science Corp. đang phát triển một loại cấy ghép não sống (Ars Technica).",
-"Làn sóng tấn công mạng có sự hậu thuẫn của AI đang lan rộng khắp toàn cầu (VnEconomy)."
+"Tác nhân AI tại Anthropic hiện đang đông gấp 8 lần tổng số nhân viên thực tế. (VnExpress Số hóa)",
+"Năm 2027 sắp tới có thể sẽ có khoảng 50 triệu điện thoại sử dụng RAM tái chế. (VnExpress Số hóa)",
+"Googlebooks sắp được tích hợp một Apps Lab hoàn toàn mới để chạy các ứng dụng Linux. (The Verge)",
+"OpenAI được cho là đã hoãn dự án loa thông minh do đang cân nhắc lại mô hình kinh doanh. (Ars Technica)",
+"Apple và Micron vừa chính thức công bố thỏa thuận trị giá 8,5 tỷ USD cho bộ nhớ sản xuất tại Mỹ. (Ars Technica)"
 ],
-"at": "2026-12-18T00:20:55+07:00"
+"at": "2026-12-18T07:57:52+07:00"
 }
 }
