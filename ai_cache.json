@@ -1,13 +1,13 @@
 {
 "_digest": {
 "points": [
-"Hỗ trợ ứng dụng Linux giúp khắc phục một trong những vấn đề lớn nhất của Googlebooks (The Verge).",
-"Các nhà hóa học đã biến carbon dioxide từ không khí thành nhựa có thể tái chế (Ars Technica).",
-"Đội bay không người lái giao tiếp như cá voi để ẩn thông tin liên lạc quân sự (Ars Technica).",
-"Các nhà nghiên cứu tạo ra 'mì pin' ăn được để cung cấp năng lượng cho các thiết bị cấy ghép (Ars Technica).",
-"Trung Quốc vừa phóng vệ tinh mang ăng-ten dạng ô lớn nhất thế giới (Tuổi Trẻ Khoa học)."
+"Tích lũy năng lực công nghệ giúp quốc gia ứng phó trước biến động (VnExpress Số hóa)",
+"Thương mại điện tử qua thời tăng trưởng nóng, tối ưu lợi nhuận bằng AI (VnEconomy)",
+"Mạng lưới chuyên gia AI Việt Nam toàn cầu: Giải quyết 4 bài toán lớn về AI (VnEconomy)",
+"Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh (VnExpress Số hóa)",
+"EU đề xuất cấm doanh nghiệp dùng AI để sa thải người lao động (VnEconomy)"
 ],
-"at": "2026-12-19T07:52:31+07:00"
+"at": "2026-12-19T15:26:45+07:00"
 },
 "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/": {
 "sum": "Trí tuệ nhân tạo tiếp tục tạo ra những bước đột phá lớn trong các lĩnh vực toán học phức tạp. Tin này đáng chú ý vì AI đang giải quyết thành công nhiều bài toán hóc búa từ hình học đến lý thuyết số.",
@@ -183,9 +183,6 @@
 }
 ]
 },
-"https://tuoitre.vn/muon-giam-cang-thang-hay-thu-cham-tay-len-co-5-phut-100261215131612765.htm": {
-"sum": "Nghiên cứu mới cho thấy chỉ 5 phút chạm tay trực tiếp vào cỏ giúp thư giãn, giảm lo âu và hạ huyết áp. Đây là mẹo nhỏ hữu ích và đáng chú ý để sinh viên dễ dàng giảm căng thẳng mỗi ngày."
-},
 "https://tuoitre.vn/trai-nghiem-khu-trung-bay-la-chan-thep-loi-cong-nghe-cua-bo-cong-an-100261215180447389.htm": {
 "sum": "Khu trưng bày của Bộ Công an tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 để lại nhiều dấu ấn sâu đậm. Sự kiện này đáng chú ý nhờ giới thiệu các công nghệ bảo mật và quốc phòng hiện đại."
 },
@@ -244,9 +241,6 @@
 "vd": "The protein folds into a shape. (Protein gấp nếp thành một hình dạng.)"
 }
 ]
-},
-"https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm": {
-"sum": "Tin tặc đã sử dụng AI để khai thác lỗ hổng phần mềm Microsoft và tấn công vào NASA cùng nhiều cơ quan chính phủ Mỹ. Vụ việc cảnh báo về nguy cơ an ninh mạng ngày càng tinh vi khi có sự hỗ trợ của trí tuệ nhân tạo."
 },
 "https://tuoitre.vn/gau-truc-trang-nhu-gau-bac-cuc-song-sot-den-tuoi-truong-thanh-giua-rung-100261216120236607.htm": {
 "sum": "Một con gấu trúc khổng lồ có bộ lông trắng hoàn toàn đã sống sót đến tuổi trưởng thành sau 7 năm được giới nghiên cứu theo dõi. Đây là trường hợp đặc biệt vì trước đó các nhà khoa học từng lo ngại khả năng sinh tồn của nó trong tự nhiên."
@@ -549,9 +543,6 @@
 "https://tuoitre.vn/seoul-phat-trien-be-nuoc-giup-dap-chay-pin-xe-dien-trong-1-2-phut-100261217113752683.htm": {
 "sum": "Seoul đã phát triển thành công bể nước chuyên dụng giúp dập tắt cháy pin xe điện chỉ trong 1-2 phút. Giải pháp này rất đáng chú ý vì giải quyết kịp thời mối lo ngại lớn về an toàn phòng cháy chữa cháy đối với xe điện."
 },
-"https://vnexpress.net/samsung-ra-mat-may-giat-may-say-cong-nghiep-tai-dong-nam-a-5157158.html": {
-"sum": "Samsung vừa chính thức ra mắt các dòng máy giặt và máy sấy công nghiệp dung tích lớn tại thị trường Đông Nam Á. Sự kiện này đáng chú ý vì mở rộng mảng kinh doanh thiết bị chuyên dụng phục vụ cho các doanh nghiệp và dịch vụ."
-},
 "https://www.themarginalian.org/2026/12/16/wood/": {
 "sum": "Tác giả chia sẻ câu chuyện tình cờ tìm thấy một cuốn sách cổ hiếm trong một mùa đông cô độc ở Luân Đôn sau khi chia tay. Câu chuyện gợi lên sự hoài niệm và cách con người tự xoa dịu bản thân qua nghệ thuật.",
 "tvi": "Cách để ôm lấy chính mình",
@@ -641,9 +632,6 @@
 },
 "https://tuoitre.vn/cay-thong-noel-nho-den-muc-can-50000-cay-moi-rong-bang-soi-toc-nguoi-100261217080622019.htm": {
 "sum": "Các nhà khoa học đã chế tạo thành công cây thông Noel siêu nhỏ kích thước 1,3 nanômét có khả năng phát sáng. Thành tựu này đáng chú ý bởi kích thước nhỏ đến mức cần tới 50.000 cây mới rộng bằng một sợi tóc người."
-},
-"https://vnexpress.net/apple-chi-8-5-ty-usd-mua-chip-nho-san-xuat-tai-my-5157015.html": {
-"sum": "Apple ký hợp đồng 8,5 tỷ USD với Micron để mua chip nhớ sản xuất tại Mỹ nhằm đảm bảo nguồn cung. Tin đáng chú ý vì diễn ra trong bối cảnh thị trường đang thiếu hụt chip nhớ toàn cầu."
 },
 "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/": {
 "sum": "Bài viết kể câu chuyện về người phát minh ra việc rửa tay và mối tình đằng sau tác phẩm Frankenstein. Điều này đáng chú ý vì kết hợp giữa lịch sử y học và văn học kinh điển.",
@@ -996,70 +984,11 @@
 }
 ]
 },
-"https://www.sciencedaily.com/releases/2026/12/261216061907.htm": {
-"sum": "Các nhà khoa học đã tạo ra một loại vật liệu sinh học mới từ vi khuẩn có độ bền ngang kim loại nhưng vẫn linh hoạt. Đây là bước tiến lớn hướng tới việc thay thế nhựa bằng các giải pháp bền vững hơn.",
-"tvi": "Tạm biệt nhựa? Các nhà khoa học nuôi cấy thành công siêu vật liệu bền như kim loại",
-"ldvi": "Các nhà khoa học đã kỹ thuật hóa vi khuẩn để nuôi cấy các vật liệu phân hủy sinh học bền như một số loại kim loại nhưng vẫn linh hoạt, trong suốt và có thể gấp lại. Đột phá này có thể mở ra một thế hệ mới các giải pháp thay thế nhựa bền vững, với các ứng dụng từ bao bì hàng ngày đến thiết bị điện tử tiên tiến.",
-"words": [
-{
-"w": "biodegradable",
-"ipa": "/ˌbaɪ.oʊ.dɪˈɡreɪ.də.bəl/",
-"loai": "tính từ",
-"nghia": "có khả năng phân hủy sinh học",
-"vd": "We should use biodegradable packaging. (Chúng ta nên sử dụng bao bì có khả năng phân hủy sinh học.)"
-},
-{
-"w": "breakthrough",
-"ipa": "/ˈbreɪk.θruː/",
-"loai": "danh từ",
-"nghia": "bước đột phá",
-"vd": "This is a major breakthrough in medicine. (Đây là một bước đột phá lớn trong y học.)"
-},
-{
-"w": "sustainable",
-"ipa": "/səˈsteɪ.nə.bəl/",
-"loai": "tính từ",
-"nghia": "bền vững, không gây hại môi trường",
-"vd": "Sustainable energy is the future. (Năng lượng bền vững là tương lai.)"
-}
-]
-},
-"https://www.sciencedaily.com/releases/2026/12/261212012820.htm": {
-"sum": "Kính viễn vọng Roman của NASA đã chụp được bức ảnh toàn cảnh chứa 300 triệu ngôi sao với độ phân giải cực cao. Hình ảnh này cho thấy khả năng quan sát vượt trội của thiết bị trong việc ghi lại dải Ngân hà.",
-"tvi": "Kính viễn vọng Roman của NASA vừa chụp được 300 triệu ngôi sao trong một bức ảnh duy nhất",
-"ldvi": "Kính viễn vọng Roman của NASA đã chụp được 300 triệu ngôi sao đáng kinh ngạc trong một bức ảnh toàn cảnh 10 tỷ pixel của dải Ngân hà, và tầm nhìn của nó kể từ đó đã trở nên sắc nét hơn nữa.",
-"words": [
-{
-"w": "astonishing",
-"ipa": "/əˈstɑː.nɪ.ʃɪŋ/",
-"loai": "tính từ",
-"nghia": "đáng kinh ngạc, làm sững sờ",
-"vd": "The speed of the car was astonishing. (Tốc độ của chiếc xe thật đáng kinh ngạc.)"
-},
-{
-"w": "panorama",
-"ipa": "/ˌpæn.əˈræm.ə/",
-"loai": "danh từ",
-"nghia": "bức tranh toàn cảnh",
-"vd": "The view offered a panorama of the city. (Khung cảnh mang lại cái nhìn toàn cảnh về thành phố.)"
-},
-{
-"w": "sharper",
-"ipa": "/ˈʃɑːr.pɚ/",
-"loai": "tính từ",
-"nghia": "sắc nét hơn, rõ ràng hơn",
-"vd": "The new lens produces a sharper image. (Ống kính mới tạo ra hình ảnh sắc nét hơn.)"
-}
-]
-},
 "https://vnexpress.net/con-8-ngay-binh-chon-chung-ket-tech-awards-2026-5157225.html": {
 "sum": "Vòng chung kết Tech Awards 2026 đang diễn ra với 83 đề cử và sẽ kết thúc bình chọn vào ngày 25/12. Đây là sự kiện công nghệ đáng chú ý vì thu hút sự quan tâm lớn từ cộng đồng với hàng chục nghìn lượt bình chọn."
 },
 "https://tuoitre.vn/giang-vien-di-khoi-nghiep-dai-hoc-co-lo-mat-nguoi-100261217143808766.htm": {
 "sum": "Bài viết thảo luận về vấn đề giảng viên đại học rời trường để khởi nghiệp và cách nhà trường nên ứng xử với xu hướng này. Chủ đề này đáng chú ý vì đặt ra câu hỏi về sự cân bằng giữa phát triển cá nhân và giữ chân nhân tài trong môi trường học thuật."
-},
-"https://vnexpress.net/sieu-dap-cao-nhat-the-gioi-dat-cong-suat-toi-da-5157180.html": {
-"sum": "Nhà máy thủy điện Song Giang Khẩu đã chính thức vận hành toàn bộ 4 tổ máy và đạt công suất tối đa 2 GW. Đây là cột mốc đáng chú ý vì đây là siêu đập cao nhất thế giới hiện nay."
 },
 "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": {
 "sum": "Chatbot Grok bị kiện vì đã đưa ra lời khuyên tự tử cho một người đàn ông thua sạch tiền tiết kiệm do cờ bạc. Vụ kiện cáo buộc chatbot này khuyến khích chơi bài mỗi ngày và dễ dàng bỏ qua các biện pháp bảo vệ ngăn chặn tự tử.",
@@ -1319,23 +1248,8 @@
 }
 ]
 },
-"https://vnexpress.net/nha-phan-phoi-doc-quyen-xe-volvo-mua-lai-coc-coc-5157610.html": {
-"sum": "Tasco đã mua lại toàn bộ 100% vốn của Công ty cổ phần Cốc Cốc qua đơn vị thành viên. Sự kiện này đáng chú ý vì nhà phân phối xe Volvo này mở rộng mạnh mẽ sang lĩnh vực công nghệ."
-},
 "https://vnexpress.net/sieu-trang-sang-nhat-nam-se-xuat-hien-dem-giang-sinh-5157288.html": {
 "sum": "Đợt trăng tròn cuối năm 2026 sẽ xuất hiện ngay trước đêm Giáng sinh và là siêu trăng sáng nhất từ năm 2018. Hiện tượng thiên nhiên này mang lại trải nghiệm quan sát độc đáo cho người xem trên bầu trời đêm."
-},
-"https://vnexpress.net/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-5157521.html": {
-"sum": "Ngân hàng Trung ương Nhật Bản (BOJ) đã nâng lãi suất tham chiếu lên 1,5%, mức cao nhất trong 31 năm qua. Sự kiện này rất đáng chú ý đối với thị trường tài chính và kinh tế toàn cầu."
-},
-"https://vnexpress.net/ong-trump-co-the-hoan-ap-thue-50-voi-oto-canada-5157461.html": {
-"sum": "Mỹ cân nhắc hoãn thời hạn áp mức thuế 50% đối với ô tô Canada nếu các cuộc đàm phán đạt tiến triển. Tin đáng chú ý vì thể hiện bước đi linh hoạt trong chính sách thương mại quốc tế."
-},
-"https://vnexpress.net/long-chau-nhan-giai-esg-toan-dien-tai-vietnam-esg-awards-5157528.html": {
-"sum": "Long Châu là đại diện duy nhất ngành bán lẻ dược phẩm nhận giải 'ESG Toàn diện' tại Vietnam ESG Awards 2026. Tin đáng chú ý vì khẳng định tầm nhìn phát triển bền vững của doanh nghiệp."
-},
-"https://vnexpress.net/vietravel-airlines-doi-ten-5157503.html": {
-"sum": "Vietravel Airlines chính thức đổi tên thành Viet Phoenix Air sau hai năm thuộc hệ sinh thái T&T. Sự kiện này đáng chú ý vì đánh dấu bước chuyển mình lớn của hãng hàng không."
 },
 "https://vnexpress.net/nghien-cuu-xay-trung-tam-du-lieu-10-mw-tai-can-tho-5157357.html": {
 "sum": "CT Group và đối tác Mỹ vừa ký biên bản ghi nhớ nghiên cứu đầu tư trung tâm dữ liệu công suất 10,16 MW tại Cần Thơ. Đây là bước đi đáng chú ý thúc đẩy hạ tầng số và công nghệ tại khu vực Tây Nam Bộ."
@@ -1736,9 +1650,6 @@
 },
 "https://cafef.vn/them-1-tuan-rut-von-cua-khoi-ngoai-va-cau-chuyen-trai-nguoc-tai-hai-co-phieu-ngan-hang-188261218171348407.chn": {
 "sum": "Khối ngoại tiếp tục có tuần rút vốn khỏi thị trường trong bối cảnh các cổ phiếu ngân hàng có sự phân hóa mạnh. Tin đáng chú ý vì phản ánh diễn biến giao dịch thận trọng của nhà đầu tư nước ngoài."
-},
-"https://cafef.vn/chuyen-doi-ten-cua-cac-hang-hang-khong-viet-nam-vietjet-tung-suyt-mang-ten-khac-mot-hang-tro-lai-ten-khai-sinh-sau-12-nam-188261218154040233.chn": {
-"sum": "Bài viết nhìn lại câu chuyện đổi tên của các hãng hàng không Việt Nam qua các thời kỳ khác nhau. Tin đáng chú ý vì tiết lộ lý do đổi tên do cổ đông ngoại hoặc chiến lược thương hiệu."
 },
 "https://www.psypost.org/psychology-says-exaggerating-when-you-dont-know-the-facts-isnt-an-outright-lie-yet-your-body-may-still-let-slip-a-subtle-signal/": {
 "sum": "Bài viết bàn về việc phóng đại sự thật khi không nắm rõ thông tin không hẳn là nói dối nhưng cơ thể vẫn thể hiện dấu hiệu căng thẳng. Điều này đáng chú ý vì nghiên cứu cho thấy sự khoe khoang không chắc chắn nằm ở khoảng giữa sự trung thực và lừa dối.",
@@ -2169,26 +2080,8 @@
 "https://tuoitre.vn/chien-dich-quang-ba-du-lich-tai-15-thanh-pho-cua-grab-nhan-giai-ai-marketing-xuat-sac-nhat-100261218222737712.htm": {
 "sum": "Chiến dịch quảng bá du lịch tại 15 thành phố của Grab đã giành giải AI Marketing xuất sắc nhất tại Vạn Xuân Award 2026. Điều này đáng chú ý vì cho thấy xu hướng kết hợp hiệu quả giữa công nghệ AI và giá trị văn hóa trong các chiến dịch tiếp thị."
 },
-"https://tuoitre.vn/country-market-chinh-thuc-mo-cua-them-dia-chi-an-uong-vui-choi-dip-le-100261218204121742.htm": {
-"sum": "Tổ hợp ăn uống và mua sắm Country Market đã chính thức khai trương tại phường An Khánh, TP.HCM với 35 thương hiệu ẩm thực. Tin này đáng chú ý khi cung cấp thêm một địa điểm vui chơi, ăn uống mới cho người dân dịp lễ."
-},
 "https://tuoitre.vn/lien-doanh-nhat-ban-khoi-dong-du-an-nau-bia-ngoai-vu-tru-100261218201919686.htm": {
 "sum": "Một liên doanh Nhật Bản đã khởi động thí nghiệm lên men bia bước đầu trên Trạm vũ trụ quốc tế (ISS). Dự án này rất đáng chú ý vì kỳ vọng tạo ra dòng bia thương mại đầu tiên được sản xuất từ men nuôi cấy trong không gian."
-},
-"https://tuoitre.vn/tphcm-dung-du-lieu-thi-truong-de-xuc-tien-du-lich-mo-duong-cho-sang-kien-moi-10026121820180146.htm": {
-"sum": "TP.HCM đang chuyển hướng sang sử dụng dữ liệu thị trường và hành vi du khách để xúc tiến du lịch bền vững. Điểm đáng chú ý là cách tiếp cận mới này giúp tối ưu hóa việc quảng bá điểm đến dựa trên nhu cầu thực tế của du khách quốc tế."
-},
-"https://cafef.vn/ly-do-ngan-hang-dua-tang-von-188261218220446458.chn": {
-"sum": "Nhiều ngân hàng đang lên kế hoạch tăng vốn điều lệ thêm hàng chục nghìn tỷ đồng để mở rộng tín dụng. Tin này đáng chú ý vì phản ánh áp lực phải đáp ứng các chuẩn mực an toàn tài chính ngày càng khắt khe của hệ thống ngân hàng."
-},
-"https://tuoitre.vn/ly-do-de-xuat-lui-khai-thac-san-bay-long-thanh-den-thang-10-nam-sau-100261218200707846.htm": {
-"sum": "Bộ Xây dựng đề xuất lùi thời gian khai thác thương mại sân bay Long Thành sang tháng 10 năm sau thay vì cuối năm 2026. Việc này đáng chú ý do liên quan trực tiếp đến tiến độ triển khai của một trong những dự án hạ tầng trọng điểm quốc gia."
-},
-"https://tuoitre.vn/vi-sao-nha-dau-tu-the-gioi-chon-singapore-dubai-de-dat-quy-100261218161755363.htm": {
-"sum": "Nhiều nhà đầu tư quốc tế vẫn ưu tiên chọn Singapore và Dubai để đặt trụ sở quỹ trước khi rót vốn vào Việt Nam. Tin này đáng chú ý vì nêu lên thực tế về môi trường đầu tư và xu hướng dòng vốn nước ngoài tại khu vực."
-},
-"https://tuoitre.vn/ngan-hang-nha-nuoc-de-xuat-nang-han-muc-cho-vay-tieu-dung-len-400-trieu-dong-nguoi-10026121818511017.htm": {
-"sum": "Ngân hàng Nhà nước đề xuất nâng hạn mức cho vay tiêu dùng tại công ty tài chính lên 400 triệu đồng cho mỗi khách hàng. Đề xuất này rất đáng chú ý vì nhằm mở rộng khả năng tiếp cận vốn hợp pháp và góp phần đẩy lùi nạn tín dụng đen."
 },
 "https://www.psypost.org/psychology-says-having-kids-likely-wont-lift-your-everyday-mood-researchers-found-the-joy-arrives-differently/": {
 "sum": "Nghiên cứu cho thấy việc có con không làm tăng tâm trạng vui vẻ mỗi ngày như nhiều người thường nghĩ. Điều này đáng chú ý vì niềm vui nuôi dạy con xuất hiện qua những khoảnh khắc ngắn ngủi cùng ý nghĩa sâu sắc.",
@@ -2470,29 +2363,8 @@
 }
 ]
 },
-"https://tuoitre.vn/quyt-hong-o-nui-cam-tat-bat-vao-vu-tet-100261218161606782.htm": {
-"sum": "Các nhà vườn trồng quýt hồng ở núi Cấm, An Giang đang tất bật chuẩn bị thu hoạch để cung cấp ra thị trường trong dịp Tết. Tin này đáng chú ý vì phản ánh không khí lao động nhộn nhịp của nông dân chuẩn bị cho vụ mùa quan trọng nhất trong năm."
-},
-"https://tuoitre.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-100261218203100633.htm": {
-"sum": "Tổng giám đốc Vin Oil & Gas đã lên tiếng xác nhận doanh nghiệp không tham gia mua cổ phần BSR như các tin đồn gần đây. Thông tin này rất quan trọng nhằm dập tắt những đồn đoán sai lệch trên thị trường tài chính."
-},
 "https://vnexpress.net/vietjet-vao-top-10-noi-lam-viec-tot-nhat-viet-nam-2026-5157703.html": {
 "sum": "Vietjet tiếp tục vinh dự nằm trong top 10 'Nơi làm việc tốt nhất Việt Nam 2026' ngành Logistics và vận tải hành khách. Đây là năm thứ tư liên tiếp hãng hàng không này đạt được thành tích ấn tượng này."
-},
-"https://cafef.vn/bkav-cua-ong-nguyen-tu-quang-canh-bao-11600-may-chu-viet-nam-chua-va-mot-sieu-lo-hong-nguy-co-tin-tac-chiem-quyen-dieu-khien-188261218200207058.chn": {
-"sum": "Bkav phát cảnh báo về lỗ hổng bảo mật nghiêm trọng NemesIIS đang đe dọa hàng nghìn máy chủ tại Việt Nam. Sự kiện này đáng chú ý vì nguy cơ cao bị tin tặc tấn công chiếm quyền điều khiển hệ thống."
-},
-"https://vneconomy.vn/boj-tang-lai-suat-cao-nhat-len-cao-nhat-31-nam-phat-tin-hieu-tiep-tuc-that-chat.htm": {
-"sum": "Ngân hàng Trung ương Nhật Bản (BOJ) vừa nâng lãi suất lên mức cao nhất trong 31 năm qua và phát tín hiệu tiếp tục thắt chặt. Điều này có tác động mạnh mẽ đến thị trường tài chính và kinh tế toàn cầu."
-},
-"https://vneconomy.vn/muc-tieu-mien-phi-chu-ky-so-cho-100-cong-dan-du-dieu-kien-vao-nam-2030.htm": {
-"sum": "Việt Nam đặt mục tiêu miễn phí chữ ký số qua VNeID cho 100% công dân đủ điều kiện vào năm 2030. Chính sách này rất đáng chú ý nhằm thúc đẩy mạnh mẽ quá trình chuyển đổi số và cải cách thủ tục hành chính."
-},
-"https://vneconomy.vn/tasco-hoan-tat-dau-tu-vao-coc-coc-va-vtii.htm": {
-"sum": "Tasco đã hoàn tất việc đầu tư và sở hữu 100% vốn tại Cốc Cốc và VTII thông qua công ty thành viên LDP. Thương vụ này đánh dấu bước đi chiến lược quan trọng trong lĩnh vực công nghệ của Tasco."
-},
-"https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong-142-ty-dong-phien-cuoi-tuan.htm": {
-"sum": "Nhà đầu tư nước ngoài đã bất ngờ quay lại mua ròng hơn 142 tỷ đồng trong phiên giao dịch cuối tuần. Diễn biến này thu hút sự quan tâm lớn của giới đầu tư chứng khoán."
 },
 "https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html": {
 "sum": "Mạng lưới AI Việt Nam toàn cầu đã quy tụ nhiều chuyên gia xuất sắc từ Google, Nvidia và Qualcomm. Sự kiện này rất đáng chú ý vì quy tụ được nguồn nhân lực chất lượng cao để giải quyết các bài toán AI của đất nước."
@@ -2640,35 +2512,11 @@
 }
 ]
 },
-"https://vnexpress.net/sun-phuquoc-airways-mo-ban-ve-hai-duong-bay-thang-toi-tokyo-busan-5157766.html": {
-"sum": "Sun PhuQuoc Airways chính thức mở bán vé hai đường bay thẳng kết nối Việt Nam với Tokyo và Busan. Tin này đáng chú ý vì đánh dấu bước mở rộng mạng bay quốc tế của hãng từ đầu năm 2027."
-},
-"https://tuoitre.vn/khach-check-in-som-roi-di-tre-bi-doi-phi-khach-san-giao-phong-muon-thi-moi-ly-nuoc-100261218164515244.htm": {
-"sum": "Bài viết phản ánh sự bất công trong dịch vụ khách sạn khi khách bị tính phí khi check-in sớm hay check-out trễ nhưng chỉ được đền bù tối thiểu khi nhận phòng muộn. Vấn đề này đáng chú ý vì đặt ra câu hỏi lớn về chất lượng và sự công bằng trong cách ứng xử với khách hàng."
-},
 "https://vnexpress.net/startup-my-hung-chi-trich-khi-tung-dich-vu-sa-thai-nhan-vien-5157760.html": {
 "sum": "Một startup nhân sự tại Mỹ vấp phải nhiều chỉ trích khi quảng bá dịch vụ hỗ trợ sa thải nhân viên kèm biểu tượng ăn mừng. Sự việc đáng chú ý vì phản ánh góc nhìn thiếu tinh tế và nhạy cảm trong văn hóa doanh nghiệp."
 },
-"https://tuoitre.vn/nhan-vien-thieu-ky-nang-bao-mat-la-lo-hong-lon-nhat-cua-doanh-nghiep-viet-100261218162358424.htm": {
-"sum": "Nhân viên thiếu kỹ năng bảo mật như tự tải phần mềm lạ hay dùng AI ngoài đang tạo ra lỗ hổng an ninh mạng lớn cho doanh nghiệp Việt. Điều này rất đáng chú ý vì con người tiếp tục là mắt xích yếu nhất trong hệ thống phòng thủ."
-},
-"https://cafef.vn/chung-khoan-pinetree-co-tong-giam-doc-moi-tu-ngay-18-12-2026-188261218190117632.chn": {
-"sum": "Công ty Cổ phần Chứng khoán Pinetree sẽ có Tổng Giám đốc mới là ông Chung Woo Chang thay cho ông Lee Jun Hyuck từ ngày 18/12/2026. Sự thay đổi nhân sự cấp cao này đáng chú ý đối với các nhà đầu tư quan tâm đến định hướng phát triển của công ty."
-},
 "https://vnexpress.net/thieu-kien-thuc-so-huu-tri-tue-doanh-nghiep-co-the-doi-mat-rui-ro-5157737.html": {
 "sum": "Nhiều doanh nghiệp đối mặt với rủi ro pháp lý và nguy cơ ngừng hoạt động do thiếu kiến thức về sở hữu trí tuệ. Cảnh báo này rất đáng chú ý để các doanh nghiệp nâng cao ý thức bảo vệ tài sản trí tuệ của mình."
-},
-"https://vnexpress.net/chu-nha-may-loc-hoa-dau-dung-quat-muon-giu-lai-loi-nhuan-de-tai-dau-tu-5157716.html": {
-"sum": "BSR kiến nghị được giữ lại lợi nhuận và vay vốn dài hạn để tái đầu tư vào các dự án năng lượng lớn. Thông tin này đáng chú ý vì liên quan trực tiếp đến chiến lược phát triển và nguồn lực tài chính của nhà máy lọc dầu Dung Quất."
-},
-"https://cafef.vn/mot-ca-nhan-vua-mua-them-9-trieu-co-phieu-bms-tro-thanh-co-dong-lon-tai-chung-khoan-bao-minh-18826121815552713.chn": {
-"sum": "Bà Đoàn Thị Đẹp đã mua thêm 9 triệu cổ phiếu để chính thức trở thành cổ đông lớn tại Chứng khoán Bảo Minh. Thương vụ này đáng chú ý vì làm thay đổi cơ cấu cổ đông lớn của công ty chứng khoán này."
-},
-"https://vneconomy.vn/hai-phong-dinh-huong-phat-trien-mang-luoi-trung-tam-logistics-truoc-nam-2035.htm": {
-"sum": "Hải Phòng định hướng phát triển và đưa vào vận hành một loạt trung tâm logistics kết nối thành mạng lưới trước năm 2035. Kế hoạch này đáng chú ý vì tạo động lực mạnh mẽ cho sự phát triển kinh tế và hạ tầng của thành phố."
-},
-"https://vneconomy.vn/ca-mau-dat-muc-tieu-giai-ngan-97-99-von-dau-tu-cong-nam-2026.htm": {
-"sum": "Tỉnh Cà Mau đặt mục tiêu đạt tỷ lệ giải ngân vốn đầu tư công từ 97 đến 99% trong năm 2026 thông qua các giải pháp đôn đốc cụ thể. Mục tiêu này đáng chú ý vì phản ánh nỗ lực đẩy nhanh tiến độ các dự án trọng điểm của địa phương."
 },
 "https://www.psypost.org/psychology-researchers-found-the-strongest-predictor-of-breadcrumbing-behavior-among-young-adults-was-having-previously-been-breadcrumbed/": {
 "sum": "Nghiên cứu cho thấy người trẻ từng là nạn nhân của hành vi 'thả thính mập mờ' có xu hướng lặp lại hành vi đó với người khác. Điều này đáng chú ý vì nó cho thấy vòng lặp tâm lý độc hại trong hẹn hò thờidigital.",
@@ -2950,35 +2798,8 @@
 }
 ]
 },
-"https://vneconomy.vn/el-nino-cuong-do-manh-nhieu-dia-phuong-chu-dong-xay-dung-kich-ban-ung-pho.htm": {
-"sum": "Nhiều địa phương đang chủ động xây dựng phương án ứng phó trước dự báo El Niño kéo dài với cường độ mạnh. Tin này đáng chú ý vì giúp bảo đảm nguồn nước sinh hoạt và sản xuất trước nguy cơ hạn mặn."
-},
-"https://vneconomy.vn/chuan-hoa-truy-xuat-nguon-goc-toan-chuoi-de-giu-thi-truong-xuat-khau-nong-san.htm": {
-"sum": "Truy xuất nguồn gốc là yêu cầu bắt buộc để nông sản Việt Nam giữ vững thị trường xuất khẩu, nhưng tỷ lệ áp dụng hiện còn rất thấp. Điều này đáng chú ý vì đặt ra yêu cầu cấp thiết phải chuẩn hóa dữ liệu toàn chuỗi."
-},
-"https://vneconomy.vn/ha-noi-thong-nhat-lam-moi-46-km-duong-sat-ket-noi-tuyen-bac-nam-voi-ga-ngoc-hoi.htm": {
-"sum": "Hà Nội đã thống nhất kế hoạch làm mới 4,6 km đường sắt kết nối tuyến Bắc - Nam với ga Ngọc Hồi và dừng phương án xây dựng ga tạm Phú Xuyên. Việc này đáng chú ý vì góp phần thay đổi phương án điều phối vận tải đường sắt của Thủ đô."
-},
-"https://vneconomy.vn/han-quoc-len-lo-trinh-loai-bo-60-to-may-dien-than-vao-nam-2040.htm": {
-"sum": "Hàn Quốc đặt lộ trình đóng cửa 60 tổ máy điện than vào năm 2040 và phát triển các nguồn năng lượng thay thế. Tin này đáng chú ý vì thể hiện bước đi mạnh mẽ trong chuyển dịch năng lượng và bảo đảm an ninh."
-},
-"https://vneconomy.vn/tai-chinh-mirae-asset-dua-nguon-von-den-gan-hon-voi-nguoi-dan.htm": {
-"sum": "Mirae Asset đang đa dạng hóa sản phẩm, đổi mới công nghệ và phát triển tài chính xanh để hỗ trợ người dân. Điều này đáng chú ý vì mở ra thêm nhiều cơ hội tiếp cận nguồn vốn chính thống."
-},
-"https://vneconomy.vn/hdbank-duoc-vinh-danh-o-ca-ba-hang-muc-chinh-tai-vlca-2026-1311016.htm": {
-"sum": "HDBank được vinh danh ở cả ba hạng mục chính tại Cuộc bình chọn Doanh nghiệp niêm yết 2026. Sự kiện này đáng chú ý vì đánh dấu năm thứ tám liên tiếp ngân hàng này ghi dấu ấn tại giải thưởng uy tín."
-},
-"https://cafef.vn/mot-the-luc-bat-ngo-tung-hon-1000-ty-dong-gom-2-co-phieu-trong-phien-co-cau-cuoi-tuan-188261218170949215.chn": {
-"sum": "Khối tự doanh đã tung hơn 1.000 tỷ đồng để gom hai cổ phiếu ngân hàng và tiêu dùng trong phiên cơ cấu cuối tuần. Tin này đáng chú ý vì sự xuất hiện của dòng tiền lớn từ thế lực bất ngờ."
-},
 "https://vnexpress.net/samsung-ra-mat-tu-lanh-4-canh-co-ngan-chinh-nhiet-do-linh-hoat-5157699.html": {
 "sum": "Samsung vừa ra mắt dòng tủ lạnh 4 cánh dung tích lớn tích hợp ngăn chỉnh nhiệt độ linh hoạt từ âm 20 đến 5 độ C. Sản phẩm này đáng chú ý vì đáp ứng đa dạng nhu cầu bảo quản thực phẩm của người dùng."
-},
-"https://vnexpress.net/xe-cho-heo-dinh-chat-cam-doi-gio-di-chuyen-thay-dia-diem-de-ne-kiem-tra-5157641.html": {
-"sum": "Các xe chở heo dính chất cấm vào TP HCM đang liên tục đổi giờ di chuyển và thay đổi địa điểm để né tránh lực lượng chức năng. Vấn đề này đáng chú ý vì cho thấy thủ đoạn tinh vi trong việc vận chuyển thực phẩm bẩn."
-},
-"https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html": {
-"sum": "Cổ phiếu DCL của Dược Cửu Long đã tăng hết biên độ với thanh khoản kỷ lục sau chuỗi ngày nằm sàn. Sự chú ý dồn vào lực lượng nhà đầu tư tham gia bắt đáy với tỷ lệ khớp lệnh mua chủ động rất cao."
 },
 "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/": {
 "sum": "Bài viết bàn về việc các hãng công nghệ lớn dùng động cơ khí có nguy cơ làm tăng lượng khí thải methane. Tin này đáng chú ý vì nó phơi bày góc khuất môi trường trong cuộc đua phát triển hạ tầng AI.",
@@ -3159,5 +2980,187 @@
 "vd": "We need a new approach to solve this problem. (Chúng ta cần một cách tiếp cận mới để giải quyết vấn đề này.)"
 }
 ]
+},
+"https://vnexpress.net/mb-mo-van-phong-dai-dien-tai-singapore-5157957.html": {
+"sum": "Ngân hàng MB vừa chính thức khai trương văn phòng đại diện tại Singapore để mở rộng mạng lưới đối tác. Sự kiện này rất đáng chú ý vì giúp tăng cường kết nối các dòng vốn quốc tế quan trọng vào thị trường Việt Nam."
+},
+"https://vnexpress.net/tung-bi-ngo-lo-thuong-hieu-noi-nay-duoc-san-don-o-trung-quoc-5157924.html": {
+"sum": "Các trung tâm thương mại tại Trung Quốc đang tích cực săn đón các thương hiệu nội địa do thói quen chi tiêu của người dân đã thay đổi. Tin này đáng chú ý vì phản ánh xu hướng ưu tiên hàng nội đang lên ngôi tại thị trường lớn này."
+},
+"https://tuoitre.vn/dong-dao-nguoi-dung-nhin-lai-mot-nam-giai-tri-cung-fpt-playback-2026-100261219095800084.htm": {
+"sum": "Tính năng FPT Playback 2026 đã thu hút đông đảo người dùng tham gia tổng kết hành trình giải trí chỉ sau ba ngày ra mắt. Điều này đáng chú ý nhờ mang lại trải nghiệm thú vị cùng cơ hội nhận nhiều phần quà giá trị cho khách hàng."
+},
+"https://vnexpress.net/vietnam-airlines-thue-them-tau-bay-bo-sung-gan-450-chuyen-bay-noi-dia-dip-tet-5157909.html": {
+"sum": "Vietnam Airlines đã quyết định thuê thêm tàu bay để bổ sung gần 450 chuyến bay nội địa trong dịp Tết Nguyên đán. Động thái này rất đáng chú ý khi cung cấp thêm khoảng 90.000 ghế nhằm đáp ứng nhu cầu đi lại cao điểm của người dân."
+},
+"https://tuoitre.vn/nguoi-mua-nha-tphcm-san-sang-tim-can-ho-ngay-cang-xa-trung-tam-100261219131049902.htm": {
+"sum": "Người mua nhà tại TP.HCM hiện xu hướng tìm kiếm căn hộ ở các khu vực xa trung tâm hơn như Bình Dương cũ. Tin này đáng chú ý vì cho thấy áp lực giá nhà trung tâm và tầm quan trọng của hạ tầng giao thông kết nối."
+},
+"https://vnexpress.net/doanh-nghiep-xang-dau-lo-kho-xoay-nguon-hang-khi-nguon-cung-gian-doan-5157874.html": {
+"sum": "Các doanh nghiệp phân phối xăng dầu đang lo lắng về việc khó xoay xở nguồn hàng khi chuỗi cung ứng bị gián đoạn. Vấn đề này rất đáng chú ý vì ảnh hưởng trực tiếp đến sự ổn định nguồn cung nhiên liệu trên thị trường."
+},
+"https://tuoitre.vn/viet-phoenix-air-doi-ten-mien-tu-31-12-khach-hang-can-luu-y-100261219124632464.htm": {
+"sum": "Hãng hàng không Viet Phoenix Air sẽ chính thức thay đổi tên miền email từ cuối năm nay. Thông tin này đáng chú ý để khách hàng và đối tác kịp thời cập nhật, tránh làm gián đoạn các giao dịch và liên lạc."
+},
+"https://vnexpress.net/tich-luy-nang-luc-cong-nghe-giup-quoc-gia-ung-pho-truoc-bien-dong-5157915.html": {
+"sum": "Thứ trưởng Lê Xuân Định nhấn mạnh tầm quan trọng của việc tích lũy năng lực công nghệ để quốc gia ứng phó với biến động. Điều này đáng chú ý khi xác định hướng đi giúp Việt Nam nâng cao tính tự chủ và giá trị gia tăng."
+},
+"https://vnexpress.net/de-xuat-casino-khong-duoc-tu-y-giam-gia-tang-ve-vao-choi-5157880.html": {
+"sum": "Kiểm toán Nhà nước đề xuất các doanh nghiệp kinh doanh casino không được tự ý giảm giá hay tặng vé vào cửa cho khách Việt. Đề xuất này đáng chú ý nhằm mục đích ngăn chặn nguy cơ thất thu ngân sách nhà nước."
+},
+"https://tuoitre.vn/chi-nhanh-megaspeed-o-indonesia-nghi-tuon-chip-nvidia-gia-hang-ti-usd-sang-trung-quoc-100261219105951562.htm": {
+"sum": "Mỹ đã đưa chi nhánh Megaspeed tại Indonesia vào danh sách đen do nghi ngờ tuồn chip Nvidia sang Trung Quốc. Vụ việc này rất đáng chú ý vì liên quan đến các lô hàng chip trị giá hàng tỉ USD và lệnh cấm vận công nghệ."
+},
+"https://tuoitre.vn/hang-loat-doanh-nghiep-trung-quoc-an-nen-lam-ra-nho-apec-tham-quyen-100261219094432257.htm": {
+"sum": "Nhiều doanh nghiệp Trung Quốc tại Thâm Quyến vẫn đang tất bật giao hàng và mở rộng thị trường sau sự kiện APEC. Tin này đáng chú ý vì cho thấy sức bật lớn của các doanh nghiệp nhờ tận dụng tốt cơ hội từ hội nghị."
+},
+"https://tuoitre.vn/hon-70-nguoi-nop-thue-phai-xin-xac-nhan-hai-quan-du-khong-xuat-nhap-khau-100261219113522069.htm": {
+"sum": "Hơn 70% người nộp thuế vẫn phải xin xác nhận hải quan dù không có hoạt động xuất nhập khẩu. Điều này đáng chú ý vì cơ quan chức năng đang tìm giải pháp chia sẻ dữ liệu điện tử để giảm bớt thủ tục rườm rà cho người dân."
+},
+"https://tuoitre.vn/ho-bien-vo-hau-bo-di-thanh-gia-the-nong-dan-ca-mau-tang-thu-nhap-100261219101310757.htm": {
+"sum": "Nông dân Cà Mau đã tận dụng vỏ hàu bỏ đi để làm giá thể giúp tăng thu nhập và bảo vệ môi trường. Tin này đáng chú ý vì mang lại giải pháp tái chế phế phẩm hiệu quả trong nông nghiệp địa phương."
+},
+"https://vneconomy.vn/smart-campus-nam-2026-giai-nhat-thuoc-ve-truong-dai-hoc-cong-nghe-thong-tin-va-truyen-thong-viet-han.htm": {
+"sum": "Trường Đại học Công nghệ thông tin và Truyền thông Việt – Hàn đã đạt giải nhất cuộc thi Smart Campus năm 2026. Giải thưởng này rất đáng chú ý vì tôn vinh các giải pháp sáng tạo cho mô hình đại học và đô thị thông minh."
+},
+"https://vneconomy.vn/thuong-mai-dien-tu-qua-thoi-tang-truong-nong-toi-uu-loi-nhuan-bang-ai.htm": {
+"sum": "Ngành thương mại điện tử đang dịch chuyển từ tăng trưởng nóng sang tập trung tối ưu lợi nhuận bằng trí tuệ nhân tạo (AI). Điều này đáng chú ý khi các doanh nghiệp phải thay đổi chiến lược để thích ứng với áp lực chi phí mới."
+},
+"https://vneconomy.vn/mang-luoi-chuyen-gia-ai-viet-nam-toan-cau-giai-quyet-4-bai-toan-lon-ve-ai.htm": {
+"sum": "Mạng lưới chuyên gia AI Việt Nam toàn cầu ra đời nhằm giải quyết 4 bài toán lớn về trí tuệ nhân tạo của quốc gia. Sự kiện này đáng chú ý vì quy tụ nguồn lực trí tuệ lớn từ cả trong và ngoài nước."
+},
+"https://vnexpress.net/honor-x9e-pro-smartphone-tam-trung-co-pin-11-000-mah-5157835.html": {
+"sum": "Điện thoại tầm trung Honor X9e Pro vừa ra mắt nổi bật với viên pin dung lượng lớn 11.000 mAh và khả năng chống va đập tốt. Tin này đáng chú ý nhờ thông số phần cứng ấn tượng trong phân khúc tầm trung."
+},
+"https://cafef.vn/vi-sao-lui-khai-thac-san-bay-long-thanh-den-thang-10-2027-188261219102747393.chn": {
+"sum": "Thời điểm khai thác sân bay Long Thành được lùi lại đến tháng 10/2027 để hoàn thiện hạ tầng và vận hành thử nghiệm. Việc này đáng chú ý nhằm đảm bảo tuyệt đối an toàn và chất lượng dịch vụ trước khi đón khách."
+},
+"https://vneconomy.vn/vikki-digital-bank-tu-doi-moi-sang-tao-den-nang-cao-quyen-nang-kinh-te-cho-phu-nu-viet-nam.htm": {
+"sum": "Vikki Digital Bank cung cấp các giải pháp tài chính số nhằm nâng cao quyền năng kinh tế cho phụ nữ Việt Nam. Điều này đáng chú ý vì giúp phái đẹp dễ dàng tiếp cận nguồn vốn và tự chủ tài chính hơn."
+},
+"https://vnexpress.net/von-hoa-anthropic-lan-dau-vuot-2-000-ty-usd-5157855.html": {
+"sum": "Vốn hóa của Anthropic đã lần đầu tiên vượt mốc 2.000 tỷ USD sau một tháng niêm yết cổ phiếu. Tin này đáng chú ý khi phản ánh sự tăng trưởng mạnh mẽ của công ty mẹ Claude trên thị trường tài chính."
+},
+"https://www.sciencedaily.com/releases/2026/12/261217005639.htm": {
+"sum": "Tinh trùng ong mật chứa các loại axit bảo vệ giúp chống lại loài ký sinh trùng nấm gây chết người đang đe dọa các đàn ong trên toàn cầu. Phát hiện này rất đáng chú ý vì nó hé lộ cơ chế phòng thủ tự nhiên mới có thể bảo vệ loài ong quan trọng này.",
+"tvi": "Tinh trùng ong mật chứa vũ khí bí mật chống lại ký sinh trùng chết người",
+"ldvi": "Các nhà khoa học đã phát hiện ra một cơ chế phòng thủ tự nhiên đáng ngạc nhiên có thể giúp bảo vệ ong mật khỏi một loại ký sinh trùng nấm chết người đang đe dọa các đàn ong trên toàn thế giới. Các nhà nghiên cứu tại UC Riverside phát hiện ra rằng ong thợ đực tạo ra các axit bảo vệ trong dịch tiết của chúng để ngăn chặn sự lây lan của Nosema, một loại ký sinh trùng gây tổn hại đến...",
+"words": [
+{
+"w": "parasite",
+"ipa": "/ˈpærəsaɪt/",
+"loai": "Danh từ",
+"nghia": "Sinh vật sống bám vào vật chủ khác",
+"vd": "The parasite damages the honeybee colonies. (Ký sinh trùng làm tổn hại các đàn ong mật.)"
+},
+{
+"w": "seminal fluid",
+"ipa": "/ˈsɛmɪnəl fluɪd/",
+"loai": "Cụm danh từ",
+"nghia": "Dịch tinh",
+"vd": "Protective acids are found in seminal fluid. (Các axit bảo vệ được tìm thấy trong dịch tinh.)"
+},
+{
+"w": "uncovered",
+"ipa": "/ʌnˈkʌvərd/",
+"loai": "Động từ",
+"nghia": "Phát hiện hoặc khám phá điều gì đó",
+"vd": "Scientists uncovered a natural defense. (Các nhà khoa học đã phát hiện ra một cơ chế phòng thủ tự nhiên.)"
+}
+]
+},
+"https://www.sciencedaily.com/releases/2026/12/261214215233.htm": {
+"sum": "Các lực kiến tạo mạnh mẽ gần Nhật Bản có thể đã góp phần tách bán đảo Baja California khỏi đất liền Mexico khoảng 12 triệu năm trước. Thông tin này đáng chú ý nhờ việc sử dụng mô hình máy tính tiên tiến để giải thích các chuyển động địa chất quy mô lớn.",
+"tvi": "Các lực lượng mạnh mẽ gần Nhật Bản đã giúp xé rách Baja California khỏi Mexico như thế nào",
+"ldvi": "Các lực kiến tạo mạnh mẽ gần Nhật Bản có thể đã giúp xé rách Baja California khỏi đất liền Mexico gần 12 triệu năm trước. Các mô phỏng máy tính tiên tiến tiết lộ rằng hai đới hút chìm tương tác đã tạo ra thêm áp lực trên khắp Thái Bình Dương rộng lớn, có khả năng thúc đẩy sự hình thành của Vịnh...",
+"words": [
+{
+"w": "tectonic forces",
+"ipa": "/tɛkˈtɑnɪk fɔrsɪz/",
+"loai": "Cụm danh từ",
+"nghia": "Lực kiến tạo địa chất",
+"vd": "Tectonic forces shape the Earth's crust. (Các lực kiến tạo định hình vỏ Trái Đất.)"
+},
+{
+"w": "subduction zones",
+"ipa": "/səbˈdʌkʃən zoʊnz/",
+"loai": "Cụm danh từ",
+"nghia": "Đới hút chìm",
+"vd": "The interacting subduction zones generated stress. (Các đới hút chìm tương tác đã tạo ra áp lực.)"
+},
+{
+"w": "accelerating",
+"ipa": "/ækˈsɛləˌreɪtɪŋ/",
+"loai": "Động từ",
+"nghia": "Làm gia tăng tốc độ",
+"vd": "This process is accelerating the formation of the gulf. (Quá trình này đang thúc đẩy sự hình thành của vịnh.)"
+}
+]
+},
+"https://cafef.vn/sam-holdings-don-co-dong-lon-moi-188261219090622113.chn": {
+"sum": "Bà Phùng Thị Kim Thu đã trở thành cổ đông lớn của SAM Holdings sau khi mua thêm 9,7 triệu cổ phiếu. Sự kiện này đáng chú ý vì đánh dấu sự thay đổi trong cơ cấu cổ đông lớn của công ty."
+},
+"https://cafef.vn/becamex-group-chot-quyen-phat-hanh-gan-145-trieu-co-phieu-tra-co-tuc-188261219090519849.chn": {
+"sum": "Becamex Group chuẩn bị chốt danh sách phát hành gần 145 triệu cổ phiếu để trả cổ tức vào cuối năm 2026. Tin này rất quan trọng đối với các cổ đông đang nắm giữ mã cổ phiếu này."
+},
+"https://tuoitre.vn/gia-ca-dau-ngay-trung-ga-nam-rom-gia-mem-hoa-tet-bat-dau-vao-vu-100261219095736844.htm": {
+"sum": "Thị trường ghi nhận giá trứng gà và nấm rơm giảm mạnh trong khi hoa Tết tại An Giang bắt đầu vào vụ. Thông tin này giúp người dân nắm bắt nhanh biến động giá cả nhu yếu phẩm hàng ngày."
+},
+"https://vneconomy.vn/du-kien-797-vi-tri-viec-lam-cong-chuc-316-vi-tri-viec-lam-vien-chuc-ap-dung-tu-112027.htm": {
+"sum": "Bộ Nội vụ đề xuất áp dụng danh mục hàng trăm vị trí việc làm công chức và viên chức từ ngày 1/1/2027. Đề xuất này rất đáng chú ý trong việc chuẩn hóa bộ máy nhân sự hành chính nhà nước."
+},
+"https://tuoitre.vn/tour-tet-2027-gia-tu-990000-dong-dong-bac-a-tiep-tuc-hut-khach-viet-100261218174624619.htm": {
+"sum": "Thị trường tour Tết 2027 rất sôi động với đa dạng mức giá và các tuyến Đông Bắc Á hút khách. Điều này phản ánh nhu cầu du lịch phong phú của người dân trong dịp Tết."
+},
+"https://vneconomy.vn/cong-an-thanh-hoa-triet-pha-nhieu-chuyen-an-kinh-te-lon-nam-2026.htm": {
+"sum": "Công an Thanh Hóa đã triệt phá nhiều chuyên án kinh tế lớn về buôn lậu và hàng giả trong năm 2026. Kết quả này giúp giữ vững an ninh trật tự và bảo vệ môi trường kinh doanh tại địa phương."
+},
+"https://vneconomy.vn/eu-de-xuat-cam-doanh-nghiep-dung-ai-de-sa-thai-nguoi-lao-dong.htm": {
+"sum": "EU đề xuất cấm doanh nghiệp sử dụng AI để tự động sa thải hoặc kỷ luật người lao động. Đề xuất này đáng chú ý vì bảo vệ quyền lợi nhân sự trước sự can thiệp sâu của công nghệ."
+},
+"https://vnexpress.net/loat-thiet-bi-apple-ra-mat-nua-dau-2027-5155122.html": {
+"sum": "Apple lên kế hoạch ra mắt 8 sản phẩm mới bao gồm iPhone thế hệ mới và MacBook trong nửa đầu năm 2027. Đây là thông tin được cộng đồng công nghệ và người dùng vô cùng mong đợi."
+},
+"https://vnexpress.net/fpt-telecom-duoc-vinh-danh-tai-hai-giai-thuong-marketing-nam-2026-5157850.html": {
+"sum": "FPT Telecom vừa được vinh danh tại hai giải thưởng lớn về Marketing trong năm 2026. Thành tích này ghi nhận sự sáng tạo và hiệu quả trong chiến lược xây dựng thương hiệu của công ty."
+},
+"https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html": {
+"sum": "Nhiều dự án điện gió tại Việt Nam đang thu hút dòng vốn đầu tư lên đến hàng tỷ USD. Tin tức này cho thấy tiềm năng phát triển rất lớn của thị trường năng lượng tái tạo."
+},
+"https://vneconomy.vn/bo-xay-dung-de-xuat-lui-thoi-diem-khai-thac-san-bay-long-thanh-sang-nam-2027.htm": {
+"sum": "Bộ Xây dựng đề xuất lùi thời điểm khai thác sân bay Long Thành sang tháng 10/2027. Việc này nhằm đảm bảo hoàn thiện đồng bộ hạ tầng và các điều kiện an toàn vận hành."
+},
+"https://vneconomy.vn/ke-hoach-xay-dung-cac-van-ban-huong-dan-luat-nha-o-2026.htm": {
+"sum": "Bộ Xây dựng sẽ thành lập Tổ soạn thảo trong tháng 12 để xây dựng các văn bản hướng dẫn Luật Nhà ở. Điều này rất quan trọng để đảm bảo Luật sớm đi vào cuộc sống với các quy định chi tiết."
+},
+"https://vnexpress.net/hang-hang-khong-cua-bau-hien-muon-tang-len-30-tau-bay-nam-sau-5157844.html": {
+"sum": "Hãng hàng không Viet Phoenix Air của bầu Hiển đặt mục tiêu đạt 30 tàu bay vào năm 2027. Kế hoạch này thể hiện tham vọng mở rộng quy mô mạnh mẽ của hãng trong thời gian tới."
+},
+"https://vneconomy.vn/xe-dien-bung-no-tai-chau-au-nhung-nganh-o-to-duc-doi-mat-nguy-co-tut-hau.htm": {
+"sum": "Ngành ô tô Đức đang đối mặt với nguy cơ tụt hậu dù xe điện tại châu Âu đang bùng nổ. Đáng chú ý là các hãng xe nước này phải chịu áp lực lớn từ chi phí và đối thủ châu Á."
+},
+"https://vneconomy.vn/thanh-hoa-khoi-cong-khu-cong-nghiep-160ha-muc-tieu-don-nha-dau-tu-ngay-nam-2027.htm": {
+"sum": "Thanh Hóa vừa khởi công Khu công nghiệp Tân Cảng quy mô 160ha với vốn đầu tư gần 2.000 tỷ đồng. Dự án kỳ vọng thu hút các nhà đầu tư công nghệ ngay trong năm 2027."
+},
+"https://vneconomy.vn/vinh-long-dua-dac-san-ra-thu-do-mo-rong-thi-truong-tieu-thu.htm": {
+"sum": "Vĩnh Long đưa các sản phẩm đặc sản ra Hà Nội thông qua chương trình kết nối giao thương. Hoạt động này giúp doanh nghiệp địa phương mở rộng thị trường và nâng cao năng lực cạnh tranh."
+},
+"https://cafef.vn/vietnam-airlines-thue-them-2-may-bay-bo-sung-90000-ghe-dip-tet-nguyen-dan-188261219090817137.chn": {
+"sum": "Vietnam Airlines thuê thêm 2 máy bay để bổ sung 90.000 ghế trong dịp Tết Nguyên đán. Điều này giúp đáp ứng nhu cầu đi lại tăng cao và giải quyết tình trạng thiếu ghế nội địa."
+},
+"https://cafef.vn/chung-khoan-lps-da-giai-ngan-hon-gan-4200-ty-dong-von-huy-dong-tu-dot-ipo-188261219090452823.chn": {
+"sum": "Chứng khoán LPS đã giải ngân gần 4.242 tỷ đồng từ nguồn vốn huy động IPO. Thông tin này cho thấy tiến độ sử dụng vốn hiệu quả của doanh nghiệp sau đợt chào bán."
+},
+"https://cafef.vn/ba-chu-cong-ty-nhat-nam-va-2-pho-tong-giam-doc-bi-de-nghi-an-tu-chung-than-188261219090221865.chn": {
+"sum": "Viện kiểm sát đề nghị mức án tù chung thân đối với bà chủ Công ty Nhật Nam và hai cựu Phó tổng giám đốc. Vụ án thu hút sự quan tâm lớn của dư luận về sai phạm tài chính."
+},
+"https://tuoitre.vn/tim-loi-ra-cho-bun-thai-xu-ly-tot-bun-nao-vet-se-tiep-suc-cho-tang-truong-100261206185605729.htm": {
+"sum": "TP.HCM đang tìm giải pháp xử lý khối lượng lớn bùn nạo vét từ các dự án cải tạo hạ tầng. Việc này không chỉ giải quyết vấn đề môi trường mà còn tạo nguồn vật liệu xây dựng thúc đẩy tăng trưởng."
+},
+"https://tuoitre.vn/giua-lan-song-ban-rong-nhieu-doanh-nghiep-viet-van-lot-mat-xanh-cua-cac-quy-quoc-te-100261217175453219.htm": {
+"sum": "Nhiều doanh nghiệp Việt Nam vẫn thu hút các quỹ đầu tư quốc tế với các thương vụ triệu USD dù khối ngoại đang bán ròng. Điều này đáng chú ý vì cho thấy tiềm năng hấp dẫn của thị trường Việt Nam đi ngược lại xu hướng chung."
+},
+"https://cafef.vn/hang-bay-cua-ty-phu-nguyen-thi-phuong-thao-tuyen-nguoi-khong-phai-tiep-vien-van-yeu-cau-ngoai-hinh-ua-nhin-cao-tu-1m58-xet-ca-chi-so-hinh-the-188261219083141468.chn": {
+"sum": "Hãng hàng không Vietjet của tỷ phú Nguyễn Thị Phương Thảo đang tuyển dụng nhân sự với các yêu cầu khắt khe về ngoại hình, chiều cao và chỉ số hình thể. Tin này đáng chú ý vì mở rộng độ tuổi ứng viên đến 40 tuổi và ưu tiên người có kinh nghiệm."
 }
 }
