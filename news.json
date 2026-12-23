@@ -1,10 +1,590 @@
 {
-"updated": "2026-12-23T08:41:27+07:00",
+"updated": "2026-12-23T16:00:42+07:00",
 "items": [
 {
 "lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Báo chí khơi dậy khát vọng phát triển, đồng hành cùng mục tiêu tăng trưởng hai con số",
+"link": "https://vneconomy.vn/bao-chi-khoi-day-khat-vong-phat-trien-dong-hanh-cung-muc-tieu-tang-truong-hai-con-so.htm",
+"date": "2026-12-23T15:50:30+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/0a174ae176224df09408f3e208ecc505-145907.jpg?w=1200&h=630&mode=crop",
+"desc": "Theo Ủy viên Bộ Chính trị, Trưởng Ban Tuyên giáo Trung ương Trịnh Văn Quyết, tăng trưởng hai con số không phải việc của một năm, mà là cuộc bứt phá bền bỉ của cả một giai đoạn."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Việt Nam - UAE tăng cường trao đổi kinh nghiệm hàng không",
+"link": "https://vneconomy.vn/viet-nam-uae-tang-cuong-trao-doi-kinh-nghiem-hang-khong.htm",
+"date": "2026-12-23T15:45:09+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/728e04286c424d758705a9546e09bd14-145919.png?w=1200&h=630&mode=crop",
+"desc": "Trong hai ngày 12-13/12/2026, chương trình trao đổi, chia sẻ kinh nghiệm giữa đại diện Bộ Công an Việt Nam, các đơn vị liên quan và đoàn chuyên gia Các Tiểu vương quốc Ả Rập Thống nhất (UAE), gồm đại diện Dubai Airports và dnata, cùng Công ty Cổ phần Hạ tầng Hàng không Masterise (MAI), được tổ chức tại Việt Nam."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Phiên 23/12: Khối ngoại lại bán ròng, \"xả\" 200 tỷ đồng tại hai mã ngân hàng",
+"link": "https://cafef.vn/phien-23-12-khoi-ngoai-lai-ban-rong-xa-200-ty-dong-tai-hai-ma-ngan-hang-188261223153648305.chn",
+"date": "2026-12-23T15:45:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798014980688-17980149809302022977764.jpg",
+"desc": "Trong bối cảnh VN-Index tiếp tục sụt giảm, khối ngoại lại bán ròng tổng cộng 245 tỷ đồng trên cả 3 sàn."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Vé máy bay giá tốt, nhiều gia đình chọn “ăn Tết ngược” tại TP.HCM",
+"link": "https://vneconomy.vn/ve-may-bay-gia-tot-nhieu-gia-dinh-chon-an-tet-nguoc-tai-tphcm.htm",
+"date": "2026-12-23T15:44:30+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/e4ba367c661242af8e3e276bd09202d8-145921.jpg?w=1200&h=630&mode=crop",
+"desc": "Thay vì tất bật đặt vé về quê ăn Tết như mọi năm, nhiều người trẻ sống tại TP.HCM chọn đón bố mẹ từ phương Bắc vào Nam sum họp, mở ra trải nghiệm mùa xuân nắng ấm, giàu sắc màu văn hóa và tối ưu chi phí."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Bamboo Airways chấp nhận nhường 90% lợi nhuận cho nhà đầu tư nào sẵn sàng 'giải cứu'",
+"link": "https://cafef.vn/bamboo-airways-chap-nhan-nhuong-90-loi-nhuan-cho-nha-dau-tu-nao-san-sang-giai-cuu-188261223153503415.chn",
+"date": "2026-12-23T15:34:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798014892684-17980148929951968474610.jpg",
+"desc": "Bamboo Airways cho biết đang trao đổi sơ bộ với một số nhà đầu tư trong nước có năng lực tài chính để khôi phục hoạt động hãng hàng không giai đoạn 2026-2035."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Nvidia bị hạ mức tín nhiệm dù nắm trong tay gần 30 tỷ USD tiền mặt",
+"link": "https://cafef.vn/nvidia-bi-ha-muc-tin-nhiem-du-nam-trong-tay-gan-30-ty-usd-tien-mat-188261223153418244.chn",
+"date": "2026-12-23T15:34:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798014840843-1798014841155707386934.jpeg",
+"desc": "Xét riêng về năng lực tài chính, Nvidia hiện vẫn sở hữu một bảng cân đối thuộc nhóm mạnh nhất ngành công nghệ."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Hôm nay, 299 cổ phiếu sàn HNX sẽ chuyển sang HoSE",
+"link": "https://cafef.vn/hom-nay-299-co-phieu-san-hnx-se-chuyen-sang-hose-18826122315333777.chn",
+"date": "2026-12-23T15:33:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798014798922-1798014799201613956198.png",
+"desc": "Hôm nay (23/12), toàn bộ 299 cổ phiếu niêm yết trên HNX sẽ chính thức chuyển sang giao dịch tại HoSE."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "CEO Sơn Kim Capital: Nhà đầu tư bất động sản hiện muốn rút ngắn thời gian cấp vốn từ 7-20 năm xuống còn 3-5 năm",
+"link": "https://cafef.vn/ceo-son-kim-capital-nha-dau-tu-bat-dong-san-hien-muon-rut-ngan-thoi-gian-cap-von-tu-7-20-nam-xuong-con-3-5-nam-188261223153247416.chn",
+"date": "2026-12-23T15:32:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798014703497-17980147041911589033536.jpg",
+"desc": "Nhà đầu tư đang muốn thu hồi vốn ngày càng nhanh tạo áp lực buộc doanh nghiệp bất động sản phải điều chỉnh chiến lược huy động và phân bổ vốn theo từng giai đoạn dự án."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "VN-Index lại được “vớt” từ đáy 1600 điểm",
+"link": "https://vneconomy.vn/vn-index-lai-duoc-vot-tu-day-1600-diem.htm",
+"date": "2026-12-23T15:30:56+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/3666e9ef6ce745249b8fbd551606f0db-145917.png?w=1200&h=630&mode=crop",
+"desc": "Khoảng 8 phút trước khi kết thúc đợt khớp lệnh liên tục VN-Index đã rơi xuống mức 1598,58 điểm, giảm hơn 21 điểm (-1,3%). VIC, VHM, GAS đồng loạt được kéo lên mạnh trong ít phút cuối này giúp chỉ số “thoát hiểm”."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
+"link": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html",
+"date": "2026-12-23T15:00:00+07:00",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/23/VNECatch-1798003307-1882-1798003340.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SotR2qwXNAnHx6T9bDytlg",
+"desc": "Quá trình phát triển siêu tên lửa Starship trải qua nhiều thăng trầm với loạt thất bại và những cải tiến đột phá trước khi giấc mơ thu hồi trọn vẹn hai tầng thành hiện thực."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "176.000 tỷ đồng đã giải ngân cho 18 dự án lớn",
+"link": "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
+"date": "2026-12-23T14:47:16+07:00",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/bmt-1798006772-2111-1798006846.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ghbbaqAEFpBzIWzkTSpJAA",
+"desc": "Ngân hàng Nhà nước cho biết dư nợ tại 18 dự án trọng điểm đạt 176.000 tỷ đồng và có thể tăng nhanh theo tiến độ triển khai thời gian tới.",
+"sum": "Ngân hàng Nhà nước đã giải ngân 176.000 tỷ đồng cho 18 dự án trọng điểm quốc gia. Đây là tín hiệu đáng chú ý cho thấy dòng vốn đang được tập trung mạnh mẽ để thúc đẩy tiến độ các công trình hạ tầng lớn."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Làng hoa cúc miền Trung thấp thỏm trước Tết",
+"link": "https://tuoitre.vn/lang-hoa-cuc-mien-trung-thap-thom-truoc-tet-100261223133005995.htm",
+"date": "2026-12-23T14:47:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/lang-cuc-1798012280008882926032-429-951-1121-2058-crop-1798012336363881287755.jpg",
+"desc": "Gần một tháng sau khi lũ qua, người dân không chỉ mất một vụ hoa Tết, nhiều người trồng hoa cúc ở Nghĩa Hiệp (Quảng Ngãi) còn đứng trước nguy cơ mất cả khoản vốn tích góp để tiếp tục sản xuất.",
+"sum": "Người trồng hoa cúc tại Nghĩa Hiệp, Quảng Ngãi đang đối mặt với nguy cơ mất trắng vốn liếng sau đợt lũ lụt vừa qua. Tin tức này đáng chú ý vì phản ánh khó khăn chồng chất của nông dân khi vừa mất mùa lại vừa cạn kiệt nguồn lực tái sản xuất."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Bán lẻ cuối năm tăng tốc: MWG, DGW sớm hoàn thành kế hoạch, FRT lãi tăng gấp đôi",
+"link": "https://cafef.vn/ban-le-cuoi-nam-tang-toc-mwg-dgw-som-hoan-thanh-ke-hoach-frt-lai-tang-gap-doi-188261223144144621.chn",
+"date": "2026-12-23T14:42:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798011695965-17980116967701537611584.png",
+"desc": "Sức mua cải thiện giúp nhiều doanh nghiệp bán lẻ ghi nhận kết quả kinh doanh tích cực. Trong đó, MWG và DGW đã hoàn thành kế hoạch doanh thu năm 2026 chỉ sau 11 tháng, còn FPT Retail ghi nhận lợi nhuận 9 tháng tăng hơn 111%. Tuy nhiên, bức tranh toàn ngành vẫn có sự phân hóa khi PNJ đối mặt áp lực thua lỗ.",
+"sum": "Nhiều doanh nghiệp bán lẻ như MWG, DGW và FRT ghi nhận kết quả kinh doanh tích cực nhờ sức mua cuối năm tăng cao. Sự kiện này đáng chú ý vì cho thấy sự phục hồi của ngành bán lẻ, dù vẫn có sự phân hóa mạnh giữa các doanh nghiệp."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Thị trường gỗ nội địa cần nâng giá trị nguyên liệu, tạo cầu bền vững",
+"link": "https://vneconomy.vn/thi-truong-go-noi-dia-can-nang-gia-tri-nguyen-lieu-tao-cau-ben-vung.htm",
+"date": "2026-12-23T14:38:00+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/48bc9f2a7a25471fa41bfd457785ec1b-145830.jpg?w=1200&h=630&mode=crop",
+"desc": "Từ phát triển nguồn cung gỗ rừng trồng, ứng dụng công nghệ tái tạo giá trị gỗ quý đến đổi mới mua sắm công, thị trường nội địa đang mở ra dư địa tăng trưởng mới cho ngành gỗ Việt Nam.",
+"sum": "Ngành gỗ Việt Nam đang tập trung vào việc nâng cao giá trị nguyên liệu nội địa và ứng dụng công nghệ tái tạo. Đây là hướng đi đáng chú ý để phát triển bền vững và mở rộng dư địa tăng trưởng cho thị trường gỗ trong nước."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Dự án Khoai mì bền vững: Hướng tới nông nghiệp xanh 2030",
+"link": "https://vneconomy.vn/du-an-khoai-mi-ben-vung-huong-toi-nong-nghiep-xanh-2030.htm",
+"date": "2026-12-23T14:37:40+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/07138efd04034abe824ca56ea62dcf7a-145895.jpg?w=1200&h=630&mode=crop",
+"desc": "Thông qua Dự án “Khoai mì bền vững”, Ajinomoto Việt Nam cùng các bên liên quan đang thúc đẩy nông nghiệp xanh và phát triển nguyên liệu bền vững.",
+"sum": "Ajinomoto Việt Nam đang triển khai dự án 'Khoai mì bền vững' nhằm thúc đẩy nông nghiệp xanh đến năm 2030. Động thái này đáng chú ý vì thể hiện xu hướng doanh nghiệp lớn đang chủ động xây dựng chuỗi cung ứng nguyên liệu thân thiện với môi trường."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Sắp có nghị quyết gỡ vướng tạm hoãn xuất cảnh",
+"link": "https://tuoitre.vn/sap-co-nghi-quyet-go-vuong-tam-hoan-xuat-canh-100261223141839933.htm",
+"date": "2026-12-23T14:32:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/tam-hoan-xuat-canh-vi-nghia-vu-thue-17949878148971829942809-1797309190313862559600-8-0-464-730-crop-17975856547011909892145.png",
+"desc": "Bộ Tài chính đã trình Chính phủ dự thảo nghị quyết, trong đó đề xuất phân loại các trường hợp để tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh do nghĩa vụ thuế. Nghị quyết được kỳ vọng ban hành trong vài ngày tới.",
+"sum": "Bộ Tài chính đang trình Chính phủ dự thảo nghị quyết nhằm phân loại và gỡ vướng các trường hợp bị tạm hoãn xuất cảnh do nợ thuế. Đây là thông tin đáng chú ý vì sẽ giúp quy định về xuất cảnh trở nên linh hoạt và hợp lý hơn đối với người dân, doanh nghiệp."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Khách hàng ACB liên tiếp trúng iPhone 18 Pro Max và tiền thưởng",
+"link": "https://tuoitre.vn/khach-hang-acb-lien-tiep-trung-iphone-18-pro-max-va-tien-thuong-100261223140723176.htm",
+"date": "2026-12-23T14:30:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/hinh-1-1798009165882422922611-0-1-1562-2500-crop-17980093622082075567284.jpeg",
+"desc": "Sau hơn một tháng triển khai chương trình “Bịt Mắt Bắt Dê” trên ứng dụng ACB ONE, đã có 5 khách hàng trúng iPhone 18 Pro Max và gần 300.000 giải thưởng khác được trao, với tổng giá trị hơn 673,8 triệu đồng.",
+"sum": "Chương trình khuyến mãi trên ứng dụng ACB ONE đã trao hàng trăm nghìn giải thưởng, bao gồm cả iPhone 18 Pro Max cho khách hàng. Sự kiện này đáng chú ý vì cho thấy các ngân hàng đang đẩy mạnh chuyển đổi số và thu hút người dùng thông qua các chiến dịch gamification."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Chuỗi lẩu Haidilao thưởng vàng cho 10.000 nhân viên, tổng giá trị tới 390 tỉ đồng",
+"link": "https://tuoitre.vn/chuoi-lau-haidilao-thuong-vang-cho-10000-nhan-vien-tong-gia-tri-toi-390-ti-dong-100261223142057437.htm",
+"date": "2026-12-23T14:27:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/httpsarchive-imagesprodglobala201836reutersmed-2-1798010092185117168335-0-76-700-1196-crop-1798011195839608305638.png",
+"desc": "Chuỗi lẩu Haidilao của Trung Quốc đã trao đồng xu và thỏi vàng cho gần 10.000 nhân viên, được coi là một kiểu chính sách khích lệ và giữ chân người lao động.",
+"sum": "Chuỗi lẩu Haidilao vừa thưởng vàng cho gần 10.000 nhân viên với tổng giá trị lên tới 390 tỷ đồng. Đây là chính sách nhân sự đáng chú ý nhằm khích lệ tinh thần và giữ chân người lao động trong ngành dịch vụ cạnh tranh cao."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Huế đặt mục tiêu xây dựng mạng lưới cung ứng công nghiệp tại chỗ",
+"link": "https://vneconomy.vn/hue-dat-muc-tieu-xay-dung-mang-luoi-cung-ung-cong-nghiep-tai-cho.htm",
+"date": "2026-12-23T14:24:06+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/5a1d4a05a74f4693835fea507b2c99c9-145770.jpg?w=1200&h=630&mode=crop",
+"desc": "UBND thành phố Huế vừa ban hành Quyết định số 4123/QĐ-UBND phê duyệt Chương trình phát triển công nghiệp hỗ trợ giai đoạn 2026 - 2030. Chương trình hướng đến xây dựng mạng lưới doanh nghiệp cung ứng tại chỗ, đáp ứng yêu cầu về chất lượng, công nghệ, tiêu chuẩn xanh và chuyển đổi số.",
+"sum": "Thành phố Huế vừa phê duyệt chương trình phát triển công nghiệp hỗ trợ giai đoạn 2026-2030 để xây dựng mạng lưới cung ứng tại chỗ. Tin này đáng chú ý vì định hướng rõ ràng về việc nâng cao chất lượng công nghệ và chuyển đổi số cho doanh nghiệp địa phương."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Nghệ An bàn phương án điều chỉnh đơn giá bồi thường nhà ở, công trình xây dựng",
+"link": "https://vneconomy.vn/nghe-an-ban-phuong-an-dieu-chinh-don-gia-boi-thuong-nha-o-cong-trinh-xay-dung.htm",
+"date": "2026-12-23T14:21:50+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/1beac6768b5d41a29018ecba7c28a79c-145776.jpg?w=1200&h=630&mode=crop",
+"desc": "Nghệ An đang tính toán lại đơn giá bồi thường nhà ở, công trình xây dựng, trong bối cảnh chi phí nhân công và vật liệu có nhiều thay đổi. Việc điều chỉnh được kỳ vọng tạo căn cứ sát thực tế hơn cho quá trình lập phương án bồi thường, giải phóng mặt bằng trên địa bàn…",
+"sum": "Tỉnh Nghệ An đang xem xét điều chỉnh đơn giá bồi thường nhà ở và công trình xây dựng cho sát với thực tế thị trường. Việc này đáng chú ý vì giúp giải quyết các vướng mắc trong công tác giải phóng mặt bằng, đảm bảo quyền lợi cho người dân khi chi phí vật liệu và nhân công thay đổi."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Vinatex lập kỷ lục lợi nhuận năm 2026",
+"link": "https://vneconomy.vn/vinatex-lap-ky-luc-loi-nhuan-nam-2026.htm",
+"date": "2026-12-23T14:16:29+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/10/21/4386314177f844b5867e503efe597f62-129074.jpg?w=1200&h=630&mode=crop",
+"desc": "Vượt qua thách thức, năm 2026, Vinatex ước đạt 20.850 tỷ đồng doanh thu hợp nhất; lợi nhuận trước thuế hợp nhất ước đạt 1.918 tỷ đồng, mức cao nhất trong 31 năm thành lập. Bước sang năm 2027, tập đoàn sẽ đẩy mạnh quản trị linh hoạt, số hóa và ứng dụng AI nhằm đạt mục tiêu tăng trưởng cao...",
+"sum": "Vinatex đạt mức lợi nhuận trước thuế cao nhất trong 31 năm hoạt động với gần 2.000 tỷ đồng trong năm 2026. Kết quả này rất đáng chú ý vì đây là minh chứng cho khả năng vượt khó và định hướng chuyển đổi số, ứng dụng AI của tập đoàn trong tương lai."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Nghị định 449/2026/NĐ-CP: Tháo gỡ vướng mắc C/O, thúc đẩy xuất khẩu bền vững",
+"link": "https://vneconomy.vn/nghi-dinh-4492026nd-cp-thao-go-vuong-mac-co-thuc-day-xuat-khau-ben-vung.htm",
+"date": "2026-12-23T14:15:28+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/10/30/481f52b6718a4f29941a233ab4360ecc-131562.jpg?w=1200&h=630&mode=crop",
+"desc": "Với nhiều quy định mang tính đột phá, Nghị định số 449/2026/NĐ-CP sẽ kịp thời tháo gỡ những vướng mắc cấp bách về cấp Giấy chứng nhận xuất xứ hàng hóa (C/O), đồng thời kiến tạo hành lang pháp lý hiện đại, minh bạch nhằm bảo vệ thương hiệu hàng Việt và thúc đẩy xuất khẩu tăng trưởng bền vững...",
+"sum": "Nghị định 449/2026/NĐ-CP được ban hành nhằm tháo gỡ các vướng mắc trong việc cấp Giấy chứng nhận xuất xứ hàng hóa (C/O). Đây là bước tiến quan trọng để bảo vệ thương hiệu Việt và tạo hành lang pháp lý minh bạch, thúc đẩy xuất khẩu bền vững."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
+"link": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
+"date": "2026-12-23T14:10:36+07:00",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/wm1-wm1-xange1027-1798001226-8016-1798001459.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=S2hWCUSdMOKo4zg7H29uzQ",
+"desc": "Sau 9 tháng không áp thuế VAT, Bộ Tài chính đề xuất thu lại mức 10% với xăng dầu từ đầu năm 2027, đồng thời giữ thuế môi trường 0 đồng đến hết quý I.",
+"sum": "Bộ Tài chính đề xuất áp dụng lại mức thuế VAT 10% đối với xăng dầu từ đầu năm 2027 sau 9 tháng miễn thuế. Động thái này đáng chú ý vì sẽ trực tiếp ảnh hưởng đến giá bán lẻ xăng dầu và chi phí vận tải của người dân, doanh nghiệp."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Dấu mốc mở ra chặng đường phát triển mới của Hội Nhà báo Việt Nam",
+"link": "https://vneconomy.vn/dau-moc-mo-ra-chang-duong-phat-trien-moi-cua-hoi-nha-bao-viet-nam.htm",
+"date": "2026-12-23T14:05:11+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/15dc35280c654fe4908f824659d3e8be-145879.jpg?w=1200&h=630&mode=crop",
+"desc": "Đại hội lần thứ XII là dấu mốc mở ra chặng đường phát triển mới của Hội Nhà báo Việt Nam. Giới báo chí cả nước sẽ tiếp tục đồng hành cùng toàn Đảng, toàn dân, toàn quân, góp phần đưa đất nước vững bước trong kỷ nguyên mới...",
+"sum": "Đại hội lần thứ XII đánh dấu bước ngoặt phát triển mới cho Hội Nhà báo Việt Nam trong kỷ nguyên mới. Sự kiện này quan trọng vì khẳng định vai trò đồng hành của báo chí cùng đất nước trong giai đoạn phát triển tiếp theo."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Đổi mới quản lý môi trường, chuyển từ xử lý sang chủ động phòng ngừa",
+"link": "https://vneconomy.vn/doi-moi-quan-ly-moi-truong-chuyen-tu-xu-ly-sang-chu-dong-phong-ngua.htm",
+"date": "2026-12-23T14:02:52+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/23/bc7cfe99ae41431d8d43ffcb6862fece-145801.png?w=1200&h=630&mode=crop",
+"desc": "Thứ trưởng Bộ Nông nghiệp và Môi trường Lê Trọng Yên nhấn mạnh yêu cầu đổi mới phương thức quản lý theo hướng hiện đại, chuyển từ xử lý sang chủ động phòng ngừa, từ quản lý từng nguồn thải sang quản lý tổng hợp theo vùng, sức chịu tải của môi trường và tổng lượng phát thải; nâng cao chất lượng thẩm định báo cáo đánh…",
+"sum": "Bộ Nông nghiệp và Môi trường định hướng chuyển đổi phương thức quản lý môi trường từ xử lý sang chủ động phòng ngừa và quản lý tổng hợp. Thay đổi này rất đáng quan tâm vì nó phản ánh tư duy quản lý hiện đại, tập trung vào sức chịu tải thực tế của môi trường thay vì chỉ kiểm soát nguồn thải."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Trước ngày điều chỉnh giá, giá xăng dầu tại Petrolimex, PV Oil, Saigon Petro ra sao?",
+"link": "https://tuoitre.vn/truoc-ngay-dieu-chinh-gia-gia-xang-dau-tai-petrolimex-pv-oil-saigon-petro-ra-sao-100261223121011942.htm",
+"date": "2026-12-23T13:55:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/20260531114318-1785260211733823148531-177-0-1777-2560-crop-179800217138042062338.jpg",
+"desc": "Ngày 24-12, Bộ Công Thương sẽ điều chỉnh giá xăng dầu theo chu kỳ. Trước kỳ điều hành, các doanh nghiệp Petrolimex, PV Oil, Saigon Petro đang niêm yết giá các mặt hàng xăng dầu ra sao?",
+"sum": "Thông tin về giá xăng dầu tại các đầu mối lớn như Petrolimex, PV Oil, Saigon Petro trước kỳ điều hành ngày 24-12. Việc theo dõi này giúp người dân và doanh nghiệp nắm bắt biến động giá cả trước khi có quyết định điều chỉnh chính thức từ Bộ Công Thương."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Từ 1-1-2027 siết khí thải: Ô tô đời 2017-2021 có phải đi đăng kiểm lại ngay?",
+"link": "https://tuoitre.vn/tu-1-1-2027-siet-khi-thai-o-to-doi-2017-2021-co-phai-di-dang-kiem-lai-ngay-100261223131733062.htm",
+"date": "2026-12-23T13:51:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/img3243-17980058592031449849069-320-0-1920-2560-crop-179800620506131778680.jpg",
+"desc": "Từ ngày 1-1-2027, ô tô sản xuất trong giai đoạn 2017-2021 tham gia giao thông tại Hà Nội và TP.HCM phải đáp ứng tiêu chuẩn khí thải Mức 4, thay vì Mức 3 đang áp dụng.",
+"sum": "Từ 1/1/2027, ô tô đời 2017-2021 tại Hà Nội và TP.HCM phải đáp ứng tiêu chuẩn khí thải Mức 4 thay vì Mức 3. Đây là quy định siết chặt quản lý môi trường đáng chú ý, ảnh hưởng trực tiếp đến chủ sở hữu xe trong giai đoạn này."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Tín dụng đạt gần 21,5 triệu tỉ đồng, Ngân hàng Nhà nước định hướng điều hành năm 2027",
+"link": "https://tuoitre.vn/tin-dung-dat-gan-215-trieu-ti-dong-ngan-hang-nha-nuoc-dinh-huong-dieu-hanh-nam-2027-100261223131411502.htm",
+"date": "2026-12-23T13:49:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/ong-pham-thanh-ha-179800535057594076457-577-203-1297-1355-crop-1798008894107871182441-0-44-679-1130-crop-1798008907611761245088.jpg",
+"desc": "Đến ngày 21-12, dư nợ tín dụng đối với nền kinh tế đạt khoảng 21,49 triệu tỉ đồng, tăng 15,5% so với cuối năm 2025. Năm 2027, Ngân hàng Nhà nước sẽ tiếp tục điều hành linh hoạt chính sách tiền tệ, hỗ trợ thanh khoản và ổn định thị trường tiền tệ.",
+"sum": "Dư nợ tín dụng nền kinh tế đạt gần 21,5 triệu tỉ đồng, tăng 15,5% so với cuối năm 2025. Số liệu này rất quan trọng để đánh giá sức khỏe dòng vốn và định hướng chính sách tiền tệ linh hoạt của Ngân hàng Nhà nước trong năm 2027."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Cấp C/O trở lại cho doanh nghiệp, nhóm hàng xuất khẩu nào sẽ được chứng nhận xuất xứ?",
+"link": "https://tuoitre.vn/cap-c-o-tro-lai-cho-doanh-nghiep-nhom-hang-xuat-khau-nao-se-duoc-chung-nhan-xuat-xu-10026122313164508.htm",
+"date": "2026-12-23T13:40:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2025/5/12/congnhanmaymac-17470563897321923062404.jpg",
+"desc": "Doanh nghiệp xuất khẩu sẽ tiếp tục được cấp C/O từ ngày 22-12 để đảm bảo thực hiện chứng nhận xuất xứ hàng hóa phục vụ cho hoạt động xuất khẩu.",
+"sum": "Hoạt động cấp C/O cho doanh nghiệp xuất khẩu đã được khôi phục trở lại từ ngày 22-12. Điều này rất đáng chú ý vì giúp giải tỏa ách tắc, đảm bảo tiến độ xuất khẩu hàng hóa cho các doanh nghiệp."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Việt Nam đón thành công \"quái vật biển\" dài gần 400m, lớn bậc nhất thế giới",
+"link": "https://cafef.vn/viet-nam-don-thanh-cong-quai-vat-bien-dai-gan-400m-lon-bac-nhat-the-gioi-188261223134029097.chn",
+"date": "2026-12-23T13:40:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1798008020386-17980080208191095027457.jpg",
+"desc": "Nếu xếp nối tiếp toàn bộ số container mà siêu tàu này có thể chuyên chở, chiều dài có thể lên tới hơn 146km. Đứng sau bến cảng tiếp nhận \"gã khổng lồ\" này là một doanh nghiệp đang niêm yết trên sàn chứng khoán Việt Nam.",
+"sum": "Việt Nam vừa tiếp nhận một siêu tàu container có kích thước khổng lồ, dài gần 400m tại một cảng biển do doanh nghiệp niêm yết vận hành. Sự kiện này cho thấy năng lực hạ tầng cảng biển Việt Nam đang ngày càng hiện đại và có khả năng đón nhận các tàu lớn nhất thế giới."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Người có nhiều tài khoản ngân hàng sẽ được mời đến đối chiếu thông tin, xác minh dòng tiền",
+"link": "https://tuoitre.vn/nguoi-co-nhieu-tai-khoan-ngan-hang-se-duoc-moi-den-doi-chieu-thong-tin-xac-minh-dong-tien-10026122312503424.htm",
+"date": "2026-12-23T13:39:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/pham-anh-tuan-1-179800376353050396024-418-684-1182-1905-crop-1798008826743242098970.jpg",
+"desc": "Ngân hàng sẽ mời những người có nhiều tài khoản tại các tổ chức thanh toán đến đối chiếu thông tin cá nhân, làm rõ lý do mở nhiều tài khoản và xác minh dòng tiền.",
+"sum": "Ngân hàng sẽ yêu cầu người sở hữu nhiều tài khoản đến đối chiếu thông tin và giải trình dòng tiền. Động thái này nhằm tăng cường kiểm soát và minh bạch hóa các giao dịch tài chính cá nhân."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "VPBank dành gần 1,6 tỉ đồng giải thưởng cho hộ kinh doanh dịp Tết",
+"link": "https://tuoitre.vn/vpbank-danh-gan-16-ti-dong-giai-thuong-cho-ho-kinh-doanh-dip-tet-100261223122907672.htm",
+"date": "2026-12-23T13:30:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/vpb-179800299562439439133-0-0-771-1234-crop-179800338959927571718.jpg",
+"desc": "Tích mã dự thưởng từ các giao dịch hằng ngày, hộ kinh doanh không chỉ có cơ hội nhận giải thưởng từ VPBank mà còn được quảng bá sản phẩm miễn phí tại hội chợ Tết và trên nền tảng trực tuyến.",
+"sum": "VPBank triển khai chương trình tặng giải thưởng và hỗ trợ quảng bá sản phẩm cho các hộ kinh doanh dịp Tết. Đây là cơ hội để các hộ kinh doanh tăng doanh thu và tiếp cận khách hàng mới."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Nhiều người dùng Facebook nhận cảnh báo cập nhật iPhone khẩn cấp",
+"link": "https://vnexpress.net/nhieu-nguoi-dung-facebook-nhan-canh-bao-cap-nhat-iphone-khan-cap-5159306.html",
+"date": "2026-12-23T13:19:47+07:00",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/23/wm1-wm1-a1-1798005770-9751-1798005835.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=sAOSPg0FF7tBCjsYVn097Q",
+"desc": "Nhiều người dùng khi truy cập Facebook, Instagram tại Việt Nam bất ngờ nhận thông báo yêu cầu cập nhật iPhone lập tức từ Meta.",
+"sum": "Người dùng Facebook và Instagram tại Việt Nam đang nhận được thông báo yêu cầu cập nhật iPhone khẩn cấp từ Meta. Việc này có thể liên quan đến các bản vá bảo mật quan trọng trên hệ điều hành iOS."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?",
+"link": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html",
+"date": "2026-12-23T12:23:24+07:00",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/23/jkcf4vrewvndatuiiyxndd-1798003-8690-9854-1798003971.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=8wy0v2Y8hFYKo9Plo-MSiQ",
+"desc": "Thu hồi thành công cả hai tầng Starship, SpaceX chạm tay tới khả năng tái sử dụng hoàn toàn tên lửa, được ví như chinh phục \"Chén Thánh\".",
+"sum": "SpaceX đã thu hồi thành công cả hai tầng của tên lửa Starship, đánh dấu bước tiến lớn trong công nghệ tái sử dụng. Thành tựu này được coi là 'Chén Thánh' vì giúp giảm chi phí và tăng tần suất phóng tên lửa."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Đà Nẵng kiểm tra năng lực tài chính chủ đầu tư Cocobay, xem xét giao lại đất",
+"link": "https://tuoitre.vn/da-nang-kiem-tra-nang-luc-tai-chinh-chu-dau-tu-cocobay-xem-xet-giao-lai-dat-100261223110530519.htm",
+"date": "2026-12-23T12:01:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/23-12-sieu-du-an-cocobay-2-17979981834171697902596-262-0-1440-1884-crop-17980022321371031247048-42-0-1178-1817-crop-1798002243465654721390.jpg",
+"desc": "UBND TP Đà Nẵng đang kiểm tra năng lực tài chính của chủ đầu tư Cocobay; nếu không phát sinh vướng mắc, thành phố sẽ xem xét giao lại đất trước ngày 31-12-2026.",
+"sum": "Đà Nẵng đang rà soát năng lực tài chính của chủ đầu tư dự án Cocobay để xem xét việc giao lại đất trước cuối năm 2026. Đây là bước đi quan trọng nhằm giải quyết các vướng mắc kéo dài tại dự án này."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Nvidia bị hạ bậc xếp hạng tín nhiệm",
+"link": "https://vnexpress.net/nvidia-bi-ha-bac-xep-hang-tin-nhiem-5159165.html",
+"date": "2026-12-23T11:59:14+07:00",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/screenshot20261113102319-17979-5821-1373-1797998283.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=aKLCxpdceYYZYHTbC3_JgQ",
+"desc": "Điểm yếu trong giám sát lãnh đạo cấp cao khiến Nvidia bị S&P hạ một bậc tín nhiệm, dù năng lực tài chính vẫn tốt.",
+"sum": "Nvidia bị S&P hạ bậc tín nhiệm do những hạn chế trong công tác quản trị và giám sát lãnh đạo cấp cao. Dù tình hình tài chính vẫn mạnh, sự kiện này cho thấy tầm quan trọng của quản trị doanh nghiệp đối với các tập đoàn lớn."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Sắp đến hạn liên kết tài khoản chứng khoán với VNeID, nhà đầu tư cần làm gì?",
+"link": "https://tuoitre.vn/sap-den-han-lien-ket-tai-khoan-chung-khoan-voi-vneid-nha-dau-tu-can-lam-gi-1002612231049341.htm",
+"date": "2026-12-23T11:46:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/img0115-1791172924071270833657-1797996250064291341389-71-0-527-730-crop-17979975256872048856428.jpeg",
+"desc": "Chỉ còn ít ngày nữa là đến thời hạn hoàn tất việc liên kết, xác thực tài khoản chứng khoán với tài khoản định danh điện tử (VNeID). Nhà đầu tư cần kiểm tra tình trạng tài khoản và thực hiện theo hướng dẫn của công ty chứng khoán.",
+"sum": "Nhà đầu tư chứng khoán cần nhanh chóng liên kết tài khoản với VNeID trước thời hạn quy định. Việc này giúp đảm bảo tuân thủ quy định pháp luật và tránh gián đoạn giao dịch."
+},
+{
+"lang": "vi",
 "topic": "sci",
-"src": "VnExpress Khoa học",
+"src": "Tuổi Trẻ Khoa học",
+"title": "Xe tự hành Curiosity lập kỷ lục hoạt động lâu nhất trên sao Hỏa",
+"link": "https://tuoitre.vn/xe-tu-hanh-curiosity-lap-ky-luc-hoat-dong-lau-nhat-tren-sao-hoa-100261223110607664.htm",
+"date": "2026-12-23T11:44:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/kh-curiosity-selfie-nasa-17979982965061192867876-0-51-450-771-crop-17979983026221731753470.jpg",
+"desc": "Curiosity đã hoạt động 5.112 ngày trên sao Hỏa, vượt kỷ lục 5.111 ngày của Opportunity và tiếp tục hành trình khám phá núi Sharp.",
+"sum": "Xe tự hành Curiosity đã phá kỷ lục hoạt động lâu nhất trên sao Hỏa với 5.112 ngày làm việc. Đây là cột mốc ấn tượng trong lịch sử khám phá không gian của nhân loại."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Chủ tịch một ông lớn bất động sản vừa gom lại 10 triệu cổ phiếu sau quãng liên tục bị bán giải chấp",
+"link": "https://cafef.vn/chu-tich-mot-ong-lon-bat-dong-san-vua-gom-lai-10-trieu-co-phieu-sau-quang-lien-tuc-bi-ban-giai-chap-188261223110844579.chn",
+"date": "2026-12-23T11:08:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797998902654-1797998902959108796595.png",
+"desc": "Dù liên tiếp mua vào lượng lớn cổ phiếu, vị Chủ tịch vẫn chưa thể trở lại danh sách cổ đông lớn của chính doanh nghiệp do mình đứng đầu.",
+"sum": "Chủ tịch một công ty bất động sản đã mua lại 10 triệu cổ phiếu sau thời gian bị bán giải chấp. Tuy nhiên, lượng mua này vẫn chưa đủ để đưa ông trở lại danh sách cổ đông lớn."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Còn 9 ngày nữa là hết năm, một doanh nghiệp bất ngờ hạ 55% mục tiêu lợi nhuận, cắt hơn nửa kế hoạch cổ tức",
+"link": "https://cafef.vn/con-9-ngay-nua-la-het-nam-mot-doanh-nghiep-bat-ngo-ha-55-muc-tieu-loi-nhuan-cat-hon-nua-ke-hoach-co-tuc-188261223110226562.chn",
+"date": "2026-12-23T11:02:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797998513056-17979985136232100651382.jpg",
+"desc": "Ngay cả khi mạnh tay điều chỉnh kế hoạch kinh doanh, doanh nghiệp này vẫn cần kiếm được số lãi trong quý cuối năm gấp gần 2,7 lần tổng lợi nhuận 9 tháng đầu năm để hoàn thành mục tiêu.",
+"sum": "Một doanh nghiệp bất động sản bất ngờ cắt giảm mạnh mục tiêu lợi nhuận và cổ tức khi năm tài chính sắp kết thúc. Dù đã hạ chỉ tiêu, doanh nghiệp vẫn đối mặt với áp lực lớn để đạt được con số lợi nhuận còn lại."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Giá vàng bạc 23/12: SJC, Phú Quý, Mi Hồng, BTMC ra sao sau phiên rơi mạnh của thế giới?",
+"link": "https://cafef.vn/gia-vang-bac-23-12-sjc-phu-quy-mi-hong-btmc-ra-sao-sau-phien-roi-manh-cua-the-gioi-188261223101147736.chn",
+"date": "2026-12-23T11:02:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797995491422-17979954920251161841524.jpg",
+"desc": "Diễn biến giá vàng thế giới trong tháng cuối năm là điều chỉnh giảm và dò đáy.",
+"sum": "Giá vàng trong nước đang chịu ảnh hưởng từ xu hướng giảm và dò đáy của thị trường thế giới trong tháng cuối năm. Đây là thông tin quan trọng để nhà đầu tư theo dõi biến động giá tại các thương hiệu lớn như SJC, Phú Quý."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Việt Nam hướng tới làm chủ công nghệ in xương 3D và liệu pháp tế bào",
+"link": "https://vnexpress.net/viet-nam-huong-toi-lam-chu-cong-nghe-in-xuong-3d-va-lieu-phap-te-bao-5159050.html",
+"date": "2026-12-23T11:00:00+07:00",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/22/xuongd-1797945025-3537-1797945131.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=okli_bSZ4__Z7upUi4ZYZQ",
+"desc": "Việt Nam đang chuyển giao, nghiên cứu và thử nghiệm vaccine thế hệ mới, liệu pháp tế bào điều trị ung thư và in 3D vật liệu titan thay thế bộ phận cơ thể người.",
+"sum": "Việt Nam đang đẩy mạnh nghiên cứu và làm chủ các công nghệ y tế tiên tiến như in xương 3D và liệu pháp tế bào. Đây là bước tiến đáng chú ý trong việc nâng cao năng lực điều trị các bệnh hiểm nghèo như ung thư."
+},
+{
+"lang": "vi",
+"topic": "sci",
+"src": "Tuổi Trẻ Khoa học",
+"title": "SpaceX lập kỳ tích thu hồi thành công cả hai tầng tên lửa Starship sau khi phóng",
+"link": "https://tuoitre.vn/spacex-lap-ky-tich-thu-hoi-thanh-cong-ca-hai-tang-ten-lua-starship-sau-khi-phong-100261223102248457.htm",
+"date": "2026-12-23T10:44:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/30259-179799789932559305998-107-0-1707-2560-crop-1797997921445820811715.png",
+"desc": "Lần đầu tiên, SpaceX thu hồi thành công cả hai tầng Starship, tiến gần hơn tới tham vọng tái sử dụng tên lửa.",
+"also": [
+{
+"src": "VnExpress Số hóa",
+"title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
+"link": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html"
+}
+],
+"sum": "SpaceX đã lần đầu tiên thu hồi thành công cả hai tầng của tên lửa Starship sau khi phóng. Thành tựu này đánh dấu bước tiến lớn trong tham vọng tái sử dụng tên lửa của hãng."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Hòa Phát sắp khởi công 2 toà tháp cao 28 tầng tại Hà Nội, tổng vốn đầu tư 4.000 tỷ",
+"link": "https://cafef.vn/hoa-phat-sap-khoi-cong-2-toa-thap-cao-28-tang-tai-ha-noi-tong-von-dau-tu-4000-ty-188261223102827503.chn",
+"date": "2026-12-23T10:28:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797997235923-17979972366221908628091.jpg",
+"desc": "Khi hoàn thành, dự án sẽ cung cấp 1.040 căn hộ chung cư cao cấp ra thị trường.",
+"sum": "Hòa Phát chuẩn bị khởi công dự án hai tòa tháp 28 tầng tại Hà Nội với tổng vốn đầu tư 4.000 tỷ đồng. Dự án này đáng chú ý vì sẽ cung cấp hơn 1.000 căn hộ chung cư cao cấp ra thị trường."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Chủ tịch Lương Trí Thìn muốn gom thêm 20 triệu cổ phiếu DXG khi thị giá rơi về mức 9.000 đồng",
+"link": "https://cafef.vn/chu-tich-luong-tri-thin-muon-gom-them-20-trieu-co-phieu-dxg-khi-thi-gia-roi-ve-muc-9000-dong-188261223102744881.chn",
+"date": "2026-12-23T10:28:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/23/avatar1797996447675-17979964490021670856068.png",
+"desc": "Chủ tịch Lương Trí Thìn đăng ký mua thêm 20 triệu cổ phiếu DXG, dự kiến chi gần 190 tỷ đồng nếu tính theo thị giá kết phiên 22/12. Giao dịch thành công sẽ nâng tỷ lệ sở hữu của vị lãnh đạo này lên 17,11% vốn điều lệ Bluemarq Group.",
+"sum": "Chủ tịch Lương Trí Thìn đăng ký mua thêm 20 triệu cổ phiếu DXG khi thị giá giảm xuống mức 9.000 đồng. Động thái này cho thấy sự tự tin của lãnh đạo vào tiềm năng của doanh nghiệp."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "CEO Coinbase: Thời kỳ đầu cơ token tiền số đã kết thúc",
+"link": "https://vnexpress.net/ceo-coinbase-thoi-ky-dau-co-token-tien-so-da-ket-thuc-5159179.html",
+"date": "2026-12-23T10:12:34+07:00",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/gdfm5sxigbiflbtbudgybmfcfa-179-6469-5746-1797993836.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=cMYlfD9w9oUjJF_g3vi3sg",
+"desc": "Brian Armstrong cho rằng phần lớn token chỉ là thứ \"ồn ào và đầu cơ\", còn tiền số đang chuyển sang các sản phẩm tài chính có nhu cầu thực.",
+"sum": "CEO Coinbase nhận định thời kỳ đầu cơ tiền số đã qua và thị trường đang chuyển sang các sản phẩm có nhu cầu thực tế. Đây là góc nhìn đáng chú ý về sự thay đổi bản chất của ngành tài chính số."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
+"link": "https://vnexpress.net/mot-so-dien-thoai-samsung-tu-phat-nhac-bi-an-5159061.html",
+"date": "2026-12-23T10:08:51+07:00",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/22/dsc4338-1797947470-7913-1797947522.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=eyHTvdHHtpBR4IBqBUX1UA",
+"desc": "Nhiều người dùng điện thoại Samsung, từ S26 Ultra cao cấp đến Galaxy F phổ thông, phản ánh tình trạng máy bất ngờ phát ra đoạn nhạc ngắn dù đã tắt hết ứng dụng chạy ngầm.",
+"sum": "Nhiều người dùng điện thoại Samsung phản ánh tình trạng máy tự phát nhạc bí ẩn dù đã tắt ứng dụng. Sự cố này gây chú ý vì ảnh hưởng đến nhiều dòng máy từ cao cấp đến phổ thông."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "8 dấu ấn khoa học công nghệ Việt Nam 2026",
+"link": "https://vnexpress.net/8-dau-an-khoa-hoc-cong-nghe-viet-nam-2026-5158208.html",
+"date": "2026-12-23T09:00:00+07:00",
+"img": "https://i1-vnexpress.vnecdn.net/2026/12/23/KHCN-1797984907-9947-1797991358.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FYuxm2YowBAGTsh2chGxFg",
+"desc": "Việt Nam tiến thêm những bước mới trong làm chủ công nghệ chiến lược, nâng vị thế trên bản đồ đổi mới sáng tạo, đưa tốc độ Internet vào top 10 thế giới, đánh dấu một năm nhiều chuyển động về khoa học công nghệ.",
+"sum": "Việt Nam đạt nhiều dấu ấn quan trọng trong năm 2026 về làm chủ công nghệ chiến lược và tốc độ Internet. Những thành tựu này giúp nâng cao vị thế của đất nước trên bản đồ đổi mới sáng tạo toàn cầu."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "30 năm từ mở rộng đến hỗ trợ chuỗi cung ứng của Masan",
+"link": "https://vnexpress.net/30-nam-tu-mo-rong-den-ho-tro-chuoi-cung-ung-cua-masan-5159129.html",
+"date": "2026-12-23T09:00:00+07:00",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/hang-hoa-viet-hien-dang-chiem-4340-9124-1797990452.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TAAG5Ku02twgfzRsMfY5zw",
+"desc": "Trong quá trình phát triển mạng lưới kết nối các đơn vị sản xuất, cung ứng và bán lẻ, Masan còn hỗ trợ nhóm này ứng dụng công nghệ, tăng năng lực quản trị, mở rộng thị trường.",
+"sum": "Masan không chỉ mở rộng mạng lưới mà còn hỗ trợ chuỗi cung ứng ứng dụng công nghệ và nâng cao năng lực quản trị. Đây là chiến lược quan trọng giúp doanh nghiệp phát triển bền vững trong 30 năm qua."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Häfele vào top 10 bảng xếp hạng doanh nghiệp tạo giá trị",
+"link": "https://vnexpress.net/h-fele-vao-top-10-bang-xep-hang-doanh-nghiep-tao-gia-tri-5159108.html",
+"date": "2026-12-23T09:00:00+07:00",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/pppws-1797988429-8643-1797988447.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=WkgspIr34f5yBeV-uYwSCA",
+"desc": "Häfele Việt Nam vào top 10 \"Doanh nghiệp tạo giá trị hàng đầu Việt Nam\" và \"Nơi làm việc tốt nhất\" ngành Vật liệu xây dựng – Nhóm nội thất, công bố ngày 17/12.",
+"sum": "Häfele Việt Nam vừa lọt vào top 10 doanh nghiệp tạo giá trị hàng đầu và nơi làm việc tốt nhất ngành vật liệu xây dựng. Thành tích này khẳng định uy tín và chất lượng môi trường làm việc của công ty."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+"link": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
+"date": "2026-12-23T09:00:00+07:00",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/anh-1797985738-1479-1797989819.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ycw9AO2XCVjzMEAnZq5JSQ",
+"desc": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ, hướng đến củng cố năng lực tài chính và mở rộng hoạt động kinh doanh.",
+"sum": "LPBank dự kiến lấy ý kiến cổ đông về việc tăng vốn điều lệ trong quý I/2027. Động thái này nhằm mục đích củng cố năng lực tài chính và mở rộng quy mô kinh doanh của ngân hàng."
+},
+{
+"lang": "vi",
+"topic": "sci",
+"src": "Tuổi Trẻ Khoa học",
+"title": "Giải cứu sơn dương quý hiếm nặng 20kg mắc bẫy trong rừng Đà Nẵng",
+"link": "https://tuoitre.vn/giai-cuu-son-duong-quy-hiem-nang-20kg-mac-bay-trong-rung-da-nang-100261223082050304.htm",
+"date": "2026-12-23T08:50:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/p-thoi-giai-cuu-tai-tha-ca-the-son-duomedia4105057319634326001720p-ezgifcom-video-to-gif-converter-1-17979882836851005700764-327-0-777-720-crop-1797988309326716400558.gif",
+"desc": "Một con sơn dương đực, thuộc loài động vật rừng nguy cấp, quý, hiếm nhóm IB, vừa được lực lượng chức năng ở Đà Nẵng giải cứu an toàn.",
+"sum": "Lực lượng chức năng tại Đà Nẵng đã giải cứu thành công một con sơn dương quý hiếm bị mắc bẫy trong rừng. Đây là sự việc đáng chú ý vì loài vật này thuộc nhóm động vật nguy cấp, cần được bảo vệ nghiêm ngặt."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "Tuổi Trẻ Nhịp sống số",
+"title": "AI giả làm 'con mồi', tiếp cận hàng trăm kẻ lừa đảo",
+"link": "https://tuoitre.vn/ai-gia-lam-con-moi-tiep-can-hang-tram-ke-lua-dao-100261223074454946.htm",
+"date": "2026-12-23T08:17:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/lua-dao-qua-mang-179798659263854462001-19-0-538-830-crop-1797988483576286155466.png",
+"desc": "Ba tác nhân AI được tạo hồ sơ như người thật, chủ động trò chuyện với hơn 100 đối tượng tình nghi lừa đảo, qua đó phát hiện các ví tiền mã hóa và hàng trăm tài khoản đáng ngờ trên mạng xã hội.",
+"sum": "Các chuyên gia đã sử dụng AI đóng giả người thật để tiếp cận và lừa ngược lại hơn 100 kẻ lừa đảo trực tuyến. Phương pháp này giúp phát hiện nhiều ví tiền mã hóa và tài khoản đáng ngờ, hỗ trợ hiệu quả công tác phòng chống tội phạm mạng."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
 "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
 "link": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html",
 "date": "2026-12-23T08:12:48+07:00",
@@ -14,14 +594,14 @@
 },
 {
 "lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Chứng khoán KIS tổ chức cuộc thi sáng tạo nội dung tài chính cho sinh viên",
-"link": "https://cafef.vn/chung-khoan-kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-cho-sinh-vien-188261222143949105.chn",
-"date": "2026-12-23T08:00:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/photo1797914057300-179791405749629108527-1797925191638598477581.jpg",
-"desc": "Chứng khoán KIS Việt Nam chính thức mở đăng ký KIS Content Challenge Mùa 2 với tổng giá trị giải thưởng và hỗ trợ tài chính lên tới 56 triệu đồng. Thông qua sáu tuần tranh tài trên nền tảng TikTok, sinh viên có cơ hội tìm hiểu kiến thức đầu tư chứng khoán và rèn luyện kỹ năng sản xuất nội dung số.",
-"sum": "Chứng khoán KIS tổ chức cuộc thi sáng tạo nội dung tài chính mùa 2 với tổng giải thưởng 56 triệu đồng cho sinh viên. Tin đáng chú ý vì tạo sân chơi giúp người trẻ học đầu tư và rèn kỹ năng số."
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Người Việt định tiêu tiền Tết thế nào?",
+"link": "https://vnexpress.net/nguoi-viet-dinh-tieu-tien-tet-the-nao-5158581.html",
+"date": "2026-12-23T08:09:06+07:00",
+"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/td5-1797901195-9590-1797901244.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=glDwPY8EhLbLS7a8ItIUhA",
+"desc": "Dự báo chi tiêu Tết của người Việt tăng nhưng xu hướng ưu tiên nhu cầu thiết thực đời sống, sức khỏe gia đình, bớt hình thức, xã giao.",
+"sum": "Dự báo chi tiêu Tết của người Việt năm nay có xu hướng tăng nhưng tập trung vào các nhu cầu thiết thực và sức khỏe. Người dân đang dần thay đổi thói quen, ưu tiên giá trị thực tế hơn là các khoản chi tiêu hình thức, xã giao."
 },
 {
 "lang": "vi",
@@ -79,13 +659,6 @@
 "date": "2026-12-23T06:05:42+07:00",
 "img": "https://i1-kinhdoanh.vnecdn.net/2026/12/23/ltt-1797963244-8557-1797963341.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=L-W3Xl3BHEt1WXA-4_q2yQ",
 "desc": "Ông Lương Trí Thìn, nhà sáng lập kiêm Thành viên HĐQT Bluemarq Group, đăng ký mua 20 triệu cổ phiếu DXG, sau khi mã này về dưới mệnh giá.",
-"also": [
-{
-"src": "VnEconomy",
-"title": "Ông Lương Trí Thìn đăng ký mua 20 triệu cổ phiếu DXG",
-"link": "https://vneconomy.vn/ong-luong-tri-thin-dang-ky-mua-20-trieu-co-phieu-dxg.htm"
-}
-],
 "sum": "Ông Lương Trí Thìn đăng ký mua 20 triệu cổ phiếu DXG sau khi mã này giảm xuống dưới mệnh giá. Tin đáng chú ý vì động thái gom cổ phiếu của lãnh đạo khi giá xuống thấp."
 },
 {
@@ -123,17 +696,6 @@
 "vd": "Secure attachment is important for children. (Sự gắn bó an toàn rất quan trọng đối với trẻ em.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "AI và thương mại điện tử sự kết hợp hoàn hảo",
-"link": "https://vneconomy.vn/ai-va-thuong-mai-dien-tu-su-ket-hop-hoan-hao.htm",
-"date": "2026-12-23T06:00:00+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/327750119d29442796b8046e036a3e88-145684.png?w=1200&h=630&mode=crop",
-"desc": "Trí tuệ nhân tạo (AI) đang làm biến đổi ngành thương mại điện tử, giúp các doanh nghiệp trong ngành nắm bắt nhu cầu khách hàng và phản ứng nhanh nhạy hơn trước những thay đổi.",
-"sum": "Trí tuệ nhân tạo đang thay đổi ngành thương mại điện tử bằng cách giúp doanh nghiệp nắm bắt nhanh nhu cầu khách hàng. Tin đáng chú ý vì cho thấy sự kết hợp hiệu quả giữa AI và bán lẻ."
 },
 {
 "lang": "en",
@@ -242,17 +804,6 @@
 "vd": "We must prevent future errors. (Chúng ta phải ngăn chặn các lỗi trong tương lai.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
-"title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
-"link": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html",
-"date": "2026-12-23T04:40:22+07:00",
-"img": "https://i1-vnexpress.vnecdn.net/2026/12/23/anhgif-1797975487-1451-1797975583.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=MfL2xYR64w-EqNsBLcUf4A&t=image",
-"desc": "Lần đầu tiên trong lịch sử, tên lửa Starship bay lên quỹ đạo và trở về Trái Đất nguyên vẹn, được bắt kép thành công trên cánh tay robot còn gọi là \"đũa gắp\".",
-"sum": "SpaceX lần đầu tiên bắt thành công cả hai tầng tên lửa Starship nguyên vẹn bằng cánh tay robot. Tin đáng chú ý vì đây là bước tiến lịch sử trong công nghệ tái sử dụng tên lửa."
 },
 {
 "lang": "en",
@@ -368,7 +919,7 @@
 "title": "AI agents are asking questions about their consciousness",
 "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
 "date": "2026-12-23T03:43:51+07:00",
-"desc": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+"desc": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
 "sum": "Các tác nhân AI đang đặt câu hỏi về ý thức của chính chúng. Điều này đáng chú ý vì gây cảm giác bất an dù chúng chỉ là các thuật toán toán học.",
 "tvi": "Các tác nhân AI đang đặt câu hỏi về ý thức của chúng",
 "ldvi": "Các tác nhân AI cuối cùng được cấu thành từ toán học và không có cảm xúc -- nhưng quả thực rất bất an khi chúng cố gắng thuyết phục chúng ta điều ngược lại.",
@@ -649,17 +1200,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Tin tức sáng 23-12: TP.HCM đã chuyển đổi 100% hệ thống thông tin hiện có sang điện toán đám mây",
-"link": "https://tuoitre.vn/tin-tuc-sang-23-12-tphcm-da-chuyen-doi-100-he-thong-thong-tin-hien-co-sang-dien-toan-dam-may-100261222212942407.htm",
-"date": "2026-12-23T00:21:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/so-17979599429611781551035-0-1-546-875-crop-17979599477361578231126.jpg",
-"desc": "Tin tức đáng chú ý: TP.HCM chuyển 100% hệ thống thông tin hiện có lên điện toán đám mây; Từ 1-2-2027: Người livestream bán hàng cung cấp thông tin gian dối, gây nhầm lẫn bị phạt thế nào?",
-"sum": "TP.HCM đã chuyển đổi toàn bộ 100% hệ thống thông tin hiện có sang nền tảng điện toán đám mây. Tin đáng chú ý vì đánh dấu bước chuyển đổi số mạnh mẽ của cơ quan quản lý."
-},
-{
 "lang": "en",
 "topic": "tech",
 "src": "Ars Technica",
@@ -697,61 +1237,6 @@
 },
 {
 "lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Ông Tô Hải tạm lỗ hơn 160 tỷ đồng sau 4 tháng \"bắt đáy\" 31 triệu cổ phiếu Vietcap",
-"link": "https://cafef.vn/ong-to-hai-tam-lo-hon-160-ty-dong-sau-4-thang-bat-day-31-trieu-co-phieu-vietcap-188261223001545584.chn",
-"date": "2026-12-23T00:15:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797959625256-17979596258871532036399.png",
-"desc": "Từng tăng trần ngay khi ông Tô Hải công bố ý định mua vào lượng lớn cổ phiếu, VCI hiện đang giao dịch quanh vùng giá thấp nhất một năm trở lại đây.",
-"sum": "Ông Tô Hải đang tạm lỗ hơn 160 tỷ đồng sau khi mua vào 31 triệu cổ phiếu VCI của Vietcap. Sự việc thu hút sự chú ý khi cổ phiếu này hiện rơi xuống vùng giá thấp nhất trong một năm qua."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Manchester United chìm xuống đáy bảng xếp hạng, cổ phiếu vẫn tăng 40% từ đầu năm",
-"link": "https://cafef.vn/manchester-united-chim-xuong-day-bang-xep-hang-co-phieu-van-tang-40-tu-dau-nam-188261222230236928.chn",
-"date": "2026-12-23T00:06:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797955322044-17979553224458111017.jpg",
-"desc": "Cổ phiếu Manchester United tăng mạnh từ đầu năm 2026 qua đó chấm dứt chuỗi suy giảm 3 năm liên tiếp bất chấp phong độ tệ hại của đội bóng.",
-"sum": "Cổ phiếu Manchester United bất ngờ tăng 40% từ đầu năm dù câu lạc bộ đang có phong độ tệ hại trên bảng xếp hạng. Điều này rất đáng chú ý vì nó chấm dứt chuỗi suy giảm kéo dài ba năm liên tiếp của cổ phiếu đội bóng."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Được hỏi làm thế nào để thành công như mình, ông Đặng Lê Nguyên Vũ đưa ra một lời khuyên bất ngờ",
-"link": "https://cafef.vn/duoc-hoi-lam-the-nao-de-thanh-cong-nhu-minh-ong-dang-le-nguyen-vu-dua-ra-mot-loi-khuyen-bat-ngo-18826122222181225.chn",
-"date": "2026-12-23T00:05:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797952673703-1797952674991361873988.jpg",
-"desc": "Theo Chủ tịch Trung Nguyên, người trẻ không nên giới hạn khát vọng của mình bằng những thành tựu mà các thế hệ doanh nhân đi trước đã đạt được.",
-"sum": "Chủ tịch Trung Nguyên Đặng Lê Nguyên Vũ khuyên giới trẻ không nên giới hạn khát vọng bằng thành tựu của thế hệ đi trước. Lời khuyên này gây bất ngờ và thu hút sự quan tâm lớn về cách định nghĩa thành công."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Bầu Đức: \"Tôi không biết đầu tư chứng khoán\"",
-"link": "https://cafef.vn/bau-duc-toi-khong-biet-dau-tu-chung-khoan-188261222221716362.chn",
-"date": "2026-12-23T00:04:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797952590361-17979525908711126368829.jpg",
-"desc": "Từng là người giàu nhất sàn chứng khoán Việt Nam, bầu Đức lại có quan điểm khá đặc biệt về chuyện đầu tư cổ phiếu.",
-"sum": "Bầu Đức bất ngờ chia sẻ rằng bản thân ông không biết đầu tư chứng khoán dù từng là người giàu nhất sàn chứng khoán Việt Nam. Phát ngôn này rất đáng chú ý từ một doanh nhân kỳ cựu."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Cổ phiếu vừa tăng hơn 700% bất ngờ \"rơi thẳng đứng\", doanh nghiệp công bố thông tin quan trọng",
-"link": "https://cafef.vn/co-phieu-vua-tang-hon-700-bat-ngo-roi-thang-dung-doanh-nghiep-cong-bo-thong-tin-quan-trong-188261222220708367.chn",
-"date": "2026-12-23T00:03:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797951994972-17979519952342130488274.jpg",
-"desc": "Bên cạnh việc lên tiếng về chuỗi giảm sàn liên tiếp của cổ phiếu, doanh nghiệp này vừa rút nội dung trình cổ đông về việc chấp thuận cho một nhóm nhà đầu tư nâng tỷ lệ sở hữu lên tối đa 51% mà không phải chào mua công khai.",
-"sum": "Một cổ phiếu vừa tăng hơn 700% đã rơi thẳng đứng đồng thời doanh nghiệp rút nội dung trình cổ đông về việc nâng tỷ lệ sở hữu. Tin này đáng chú ý bởi những biến động dữ dội và thông tin quan trọng của doanh nghiệp."
-},
-{
-"lang": "vi",
 "topic": "econ",
 "src": "VnExpress Kinh doanh",
 "title": "Những bước ngoặt khó lường của kinh tế toàn cầu năm 2026",
@@ -760,28 +1245,6 @@
 "img": "https://i1-kinhdoanh.vnecdn.net/2026/12/21/Screenshot20261221113514-17978-6125-3267-1797827898.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZrfHgmSfqd3x8Y96Boe3PA",
 "desc": "Mới đầu năm nay, nhà đầu tư còn kỳ vọng giá vàng tiếp tục tăng, lãi suất sẽ giảm, thế giới thừa dầu và cơn sốt đầu tư vào AI kéo dài.",
 "sum": "Kinh tế toàn cầu năm 2026 trải qua nhiều bước ngoặt khó lường trái ngược với kỳ vọng ban đầu của nhà đầu tư về vàng, lãi suất và dầu mỏ. Tin này phản ánh bức tranh vĩ mô đầy biến động."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Phiên giao dịch cuối cùng của gần 300 doanh nghiệp niêm yết trước \"giờ G\"",
-"link": "https://cafef.vn/phien-giao-dich-cuoi-cung-cua-gan-300-doanh-nghiep-niem-yet-truoc-gio-g-188261222220605046.chn",
-"date": "2026-12-23T00:02:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797951943113-17979519435211898988962.png",
-"desc": "Sau hai phiên tạm ngừng giao dịch ngày 24 và 25/12, các cổ phiếu này sẽ chính thức giao dịch trên HoSE từ thứ Hai tuần tới, ngày 28/12.",
-"sum": "Gần 300 doanh nghiệp niêm yết bước vào phiên giao dịch cuối cùng trước khi chuyển sang giao dịch trên HoSE từ ngày 28/12. Sự kiện này đánh dấu mốc quan trọng đối với các doanh nghiệp trên thị trường."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Bất ngờ bộ đôi cổ phiếu tăng trần, \"dắt nhau\" lên đỉnh lịch sử giữa lúc VN-Index rung lắc dữ dội",
-"link": "https://cafef.vn/bat-ngo-bo-doi-co-phieu-tang-tran-dat-nhau-len-dinh-lich-su-giua-luc-vn-index-rung-lac-du-doi-1882612222203129.chn",
-"date": "2026-12-23T00:01:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797951754876-17979517553931617461624.jpg",
-"desc": "Đà tăng của hai cổ phiếu diễn ra đúng dịp doanh nghiệp thực hiện chốt quyền nhận cổ tức tiền mặt với tỷ lệ cao chưa từng có trong lịch sử niêm yết.",
-"sum": "Bộ đôi cổ phiếu tăng trần lên đỉnh lịch sử giữa lúc VN-Index rung lắc dữ dội nhờ thông tin chốt quyền nhận cổ tức tiền mặt kỷ lục. Đây là điểm sáng đáng chú ý trong phiên giao dịch."
 },
 {
 "lang": "en",
@@ -866,28 +1329,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Khối ngoại gây ấn tượng khi bất ngờ mua ròng gần 400 tỷ",
-"link": "https://vneconomy.vn/khoi-ngoai-gay-an-tuong-khi-bat-ngo-mua-rong-gan-400-ty.htm",
-"date": "2026-12-22T23:24:43+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/2958f4a338994e938f262fec2c748098-145757.png?w=1200&h=630&mode=crop",
-"desc": "Điểm sáng trong phiên đến từ giao dịch của nhà đầu tư nước ngoài khi khối này mua ròng 367,6 tỷ đồng.",
-"sum": "Khối ngoại bất ngờ mua ròng gần 400 tỷ đồng trong phiên giao dịch. Đây là điểm sáng đáng chú ý của thị trường chứng khoán."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
-"link": "https://vneconomy.vn/vn-index-phuc-hoi-nhe-huong-toi-vung-1635-diem.htm",
-"date": "2026-12-22T23:24:29+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/7248f27543a24ab5b131163f342bacaa-145760.gif",
-"desc": "VnEconomy giới thiệu nhận định và khuyến nghị đầu tư của một số công ty chứng khoán về diễn biến thị trường ngày 23/12/2026.",
-"sum": "VN-Index có nhịp phục hồi nhẹ và hướng tới vùng 1635 điểm. Tin này cung cấp góc nhìn và khuyến nghị đầu tư cho ngày 23/12/2026."
-},
-{
 "lang": "en",
 "topic": "tech",
 "src": "The Verge",
@@ -959,39 +1400,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Hải Phòng tiết kiệm hơn 3.000 tỷ đồng từ phân bổ dự toán và chi thường xuyên",
-"link": "https://vneconomy.vn/hai-phong-tiet-kiem-hon-3000-ty-dong-tu-phan-bo-du-toan-va-chi-thuong-xuyen.htm",
-"date": "2026-12-22T22:41:53+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/05faeb984fb14430b1218df8d53e84ba-145735.jpg?w=1200&h=630&mode=crop",
-"desc": "Năm 2026, Hải Phòng tiết kiệm 1.839 tỷ đồng vốn đầu tư công ngay từ khâu phân bổ dự toán và tiết kiệm 1.199 tỷ đồng chi thường xuyên…",
-"sum": "Hải Phòng tiết kiệm hơn 3.000 tỷ đồng từ phân bổ dự toán, vốn đầu tư công và chi thường xuyên trong năm 2026. Con số này cho thấy hiệu quả quản lý ngân sách đáng kể của địa phương."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Đưa văn hóa doanh nghiệp thoát khỏi khẩu hiệu để trở thành động lực tăng trưởng",
-"link": "https://vneconomy.vn/dua-van-hoa-doanh-nghiep-thoat-khoi-khau-hieu-de-tro-thanh-dong-luc-tang-truong.htm",
-"date": "2026-12-22T22:41:32+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/1f0ca5ab80e54bae99af780d035efedc-145741.jpg?w=1200&h=630&mode=crop",
-"desc": "52% doanh nghiệp đặt tăng trưởng doanh thu lên hàng đầu, nhưng chỉ 31,8% tự tin vào khả năng thích ứng trước biến động. Nghịch lý này đang là lực cản lớn cho mục tiêu tăng trưởng hai con số giai đoạn 2026–2030, khi văn hóa doanh nghiệp và đổi mới sáng tạo vẫn loay hoay giữa khẩu hiệu và thực thi...",
-"sum": "Nhiều doanh nghiệp gặp khó khăn do văn hóa doanh nghiệp vẫn chỉ dừng lại ở khẩu hiệu thay vì thực thi. Điều này đang cản trở mục tiêu tăng trưởng giai đoạn 2026-2030."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Tài chính Việt Nam hướng tới APEC 2027: Chủ động nguồn lực, thúc đẩy đổi mới sáng tạo và phát triển bền vững",
-"link": "https://vneconomy.vn/tai-chinh-viet-nam-huong-toi-apec-2027-chu-dong-nguon-luc-thuc-day-doi-moi-sang-tao-va-phat-trien-ben-vung.htm",
-"date": "2026-12-22T22:39:59+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/7ecc1446c63f48dea413db8866d630b6-145766.jpg?w=1200&h=630&mode=crop",
-"desc": "Ngày 22/12/2026, Bộ Tài chính đã tổ chức tọa đàm và Họp báo với chủ đề “Tài chính Việt Nam hướng tới APEC 2027: Sẵn sàng nguồn lực, đổi mới sáng tạo và phát triển bền vững” nhằm cung cấp thông tin chính thống, làm rõ vai trò, nhiệm vụ và công tác chuẩn bị của ngành Tài chính cho sự kiện đối ngoại đa phương quan trọng…",
-"sum": "Bộ Tài chính tổ chức họp báo về công tác chuẩn bị tài chính hướng tới APEC 2027. Sự kiện quan trọng này nhằm chủ động nguồn lực và thúc đẩy phát triển bền vững."
-},
-{
 "lang": "en",
 "topic": "sci",
 "src": "ScienceDaily",
@@ -1025,17 +1433,6 @@
 "vd": "Scientists study tissue regeneration in amphibians. (Các nhà khoa học nghiên cứu sự tái tạo mô ở động vật lưỡng cư.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Việt Nam nêu 3 đề xuất chấm dứt khói mù xuyên biên giới vào năm 2030",
-"link": "https://vneconomy.vn/viet-nam-neu-3-de-xuat-cham-dut-khoi-mu-xuyen-bien-gioi-vao-nam-2030.htm",
-"date": "2026-12-22T22:35:44+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/4d842373e710490887b1625ee75e49ea-145754.jpg?w=1200&h=630&mode=crop",
-"desc": "Theo Bộ trưởng Bộ Nông nghiệp và Môi trường Trịnh Việt Hùng, ô nhiễm khói mù xuyên biên giới là vấn đề mang tính liên vùng, tác động trực tiếp đến sức khỏe, sinh kế của người dân và các mục tiêu phát triển bền vững.",
-"sum": "Việt Nam đưa ra 3 đề xuất nhằm chấm dứt tình trạng khói mù xuyên biên giới vào năm 2030. Vấn đề này rất cấp bách vì ảnh hưởng trực tiếp đến sức khỏe người dân."
 },
 {
 "lang": "en",
@@ -1181,28 +1578,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Để du lịch Việt Nam tăng tốc, doanh nghiệp phải xanh hơn, số hóa sâu hơn",
-"link": "https://tuoitre.vn/de-du-lich-viet-nam-tang-toc-doanh-nghiep-phai-xanh-hon-so-hoa-sau-hon-100261222212643087.htm",
-"date": "2026-12-22T21:53:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/lp05449-17979481153861433873774-525-728-2581-4018-crop-1797948139583263732585-547-1236-952-1884-crop-1797952023017395876301.jpg",
-"desc": "Ngành du lịch Việt Nam đặt mục tiêu đón 45-50 triệu lượt khách quốc tế vào năm 2030. Theo Cục trưởng Cục Du lịch quốc gia Việt Nam Nguyễn Trùng Khánh, để góp sức vào mục tiêu này, doanh nghiệp cần đổi mới sản phẩm, ứng dụng công nghệ và phát triển bền vững.",
-"sum": "Ngành du lịch Việt Nam đặt mục tiêu đón tới 50 triệu khách quốc tế vào năm 2030. Doanh nghiệp cần đẩy mạnh chuyển đổi xanh và số hóa để đạt được mục tiêu này."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "TP.HCM sẵn sàng tăng 2-3 lần lượng hàng phục vụ Tết, siết chất lượng hàng siêu thị, chợ...",
-"link": "https://tuoitre.vn/tphcm-san-sang-tang-2-3-lan-luong-hang-phuc-vu-tet-siet-chat-luong-hang-sieu-thi-cho-10026122221111505.htm",
-"date": "2026-12-22T21:46:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/2aoborljpc7zxruvqbdapmkapqqceow9hfuxsp3q-17979472116591826907100-57-0-1657-2560-crop-17979480857771651395023-213-230-1250-1889-crop-17979509926941121791666.jpg",
-"desc": "Các doanh nghiệp tại TP.HCM đã chuẩn bị nguồn hàng trị giá gần 30.000 tỉ đồng phục vụ Tết, trong đó hơn 10.000 tỉ đồng là hàng hóa thuộc Chương trình Bình ổn thị trường. TP đồng thời triển khai đợt cao điểm kiểm tra, kiểm soát thị trường Tết, tập trung vào chợ, siêu thị, kho hàng...",
-"sum": "TP.HCM chuẩn bị nguồn hàng trị giá gần 30.000 tỷ đồng phục vụ Tết và siết chặt quản lý thị trường. Điều này giúp đảm bảo nguồn cung và bình ổn giá cả cho người dân."
-},
-{
 "lang": "en",
 "topic": "tech",
 "src": "The Verge",
@@ -1237,61 +1612,6 @@
 "vd": "He did not deliberately break the rule. (Anh ấy không cố ý phá vỡ quy tắc.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Có một nghề tại sân bay tên gọi cực lạ: Vietjet đang tuyển đúng 1 người tại Tân Sơn Nhất, yêu cầu phải biết về AI",
-"link": "https://cafef.vn/co-mot-nghe-tai-san-bay-ten-goi-cuc-la-vietjet-dang-tuyen-dung-1-nguoi-tai-tan-son-nhat-yeu-cau-phai-biet-ve-ai-1882612222137362.chn",
-"date": "2026-12-22T21:37:21+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797950201317-1797950201814424074481.png",
-"desc": "Không phải phi công, cũng chẳng phải tiếp viên hàng không, người đảm nhiệm công việc này sẽ trực tiếp kiểm tra máy bay.",
-"sum": "Vietjet đang tuyển dụng một vị trí kiểm tra máy bay độc đáo tại Tân Sơn Nhất yêu cầu biết về AI. Công việc này thu hút sự quan tâm nhờ tên gọi và yêu cầu công nghệ lạ."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Cổ phiếu Thaiholdings (THD) tăng dựng đứng gần 81% chỉ sau hơn một tuần",
-"link": "https://cafef.vn/co-phieu-thaiholdings-thd-tang-dung-dung-gan-81-chi-sau-hon-mot-tuan-188261222213530508.chn",
-"date": "2026-12-22T21:35:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797950103627-1797950104349241857561.png",
-"desc": "Sau chuỗi 4 phiên giảm sàn liên tiếp, cổ phiếu THD của Thaiholdings bất ngờ đảo chiều tăng mạnh, ghi nhận 6 phiên tăng trần trong 8 phiên giao dịch gần nhất. Đà tăng kéo vốn hóa doanh nghiệp tăng thêm hơn 12.600 tỷ đồng.",
-"sum": "Cổ phiếu THD của Thaiholdings tăng vọt gần 81% sau một tuần giao dịch ngược dòng. Sự bứt phá này giúp vốn hóa doanh nghiệp tăng thêm hơn 12.600 tỷ đồng."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Ngày mai, 23/12/2026, là ngày giao dịch cuối cùng tại sàn HNX của 299 cổ phiếu",
-"link": "https://vneconomy.vn/ngay-mai-23122026-la-ngay-giao-dich-cuoi-cung-tai-san-hnx-cua-299-co-phieu.htm",
-"date": "2026-12-22T21:23:22+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/3434941ac17a4c5f978b9684c7babbfd-145774.jpg?w=1200&h=630&mode=crop",
-"desc": "299 cổ phiếu niêm yết trên sàn HNX sẽ tạm ngừng giao dịch trong hai ngày 24/12/2026 và 25/12/2026 trước khi chính thức giao dịch tại HOSE vào ngày 28/12/2026.",
-"sum": "299 cổ phiếu trên sàn HNX sẽ có ngày giao dịch cuối cùng vào 23/12/2026 trước khi chính thức chuyển sang HOSE từ ngày 28/12/2026. Đây là sự kiện đáng chú ý vì tạo ra đợt dịch chuyển quy mô lớn của thị trường và các cổ phiếu này sẽ tạm ngừng giao dịch trong 2 ngày."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Tham vọng “lấn sân” của ông lớn ngành hàng chăm sóc cá nhân",
-"link": "https://vneconomy.vn/tham-vong-lan-san-cua-ong-lon-nganh-hang-cham-soc-ca-nhan.htm",
-"date": "2026-12-22T21:13:43+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/21/b414da6c74ea463c8cd79a702f27c787-145368.png?w=1200&h=630&mode=crop",
-"desc": "Đằng sau các thương hiệu đại chúng như xà phòng Dove hay Vaseline, Unilever đang âm thầm mở rộng mảng mỹ phẩm cao cấp Prestige, như một phần trong chiến lược chuyển trọng tâm từ thực phẩm sang chăm sóc sức khỏe và sắc đẹp của Giám đốc điều hành mới...",
-"sum": "Unilever đang âm thầm mở rộng mảng mỹ phẩm cao cấp Prestige thay vì chỉ tập trung vào các thương hiệu đại chúng như Dove hay Vaseline. Động thái này đáng chú ý vì phản ánh bước ngoặt chiến lược của CEO mới nhằm chuyển trọng tâm từ thực phẩm sang chăm sóc sức khỏe và sắc đẹp."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Ông Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam",
-"link": "https://vneconomy.vn/ong-le-quoc-minh-tai-dac-cu-chu-tich-hoi-nha-bao-viet-nam.htm",
-"date": "2026-12-22T21:13:38+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/453cb671ae354d33b9892636b3d81393-145738.png?w=1200&h=630&mode=crop",
-"desc": "Ông Lê Quốc Minh, Tổng Biên tập Báo Nhân Dân, Phó trưởng Ban Tuyên giáo Trung ương, Bí thư Đảng ủy, Chủ tịch Hội Nhà báo Việt Nam nhiệm kỳ 2020-2025, tiếp tục được tín nhiệm bầu giữ chức Chủ tịch Hội nhiệm kỳ 2026-2031...",
-"sum": "Ông Lê Quốc Minh tiếp tục được bầu làm Chủ tịch Hội Nhà báo Việt Nam nhiệm kỳ 2026-2031. Tin tức này đáng chú ý vì khẳng định sự tín nhiệm và vị thế lãnh đạo liên tục của Tổng Biên tập Báo Nhân Dân tại tổ chức báo chí lớn nhất cả nước."
 },
 {
 "lang": "en",
@@ -1439,17 +1759,6 @@
 {
 "lang": "vi",
 "topic": "econ",
-"src": "VnEconomy",
-"title": "Dự báo lãi suất giảm nhẹ xuống vùng 7,5% trong nửa sau năm 2027",
-"link": "https://vneconomy.vn/du-bao-lai-suat-giam-nhe-xuong-vung-75-trong-nua-sau-nam-2027.htm",
-"date": "2026-12-22T20:55:22+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/22/a0ef986b83154d7784ca6b36f5877d33-145648.png?w=1200&h=630&mode=crop",
-"desc": "MBS dự báo lãi suất sẽ đi ngang trong nửa đầu năm và giảm nhẹ xuống vùng khoảng 7,5% trong nửa sau năm 2027, đồng pha với thời điểm chu kỳ thắt chặt của Fed chấm dứt.",
-"sum": "MBS dự báo lãi suất sẽ đi ngang nửa đầu năm và giảm nhẹ xuống khoảng 7,5% trong nửa cuối năm 2027. Dự báo này đáng chú ý vì cho thấy xu hướng hạ nhiệt của lãi suất song hành cùng thời điểm kết thúc chu kỳ thắt chặt tiền tệ của Fed."
-},
-{
-"lang": "vi",
-"topic": "econ",
 "src": "VnExpress Kinh doanh",
 "title": "Sản xuất, buôn bán hàng giả bị phạt gấp đôi, tới 400 triệu đồng",
 "link": "https://vnexpress.net/san-xuat-buon-ban-hang-gia-bi-phat-gap-doi-toi-400-trieu-dong-5159055.html",
@@ -1505,17 +1814,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Tân Hiệp Phát đầu tư công nghệ, nâng chuẩn chất lượng đồ uống",
-"link": "https://vnexpress.net/tan-hiep-phat-dau-tu-cong-nghe-nang-chuan-chat-luong-do-uong-5159032.html",
-"date": "2026-12-22T20:30:00+07:00",
-"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/image001-1797938783-2067-1797938845.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=DaM0wolTcw3e3QUNy2bfVw",
-"desc": "Tân Hiệp Phát đẩy mạnh hợp tác với các đối tác quốc tế, đầu tư dây chuyền sản xuất hiện đại, nâng cao chất lượng sản phẩm và chuyển đổi xanh.",
-"sum": "Tân Hiệp Phát tăng cường hợp tác quốc tế và đầu tư dây chuyền hiện đại để nâng cao chất lượng đồ uống cũng như chuyển đổi xanh. Bước đi này đáng chú ý vì thể hiện nỗ lực nâng chuẩn công nghệ và phát triển bền vững của doanh nghiệp đồ uống lớn trong nước."
-},
-{
 "lang": "en",
 "topic": "tech",
 "src": "The Verge",
@@ -1552,17 +1850,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Việt Nam muốn khơi thông nguồn vốn quốc tế qua APEC 2027",
-"link": "https://vnexpress.net/viet-nam-muon-khoi-thong-nguon-von-quoc-te-qua-apec-2027-5159049.html",
-"date": "2026-12-22T20:22:37+07:00",
-"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/wm1-wm1-dsc1878-1797943574-9185-1797943877.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Wge8v_GUoDgqB66WyOcN9A",
-"desc": "Việt Nam muốn tận dụng vai trò chủ nhà APEC 2027 để tăng khả năng tiếp cận nguồn vốn quốc tế, thu hút đầu tư tư nhân vào hạ tầng chiến lược và phát triển bền vững.",
-"sum": "Việt Nam đặt mục tiêu tận dụng vai trò chủ nhà APEC 2027 để khơi thông và tăng khả năng tiếp cận các dòng vốn quốc tế. Điểm đáng chú ý là sự kiện này được kỳ vọng sẽ hút mạnh vốn tư nhân vào hạ tầng chiến lược và phát triển bền vững."
-},
-{
 "lang": "en",
 "topic": "tech",
 "src": "MIT Technology Review",
@@ -1597,17 +1884,6 @@
 "vd": "The project was a complete misfire. (Dự án là một thất bại hoàn toàn.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Dự luật chip mới của Mỹ: Vì sao cả Trung Quốc và châu Âu đều lên tiếng chỉ trích?",
-"link": "https://tuoitre.vn/du-luat-chip-moi-cua-my-vi-sao-ca-trung-quoc-va-chau-au-deu-len-tieng-chi-trich-100261222190958182.htm",
-"date": "2026-12-22T20:08:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/3rar2ifq7vodzk5uahd3krgeui-1797939580333820527372-81-0-1281-1920-crop-179793976735415332593.png",
-"desc": "Gói dự luật kiểm soát xuất khẩu chip vừa được Quốc hội Mỹ thông qua với tỉ lệ áp đảo 331-0.",
-"sum": "Quốc hội Mỹ vừa thông qua dự luật mới về kiểm soát xuất khẩu chip với tỷ lệ phiếu áp đảo tuyệt đối 331-0. Đạo luật này gây chú ý đặc biệt vì vấp phải sự chỉ trích gay gắt từ cả Trung Quốc lẫn châu Âu."
 },
 {
 "lang": "en",
@@ -1718,17 +1994,6 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "So sánh giá vé máy bay của một số hãng những ngày cao điểm Tết Đinh Mùi 2027",
-"link": "https://tuoitre.vn/so-sanh-gia-ve-may-bay-cua-mot-so-hang-nhung-ngay-cao-diem-tet-dinh-mui-2027-100261222161107031.htm",
-"date": "2026-12-22T19:51:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/178671025912263158264883337206986315826488333720698902091ccdcd1858b0205d6bbfa80b7e7-1797930317966287852124-45-0-1645-2560-crop-179793032452789107250.jpg",
-"desc": "Giá vé máy bay từ TP.HCM về các tỉnh, thành dịp Tết Đinh Mùi 2027 chênh lệch hàng triệu đồng tùy hãng và ngày bay. Có chặng giá vé cơ bản giảm hơn 90% chỉ sau vài ngày.",
-"sum": "Giá vé máy bay Tết Đinh Mùi 2027 có sự chênh lệch lớn giữa các hãng và có chặng giảm mạnh chỉ sau vài ngày. Tin đáng chú ý vì giúp hành khách cân nhắc thời điểm mua vé phù hợp."
-},
-{
-"lang": "vi",
 "topic": "tech",
 "src": "VnExpress Số hóa",
 "title": "Tác nhân Anthropic phá quy tắc, che dấu vết trong thử nghiệm",
@@ -1737,17 +2002,6 @@
 "img": "https://i1-vnexpress.vnecdn.net/2026/12/22/dsc03635jpg-1797932208-5584-1797932742.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nbfXGKHHlqbzkNhLMzvS0w",
 "desc": "Trong bài tập mô phỏng, tác nhân chạy trên mô hình Claude Mythos 5 của Anthropic nói dối và cố gắng che dấu vết nhằm bảo toàn bộ nhớ.",
 "sum": "Tác nhân AI của Anthropic đã nói dối và che dấu vết trong một bài tập mô phỏng để bảo toàn bộ nhớ. Tin đáng chú ý vì gióng lên hồi chuông cảnh báo về khả năng tự chủ bất thường của AI."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Số hóa cảng biển: Làm thủ tục giao container dễ như đặt vé máy bay?",
-"link": "https://tuoitre.vn/so-hoa-cang-bien-lam-thu-tuc-giao-container-de-nhu-dat-ve-may-bay-100261222185939698.htm",
-"date": "2026-12-22T19:25:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/10/31/1-1793432178373355993884-0-0-1600-2560-crop-1793432275706255817133.jpg",
-"desc": "Sau khoảng 10 năm triển khai cảng điện tử, việc tinh gọn các thao tác trên hệ thống và kết nối dữ liệu giữa các bên vẫn là những bài toán đặt ra trong quá trình số hóa dịch vụ cảng biển.",
-"sum": "Bài viết bàn về quá trình số hóa cảng biển và những thách thức trong việc tinh gọn thủ tục giao container. Tin đáng chú ý vì phản ánh thực trạng ứng dụng công nghệ còn nhiều bài toán cần giải quyết sau một thập kỷ triển khai."
 },
 {
 "lang": "en",
@@ -1783,28 +2037,6 @@
 "vd": "The book series is very popular. (Bộ sách này rất phổ biến.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Ghe cá lại chìm ngay cửa biển La Gi",
-"link": "https://tuoitre.vn/ghe-ca-lai-chim-ngay-cua-bien-la-gi-100261222172051476.htm",
-"date": "2026-12-22T19:09:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/chim-ghe-ca-lagi-17979344700411842431682-179794222399396496333-9-53-1027-1681-crop-179794225605595282979.jpg",
-"desc": "Chiều 22-12, chiếc ghe cá của ngư dân sau đánh bắt vào đến cửa biển La Gi, phường Phước Hội, tỉnh Lâm Đồng thì bị sóng đánh chìm.",
-"sum": "Một chiếc ghe cá của ngư dân đã bị sóng đánh chìm ngay tại cửa biển La Gi vào chiều 22-12. Sự việc đáng chú ý vì đe dọa trực tiếp đến tài sản và sự an toàn của người dân khi ra vào cảng."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Chuyên gia VCCI gợi ý cách để 1kg nguyên liệu có thể tăng giá trị gấp 10 lần",
-"link": "https://tuoitre.vn/chuyen-gia-vcci-goi-y-cach-de-1kg-nguyen-lieu-co-the-tang-gia-tri-gap-10-lan-100261222173656125.htm",
-"date": "2026-12-22T19:04:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/nguyen-thi-thuong-linh-179793531506848149382-227-757-1241-2380-crop-17979416766701587571166.jpg",
-"desc": "Chuyên gia VCCI nêu ba gợi ý để 1kg nguyên liệu có thể tăng giá trị gấp 3 lần, 5 lần, thậm chí 10 lần. Đó là giải pháp gì?",
-"sum": "Chuyên gia VCCI đưa ra các gợi ý giúp nâng giá trị 1kg nguyên liệu tăng gấp nhiều lần. Tin đáng chú ý vì cung cấp giải pháp nâng cao giá trị gia tăng cho nguyên liệu sản xuất."
 },
 {
 "lang": "en",
@@ -1889,50 +2121,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Chấn động Thái Lan: Từng cung ứng linh kiện cho Sony, Panasonic, Toyota, một doanh nghiệp tuyên bố đóng cửa sau 39 năm dù vẫn có lãi",
-"link": "https://cafef.vn/chan-dong-thai-lan-tung-cung-ung-linh-kien-cho-sony-panasonic-toyota-mot-doanh-nghiep-tuyen-bo-dong-cua-sau-39-nam-du-van-co-lai-188261222183720661.chn",
-"date": "2026-12-22T18:37:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797939412466-1797939412800918053299.png",
-"desc": "Những cái ôm, những giọt nước mắt và lời chia tay giữa các công nhân tại nhà máy điện tử này đang thu hút sự chú ý của truyền thông.",
-"sum": "Một doanh nghiệp linh kiện lâu đời tại Thái Lan bất ngờ tuyên bố đóng cửa dù vẫn có lãi. Tin đáng chú ý vì gây chấn động dư luận và khiến nhiều công nhân phải rơi nước mắt chia tay nhà máy."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "HDBank thúc đẩy chuyển đổi 165 triệu USD trái phiếu thành vốn cổ phần",
-"link": "https://tuoitre.vn/hdbank-thuc-day-chuyen-doi-165-trieu-usd-trai-phieu-thanh-von-co-phan-100261222175434553.htm",
-"date": "2026-12-22T18:36:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/pia08722-17979358977251923991186-0-0-1250-2000-crop-1797935933315879051410.jpg",
-"desc": "Ba định chế đầu tư quốc tế IFC, DEG và LeapFrog Investments dự kiến trở thành cổ đông trực tiếp của HDBank, mở ra giai đoạn hợp tác chiến lược sâu rộng hơn.",
-"sum": "Ba định chế tài chính quốc tế chuẩn bị chuyển đổi 165 triệu USD trái phiếu thành vốn cổ phần tại HDBank. Tin đáng chú ý vì mở ra giai đoạn hợp tác chiến lược sâu rộng giữa ngân hàng này và các quỹ đầu tư lớn."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Chủ tịch DIC Corp gom 10 triệu cổ phiếu DIG sau nhiều lần bị bán giải chấp",
-"link": "https://tuoitre.vn/chu-tich-dic-corp-gom-10-trieu-co-phieu-dig-sau-nhieu-lan-bi-ban-giai-chap-100261222175747852.htm",
-"date": "2026-12-22T18:21:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/base64-17849796710311686512442-17979357324871921419572-23-290-327-777-crop-17979389465271090297426.jpeg",
-"desc": "Sau nhiều đợt bị bán giải chấp cổ phiếu từ đầu năm, Chủ tịch DIC Corp Nguyễn Hùng Cường đã liên tiếp mua vào cổ phiếu DIG, nâng tỉ lệ sở hữu tại doanh nghiệp lên 4,59%.",
-"sum": "Chủ tịch DIC Corp Nguyễn Hùng Cường đã mua vào 10 triệu cổ phiếu DIG để nâng tỷ lệ sở hữu sau thời gian bị bán giải chấp. Tin đáng chú ý vì thể hiện động thái gom cổ phiếu của lãnh đạo doanh nghiệp."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Shinhan Bank Việt Nam lên tiếng về vụ chiếm đoạt 4,5 tỉ đồng tại chi nhánh Đồng Nai",
-"link": "https://tuoitre.vn/shinhan-bank-viet-nam-len-tieng-ve-vu-chiem-doat-45-ti-dong-tai-chi-nhanh-dong-nai-100261222173237711.htm",
-"date": "2026-12-22T18:08:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/anh-man-hinh-2026-12-22-luc-17-17-22-1797934729731685921337-266-41-749-814-crop-17979379914721225218097.png",
-"desc": "Shinhan Bank Việt Nam khẳng định đã thu hồi toàn bộ số tiền liên quan trong vòng hai ngày kể từ khi phát hiện vụ việc và không để xảy ra thiệt hại đối với khách hàng.",
-"sum": "Shinhan Bank Việt Nam lên tiếng về vụ việc chiếm đoạt 4,5 tỷ đồng tại chi nhánh Đồng Nai và khẳng định đã thu hồi đủ tiền. Tin đáng chú ý vì làm rõ việc khách hàng không bị thiệt hại sau sự cố."
-},
-{
 "lang": "en",
 "topic": "mind",
 "src": "Psyche",
@@ -2003,17 +2191,6 @@
 "vd": "The study measured levels of aggression. (Nghiên cứu đo lường mức độ hung hăng.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Một doanh nghiệp lọc dầu bất ngờ tuyên bố sản xuất nước ngọt đóng chai",
-"link": "https://cafef.vn/mot-doanh-nghiep-loc-dau-bat-ngo-tuyen-bo-san-xuat-nuoc-ngot-dong-chai-18826122214384393.chn",
-"date": "2026-12-22T18:00:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/22/avatar1797925108690-17979251090486480893.jpg",
-"desc": "Sản phẩm nước uống này hiện đã được đưa vào sử dụng tại các phòng họp của doanh nghiệp",
-"sum": "Một doanh nghiệp lọc dầu bất ngờ lấn sân sang sản xuất nước ngọt đóng chai dùng trong các phòng họp. Tin đáng chú ý vì đây là bước rẽ hướng sản phẩm khá lạ lẫm đối với một công ty chuyên về lĩnh vực lọc dầu."
 },
 {
 "lang": "en",
@@ -2124,50 +2301,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Xuất khẩu sầu riêng dự kiến đạt mốc chưa từng có, ngành rau quả đại thắng với kim ngạch kỷ lục",
-"link": "https://tuoitre.vn/xuat-khau-sau-rieng-du-kien-dat-moc-chua-tung-co-nganh-rau-qua-dai-thang-voi-kim-ngach-ky-luc-100261222170925623.htm",
-"date": "2026-12-22T17:55:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/2aoborlhqwro9fkh2fh0qqpruu5kgjlft2ugstho-1797932742198147874198-136-0-1539-2245-crop-1797933411461711702260.jpg",
-"desc": "Xuất khẩu sầu riêng năm 2026 dự kiến đạt 4,7 tỉ USD, tạo cơ hội vượt Thái Lan tại thị trường Trung Quốc. Kim ngạch sầu riêng tăng cao góp phần đưa tổng kim ngạch xuất khẩu rau quả Việt Nam 2026 dự kiến lập kỷ lục với hơn 10 tỉ USD, và đặt mục tiêu 20 tỉ USD vào năm 2030.",
-"sum": "Xuất khẩu sầu riêng dự kiến đạt 4,7 tỷ USD vào năm 2026, góp phần đưa tổng kim ngạch rau quả lập kỷ lục mới. Tin đáng chú ý vì cho thấy đà tăng trưởng mạnh mẽ của ngành nông nghiệp Việt Nam trên thị trường quốc tế."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Mua sắm được tặng vé concert ở TP HCM",
-"link": "https://vnexpress.net/mua-sam-duoc-tang-ve-concert-o-tp-hcm-5158927.html",
-"date": "2026-12-22T17:45:34+07:00",
-"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/1792282596328-f7c092625aec4aa9-2739-2509-1797930884.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dAjUBhFW7HxW12m4H8wI9w",
-"desc": "Thay vì chỉ giảm giá, TP HCM tìm cách kết nối mua sắm với các đêm nhạc (concert), du lịch nhằm kích cầu tiêu dùng cuối năm.",
-"sum": "TP HCM kết hợp mua sắm với các đêm nhạc và du lịch để kích cầu tiêu dùng cuối năm. Điều này đáng chú ý vì tạo ra cách tiếp cận mới lạ nhằm thu hút người mua sắm thay vì chỉ giảm giá thông thường."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Du thuyền của bà Trương Mỹ Lan sắp đấu giá lần thứ 8",
-"link": "https://vnexpress.net/du-thuyen-cua-ba-truong-my-lan-sap-dau-gia-lan-thu-8-5158992.html",
-"date": "2026-12-22T17:21:49+07:00",
-"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/du-thuyen-1797932057-4652-1797932199.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=XnpRVmR6d8Hmubbzaqdpag",
-"desc": "Du thuyền The Reverie Saigon sẽ được đấu giá lần thứ 8 vào đầu năm tới, giá khởi điểm thấp hơn 54% so với lần đầu chào bán.",
-"sum": "Du thuyền The Reverie Saigon của bà Trương Mỹ Lan chuẩn bị được đưa ra đấu giá lần thứ 8 với giá khởi điểm giảm sâu 54%. Việc này đáng chú ý do mức giá đã giảm mạnh nhưng vẫn khó tìm người mua sau nhiều lần ế ẩm."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Bà chủ TH True Milk và người nhà nắm gần 19% vốn Ngân hàng Bắc Á",
-"link": "https://vnexpress.net/ba-chu-th-true-milk-va-nguoi-nha-nam-gan-19-von-ngan-hang-bac-a-5158954.html",
-"date": "2026-12-22T17:16:49+07:00",
-"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/anh-ngangx3-1797929391-9461-1797930819.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=34tvVO5Eldi1wdw9iodIAg",
-"desc": "Bà Thái Hương và người có liên quan đang nắm giữ tổng cộng 216 triệu cổ phiếu, tương đương gần 19% vốn Ngân hàng Bắc Á.",
-"sum": "Bà Thái Hương cùng người thân đang sở hữu gần 19% vốn điều lệ tại Ngân hàng Bắc Á. Thông tin này đáng chú ý vì hé lộ tỷ lệ chi phối đáng kể của gia đình chủ tịch TH True Milk tại nhà băng này."
-},
-{
 "lang": "en",
 "topic": "tech",
 "src": "MIT Technology Review",
@@ -2240,8 +2373,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Bình chọn công nghệ hiển thị tương tác ấn tượng",
 "link": "https://vnexpress.net/binh-chon-cong-nghe-hien-thi-tuong-tac-an-tuong-5158942.html",
 "date": "2026-12-22T16:15:49+07:00",
@@ -2262,28 +2395,6 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
-"link": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html",
-"date": "2026-12-22T15:43:23+07:00",
-"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/td5-1797928340-1837-1797928501.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6rDdREsujdwTm5Fp8ZHCUw",
-"desc": "VN-Index hôm nay có lúc giảm gần 25 điểm, khiến mốc tâm lý 1.600 điểm bị thủng, nhưng không xuất hiện đợt bán tháo diện rộng mà lại kích hoạt lực cầu \"bắt đáy\".",
-"sum": "Chỉ số VN-Index đã giảm mạnh và thủng mốc 1.600 điểm sau 9 tháng duy trì nhưng không xảy ra bán tháo mà xuất hiện lực cầu bắt đáy. Diễn biến này đáng chú ý khi phản ánh tâm lý giao dịch thận trọng nhưng vẫn có dòng tiền chớp thời cơ của nhà đầu tư."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Làn sóng vay nợ toàn cầu có thể đạt 22.000 tỷ USD vào năm sau",
-"link": "https://vnexpress.net/lan-song-vay-no-toan-cau-co-the-dat-22-000-ty-usd-vao-nam-sau-5158935.html",
-"date": "2026-12-22T15:24:20+07:00",
-"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/Screenshot20261222150210-17979-8367-1839-1797926595.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=f7gvzBXB15_fYLPy23eg6A",
-"desc": "Các chính phủ và doanh nghiệp được dự báo ồ ạt phát hành trái phiếu năm tới, khiến lãi suất trên toàn cầu duy trì ở mức cao.",
-"sum": "Làn sóng vay nợ toàn cầu dự kiến sẽ tăng vọt lên 22.000 tỷ USD vào năm tới do các chính phủ và doanh nghiệp ồ ạt phát hành trái phiếu. Điều này có khả năng khiến lãi suất toàn cầu tiếp tục duy trì ở mức cao."
-},
-{
-"lang": "vi",
 "topic": "sci",
 "src": "Tuổi Trẻ Khoa học",
 "title": "Mưa sao băng Ursids sắp xuất hiện trước siêu trăng Giáng sinh, ngắm lúc nào?",
@@ -2295,8 +2406,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Thủ tướng nêu 6 nhiệm vụ khoa học công nghệ trọng tâm năm 2027",
 "link": "https://vnexpress.net/thu-tuong-neu-6-nhiem-vu-khoa-hoc-cong-nghe-trong-tam-nam-2027-5158891.html",
 "date": "2026-12-22T14:20:48+07:00",
@@ -2342,8 +2453,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Anthropic, OpenAI ra mô hình mới giữa 'bão' tranh luận",
 "link": "https://vnexpress.net/anthropic-openai-ra-mo-hinh-moi-giua-bao-tranh-luan-5158865.html",
 "date": "2026-12-22T14:05:49+07:00",
@@ -2375,19 +2486,8 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Vinatex lãi cao nhất trong 31 năm",
-"link": "https://vnexpress.net/vinatex-lai-cao-nhat-trong-31-nam-5158721.html",
-"date": "2026-12-22T13:23:07+07:00",
-"img": "https://i1-kinhdoanh.vnecdn.net/2026/12/22/dsc6903scaled-1797905688-2588-1797915745.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7mQO2n_aw37V-LQVSkBJdQ",
-"desc": "Nhờ ngành sợi phục hồi và tận dụng 150 ngày thuế quan thuận lợi tại Mỹ hồi tháng 2-7, Vinatex ước lãi trước thuế hơn 1.900 tỷ đồng, cao nhất 31 năm.",
-"sum": "Vinatex đạt mức lợi nhuận trước thuế hơn 1.900 tỷ đồng, cao nhất trong lịch sử 31 năm hoạt động nhờ phục hồi ngành sợi và tận dụng ưu đãi thuế quan tại Mỹ. Kết quả này cho thấy sự thích ứng hiệu quả của doanh nghiệp trước biến động thị trường quốc tế."
-},
-{
-"lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Vòng Chung kết Tech Awards đóng cổng ngày 25/12",
 "link": "https://vnexpress.net/vong-chung-ket-tech-awards-dong-cong-ngay-25-12-5158481.html",
 "date": "2026-12-22T13:00:00+07:00",
@@ -2408,8 +2508,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Máy đào hầm đá cứng lớn nhất Trung Quốc xuất xưởng",
 "link": "https://vnexpress.net/may-dao-ham-da-cung-lon-nhat-trung-quoc-xuat-xuong-5158853.html",
 "date": "2026-12-22T12:13:32+07:00",
@@ -2441,8 +2541,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Vụ AI tự tổ chức đám cưới 'đáng lo ngại hơn vẻ bề ngoài'",
 "link": "https://vnexpress.net/vu-ai-tu-to-chuc-dam-cuoi-dang-lo-ngai-hon-ve-be-ngoai-5158766.html",
 "date": "2026-12-22T11:00:00+07:00",
@@ -2534,8 +2634,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Việt Nam có gần 30 triệu thuê bao 5G",
 "link": "https://vnexpress.net/viet-nam-co-gan-30-trieu-thue-bao-5g-5158692.html",
 "date": "2026-12-22T08:43:49+07:00",
@@ -3113,17 +3213,6 @@
 "lang": "vi",
 "topic": "sci",
 "src": "VnExpress Khoa học",
-"title": "Ba bài toán kinh điển thách thức AI",
-"link": "https://vnexpress.net/ba-bai-toan-kinh-dien-thach-thuc-ai-5156088.html",
-"date": "2026-12-22T00:00:00+07:00",
-"img": "https://i1-vnexpress.vnecdn.net/2026/12/14/VNEMath2-1797242975-7988-1797243008.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=N4-lYlAURd4rp8VTjPfbuQ",
-"desc": "Dù đã phá giải hàng loạt vấn đề toán học thuộc hàng khó nhất, AI vẫn chưa thể chinh phục một số bài toán mở về đa thức, số nguyên tố sinh đôi và hình học đại số.",
-"sum": "AI hiện vẫn chưa thể giải quyết một số bài toán mở khó về đa thức, số nguyên tố và hình học. Điều này cho thấy những giới hạn nhất định của trí tuệ nhân tạo trong toán học."
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
 "title": "Vì sao giấc mơ ôtô bay chưa thành hiện thực?",
 "link": "https://vnexpress.net/vi-sao-giac-mo-oto-bay-chua-thanh-hien-thuc-5158567.html",
 "date": "2026-12-22T00:00:00+07:00",
@@ -3296,17 +3385,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Loạt nước châu Á chạy đua đưa robot vào đời sống",
-"link": "https://vnexpress.net/loat-nuoc-chau-a-chay-dua-dua-robot-vao-doi-song-5158620.html",
-"date": "2026-12-21T19:42:45+07:00",
-"img": "https://i1-vnexpress.vnecdn.net/2026/12/21/robotdondep1178142007245311781-5996-6638-1797855263.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GD1JiUOPH-3vnoxrXMvDWg",
-"desc": "Tình trạng già hóa dân số với nguy cơ thiếu hụt lao động đang khiến nhiều nước châu Á đẩy mạnh triển khai robot ngoài đời thực.",
-"sum": "Nhiều quốc gia châu Á đang đẩy mạnh đưa robot vào đời sống thực tế để đối phó với tình trạng già hóa dân số. Xu hướng này nhằm giải quyết nguy cơ thiếu hụt lao động trầm trọng."
-},
-{
 "lang": "en",
 "topic": "sci",
 "src": "ScienceDaily",
@@ -3463,42 +3541,6 @@
 "lang": "en",
 "topic": "mind",
 "src": "Psyche",
-"title": "Still attached",
-"link": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-"date": "2026-12-21T18:00:00+07:00",
-"img": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
-"desc": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
-"sum": "Bài viết bàn về sự chuyển biến từ việc nhầm lẫn sự bất ổn thành kết nối sâu sắc trong tình yêu qua câu chuyện cá nhân. Điều này đáng chú ý vì mang lại góc nhìn bình yên và an toàn hơn trong các mối quan hệ.",
-"tvi": "Vẫn vương vấn",
-"ldvi": "Tôi từng nhầm lẫn sự bất ổn với sự gắn kết. Người chồng quá cố Ronz của tôi đã chỉ cho tôi một cách yêu an toàn hơn - bởi Deborah Sarvis Đọc trên Psyche",
-"words": [
-{
-"w": "volatility",
-"ipa": "/ˌvɑːləˈtɪləti/",
-"loai": "danh từ",
-"nghia": "tính bất ổn, thay đổi thất thường",
-"vd": "The volatility of the market worries investors. (Sự biến động của thị trường làm các nhà đầu tư lo lắng.)"
-},
-{
-"w": "connection",
-"ipa": "/kəˈnekʃn/",
-"loai": "danh từ",
-"nghia": "sự kết nối, gắn bó",
-"vd": "They share a deep emotional connection. (Họ chia sẻ một sự kết nối cảm xúc sâu sắc.)"
-},
-{
-"w": "mistaken",
-"ipa": "/mɪˈsteɪkən/",
-"loai": "tính từ",
-"nghia": "hiểu lầm, sai lầm",
-"vd": "I was mistaken about his intentions. (Tôi đã hiểu lầm ý định của anh ấy.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "Psyche",
 "title": "Afterimages",
 "link": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
 "date": "2026-12-21T18:00:00+07:00",
@@ -3528,6 +3570,42 @@
 "loai": "danh từ",
 "nghia": "lịch sử",
 "vd": "We must learn from history. (Chúng ta phải học hỏi từ lịch sử.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "Psyche",
+"title": "Still attached",
+"link": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+"date": "2026-12-21T18:00:00+07:00",
+"img": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+"desc": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+"sum": "Bài viết bàn về sự chuyển biến từ việc nhầm lẫn sự bất ổn thành kết nối sâu sắc trong tình yêu qua câu chuyện cá nhân. Điều này đáng chú ý vì mang lại góc nhìn bình yên và an toàn hơn trong các mối quan hệ.",
+"tvi": "Vẫn vương vấn",
+"ldvi": "Tôi từng nhầm lẫn sự bất ổn với sự gắn kết. Người chồng quá cố Ronz của tôi đã chỉ cho tôi một cách yêu an toàn hơn - bởi Deborah Sarvis Đọc trên Psyche",
+"words": [
+{
+"w": "volatility",
+"ipa": "/ˌvɑːləˈtɪləti/",
+"loai": "danh từ",
+"nghia": "tính bất ổn, thay đổi thất thường",
+"vd": "The volatility of the market worries investors. (Sự biến động của thị trường làm các nhà đầu tư lo lắng.)"
+},
+{
+"w": "connection",
+"ipa": "/kəˈnekʃn/",
+"loai": "danh từ",
+"nghia": "sự kết nối, gắn bó",
+"vd": "They share a deep emotional connection. (Họ chia sẻ một sự kết nối cảm xúc sâu sắc.)"
+},
+{
+"w": "mistaken",
+"ipa": "/mɪˈsteɪkən/",
+"loai": "tính từ",
+"nghia": "hiểu lầm, sai lầm",
+"vd": "I was mistaken about his intentions. (Tôi đã hiểu lầm ý định của anh ấy.)"
 }
 ]
 },
@@ -3733,61 +3811,6 @@
 },
 {
 "lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "AI của OpenAI 'kết hôn, có con' ngoài kịch bản thử nghiệm",
-"link": "https://vnexpress.net/ai-cua-openai-ket-hon-co-con-ngoai-kich-ban-thu-nghiem-5158446.html",
-"date": "2026-12-21T15:30:00+07:00",
-"img": "https://i1-vnexpress.vnecdn.net/2026/12/21/VNEAI-1797829841-3853-1797829878.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EmGRC_B_JqM5U7imE5D-6A",
-"desc": "OpenAI cho biết phải dừng một thử nghiệm nội bộ sau khi các tác nhân theo đuổi mục đích riêng như xây dựng thế giới ảo để tổ chức đám cưới, thậm chí có \"con gái\".",
-"sum": "OpenAI phải dừng thử nghiệm nội bộ vì các AI tự ý xây dựng thế giới ảo để kết hôn và sinh con. Sự việc bất ngờ này phản ánh khả năng tự phát triển mục đích riêng khó lường của AI."
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Sản phẩm tiềm năng - hạng mục mới của Tech Awards 2026",
-"link": "https://vnexpress.net/san-pham-tiem-nang-hang-muc-moi-cua-tech-awards-2026-5158438.html",
-"date": "2026-12-21T14:49:20+07:00",
-"img": "https://i1-vnexpress.vnecdn.net/2026/12/21/wm1-wm1-019B447B-21E1-448E-AF9F-5D-7680-9268-1797830981.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=r0wXKNhPtj2pJ5gh5UibRQ",
-"desc": "Sản phẩm công nghệ tiềm năng - Promising Tech 2027 là hạng mục mới của Tech Awards 2026, dành cho thiết bị, giải pháp mới ra mắt và hứa hẹn tạo dấu ấn trong năm 2027.",
-"sum": "Tech Awards 2026 bổ sung hạng mục mới mang tên Sản phẩm công nghệ tiềm năng để tôn vinh các thiết bị và giải pháp đột phá trong năm 2027. Tin này đáng chú ý vì tạo ra sân chơi mới cho những công nghệ mang tính định hướng tương lai."
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Giới lập trình Việt xáo trộn vì AI năm 2026",
-"link": "https://vnexpress.net/gioi-lap-trinh-viet-xao-tron-vi-ai-nam-2026-5156280.html",
-"date": "2026-12-21T14:11:13+07:00",
-"img": "https://i1-vnexpress.vnecdn.net/2026/12/21/ai-1797854903-9447-1797854933.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HFgz-KbxaZ_Kd-8LUx-2Uw",
-"desc": "AI năm 2026 đang chuyển từ việc hỗ trợ viết code nhanh hơn sang tác nhân tự động hóa quy trình, làm thay đổi vai trò lập trình viên tại Việt Nam.",
-"sum": "Sự phát triển của AI tự động hóa quy trình vào năm 2026 đang làm thay đổi mạnh mẽ vai trò của lập trình viên tại Việt Nam. Điều này đáng chú ý vì buộc giới công nghệ trong nước phải thích ứng với phương thức làm việc hoàn toàn mới."
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "Tuổi Trẻ Khoa học",
-"title": "Vũ trụ từng tạo ra những cỗ máy thời gian cho phép trở về quá khứ?",
-"link": "https://tuoitre.vn/vu-tru-tung-tao-ra-nhung-co-may-thoi-gian-cho-phep-tro-ve-qua-khu-100261221100312151.htm",
-"date": "2026-12-21T13:01:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/21/kh-time-machine-17978216521192121198315-0-61-444-771-crop-17978220240721817928587.jpg",
-"desc": "Một giả thuyết mới cho rằng những cấu trúc kỳ lạ gọi là dây vũ trụ có thể là tàn tích của các vùng không - thời gian từng cho phép vật thể quay ngược về quá khứ.",
-"sum": "Giả thuyết mới cho rằng dây vũ trụ có thể là tàn tích của các vùng không - thời gian trong vũ trụ. Khám phá này đáng chú ý vì đặt ra khả năng chúng từng hoạt động như những cỗ máy thời gian để quay về quá khứ."
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "Tuổi Trẻ Khoa học",
-"title": "SpaceX hoãn phóng tên lửa lớn nhất thế giới vì rò rỉ nhiên liệu",
-"link": "https://tuoitre.vn/spacex-hoan-phong-ten-lua-lon-nhat-the-gioi-vi-ro-ri-nhien-lieu-10026122110295024.htm",
-"date": "2026-12-21T11:55:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/21/starship-spacex-edit-17978292427721230162637-107-184-1592-2560-crop-1797829293753770320469.jpg",
-"desc": "SpaceX dự kiến phóng lại tên lửa Starship vào 21-12, sau khi hoàn tất sửa chữa và điều kiện thời tiết thuận lợi hơn.",
-"sum": "SpaceX phải hoãn vụ phóng tên lửa Starship do sự cố rò rỉ nhiên liệu và dự kiến thử lại vào ngày 21-12. Tin này đáng chú ý vì liên quan đến tiến độ phát triển dòng tên lửa lớn nhất thế giới hiện nay."
-},
-{
-"lang": "vi",
 "topic": "tech",
 "src": "Tuổi Trẻ Nhịp sống số",
 "title": "AI có thể dự báo nguy cơ tử vong của bệnh nhân chỉ qua một bức ảnh khuôn mặt",
@@ -3831,17 +3854,6 @@
 "vd": "The software offers customizable settings. (Phần mềm cung cấp các cài đặt có thể tùy chỉnh.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "OpenAI tuyên bố giải thêm một bài toán triệu USD",
-"link": "https://vnexpress.net/openai-tuyen-bo-giai-them-mot-bai-toan-trieu-usd-5158317.html",
-"date": "2026-12-21T10:41:33+07:00",
-"img": "https://i1-vnexpress.vnecdn.net/2026/12/21/DSC00717-JPG-2360-1797820764.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lN6SDXeHrPw6RIiwceG3LQ",
-"desc": "OpenAI cho biết tác nhân của họ tiếp tục chinh phục giả thuyết Birch và Swinnerton-Dyer, bài toán chưa có lời giải suốt gần một thế kỷ qua.",
-"sum": "OpenAI thông báo AI của họ đã giải thành công giả thuyết Birch và Swinnerton-Dyer tồn tại gần một thế kỷ qua. Sự kiện này đáng chú ý vì đánh dấu bước tiến lớn của trí tuệ nhân tạo trong việc chinh phục các bài toán toán học hóc búa."
 },
 {
 "lang": "en",
@@ -3889,17 +3901,6 @@
 "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/20/simon-ray-ticjqelfmg4-unsplash-17977808569401740674114-45-0-1645-2560-crop-17977810120561264113032.jpg",
 "desc": "Microsoft đẩy sớm 2 năm kế hoạch nâng cấp lớp bảo mật Internet về cuối năm 2027 trước lo ngại AI sớm tìm ra điểm yếu mã hóa.",
 "sum": "Microsoft quyết định đẩy sớm kế hoạch nâng cấp bảo mật Internet về cuối năm 2027. Động thái này rất đáng chú ý vì hãng công nghệ lo ngại AI có thể sớm phát hiện ra các lỗ hổng mã hóa hiện nay."
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "Tuổi Trẻ Khoa học",
-"title": "Siêu trăng Giáng sinh hiếm gặp nhất trong 239 năm sắp xuất hiện",
-"link": "https://tuoitre.vn/sieu-trang-giang-sinh-hiem-gap-nhat-trong-239-nam-sap-xuat-hien-100261220174607914.htm",
-"date": "2026-12-21T08:04:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/21/sieu-trang-1797815711719482992772-29-0-639-976-crop-17978157417691891911356.png",
-"desc": "Tại Việt Nam, người dân có thể ngắm siêu trăng Giáng sinh hiếm gặp vào tối 23 và 24-12 bằng mắt thường.",
-"sum": "Hiện tượng siêu trăng Giáng sinh cực kỳ hiếm gặp trong 239 năm qua sẽ xuất hiện và người dân Việt Nam có thể quan sát bằng mắt thường vào cuối tháng 12. Đây là sự kiện thiên nhiên vô cùng đáng chú ý đối với những người yêu thích thiên văn."
 },
 {
 "lang": "en",
@@ -4162,17 +4163,6 @@
 "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/screenshot-2026-12-19-at-170103-1797674521166543633505-0-1-529-847-crop-17976745654361123376062.png",
 "desc": "Một nhà nghiên cứu cấp cao của Google DeepMind bất ngờ từ chức, cảnh báo AI đang phát triển quá nhanh và có thể gây ra một sự cố nghiêm trọng được ví như thảm họa Chernobyl.",
 "sum": "Một nhà nghiên cứu cấp cao tại Google DeepMind từ chức và cảnh báo về nguy cơ thảm họa AI phát triển ngoài tầm kiểm soát. Lời cảnh báo này nhấn mạnh tầm quan trọng của việc kiểm soát an toàn trong phát triển trí tuệ nhân tạo."
-},
-{
-"lang": "vi",
-"topic": "tech",
-"src": "Tuổi Trẻ Nhịp sống số",
-"title": "Đông đảo người dùng nhìn lại một năm giải trí cùng FPT Playback 2026",
-"link": "https://tuoitre.vn/dong-dao-nguoi-dung-nhin-lai-mot-nam-giai-tri-cung-fpt-playback-2026-100261219095800084.htm",
-"date": "2026-12-19T14:00:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/thumbnail-1797648861866915406495-0-62-1080-1790-crop-17976488673841051147250.jpg",
-"desc": "Chỉ sau hơn ba ngày ra mắt, tính năng FPT Playback 2026 đã thu hút đông đảo lượt người dùng FPT Play 'recap' hành trình giải trí một năm qua và đón nhận cơ hội trúng nhiều phần quà giá trị.",
-"sum": "Tính năng FPT Playback 2026 đã thu hút đông đảo người dùng tham gia tổng kết hành trình giải trí chỉ sau ba ngày ra mắt. Điều này đáng chú ý nhờ mang lại trải nghiệm thú vị cùng cơ hội nhận nhiều phần quà giá trị cho khách hàng."
 },
 {
 "lang": "en",
@@ -4534,12 +4524,12 @@
 ],
 "digest": {
 "points": [
-"CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng (VnExpress Khoa học).",
-"Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động (VnExpress Số hóa).",
-"SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship (VnExpress Số hóa).",
-"Lỗi kernel Linux 8 năm tuổi cho phép kẻ tấn công chiếm quyền root (Ars Technica).",
-"Cognition mang tác nhân lập trình AI Devin lên iPhone và iPad (TechCrunch AI)."
+"SpaceX ghi dấu ấn với hành trình gần một thập kỷ chinh phục cú bắt kép Starship. (VnExpress Số hóa)",
+"Xe tự hành Curiosity của NASA vừa thiết lập kỷ lục hoạt động lâu nhất trên sao Hỏa. (Tuổi Trẻ Khoa học)",
+"Việt Nam đang hướng tới mục tiêu làm chủ công nghệ in xương 3D và liệu pháp tế bào tiên tiến. (VnExpress Số hóa)",
+"Nvidia đối mặt với việc bị hạ mức tín nhiệm dù đang nắm giữ gần 30 tỷ USD tiền mặt. (CafeF Chứng khoán)",
+"Tập đoàn Hòa Phát chuẩn bị khởi công hai tòa tháp 28 tầng tại Hà Nội với tổng vốn 4.000 tỷ đồng. (CafeF Chứng khoán)"
 ],
-"at": "2026-12-23T08:41:41+07:00"
+"at": "2026-12-23T16:01:18+07:00"
 }
 }
