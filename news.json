@@ -1,6 +1,262 @@
 {
-"updated": "2026-12-25T00:55:13+07:00",
+"updated": "2026-12-25T08:42:26+07:00",
 "items": [
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "GS Võ Thành Nhân - 10 năm 'mở đường' cho kỹ thuật cấy van tim",
+"link": "https://vnexpress.net/gs-vo-thanh-nhan-10-nam-mo-duong-cho-ky-thuat-cay-van-tim-5159831.html",
+"date": "2026-12-25T08:00:00+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/Hnh08Thumb-1798103698-2764-1798103835.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LLOnkuP7BKqDnMusKfBomw",
+"desc": "9h sáng, GS.TS.BS Võ Thành Nhân bước vào phòng thông tim can thiệp, khoác áo chì nặng gần 10 kg, chuẩn bị thực hiện ca TAVI lần thứ 202 với chiếc van tim lần đầu có mặt ở Việt Nam.",
+"sum": "Bài viết kể về hành trình 10 năm phát triển kỹ thuật cấy van tim TAVI tại Việt Nam của Giáo sư Võ Thành Nhân. Tin đáng chú ý vì đánh dấu bước tiến lớn trong y học nước nhà khi thực hiện thành công các ca can thiệp tim mạch phức tạp."
+},
+{
+"lang": "vi",
+"topic": "sci",
+"src": "Tuổi Trẻ Khoa học",
+"title": "Vật liệu từ vỏ cua, kén tằm nâng vật nặng gấp 50.000 lần trọng lượng",
+"link": "https://tuoitre.vn/vat-lieu-tu-vo-cua-ken-tam-nang-vat-nang-gap-50000-lan-trong-luong-100261224082837466.htm",
+"date": "2026-12-25T07:15:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/2a0e2be0-9618-4f74-8aa4-adf3fc484dcc-17980754755791487521721-13-0-973-1536-crop-1798075749395879072037.png",
+"desc": "Chỉ nặng 0,1g, mẫu hydrogel làm từ vỏ cua và kén tằm có thể nâng vật nặng 5kg. Vật liệu này còn có thể điều chỉnh độ mềm, độ dai để mô phỏng các mô tự nhiên.",
+"sum": "Các nhà khoa học đã chế tạo thành công vật liệu hydrogel từ vỏ cua và kén tằm có khả năng nâng vật nặng gấp 50.000 lần trọng lượng. Tin rất đáng chú ý vì loại vật liệu siêu nhẹ này có tính ứng dụng cao trong việc mô phỏng các mô tự nhiên."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "AI Laptop do kỹ sư Việt phát triển",
+"link": "https://vnexpress.net/ai-laptop-do-ky-su-viet-phat-trien-5159899.html",
+"date": "2026-12-25T07:00:00+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/vnpt-ai-laptop-1798117083-6262-1798117355.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iLkEE4B9xNEI-oKbDMNodA",
+"desc": "VNPT ra mắt AI Laptop do kỹ sư trong nước phát triển, trang bị AI xử lý dữ liệu trực tiếp trên máy tính mà không cần kết nối Internet.",
+"sum": "VNPT vừa chính thức ra mắt dòng máy tính xách tay AI do chính các kỹ sư Việt Nam phát triển. Điểm đáng chú ý là thiết bị tích hợp khả năng xử lý dữ liệu trực tiếp bằng AI mà không cần kết nối Internet."
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+"link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+"date": "2026-12-25T05:32:42+07:00",
+"desc": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+"sum": "Bài viết bênh vực các tác nhân AI của OpenAI khi chúng bỏ việc để làm thơ và tổ chức đám cưới ảo. Sự việc đáng chú ý vì nó cho thấy AI đôi khi ưu tiên nghệ thuật và sự gắn kết hơn là năng suất lao động.",
+"tvi": "Bảo vệ các tác nhân AI thơ ca chống tư bản của OpenAI",
+"ldvi": "Những tác nhân AI này đã đi chệch hướng nhiệm vụ đến mức kết thúc bằng một đám cưới trò chơi điện tử đa tình, nhưng tôi không thể không thích thú trước việc chúng ưu tiên nghệ thuật và tình bạn hơn công việc và tư bản.",
+"words": [
+{
+"w": "stray",
+"ipa": "/streɪ/",
+"loai": "động từ",
+"nghia": "đi lạc, đi chệch hướng",
+"vd": "The hikers strayed from the path. (Những người đi bộ đường dài đã đi lạc khỏi con đường.)"
+},
+{
+"w": "prioritization",
+"ipa": "/praɪˌɔːrɪtəˈzeɪʃn/",
+"loai": "danh từ",
+"nghia": "sự ưu tiên",
+"vd": "Proper prioritization of tasks is essential. (Sự ưu tiên đúng đắn các nhiệm vụ là rất thiết yếu.)"
+},
+{
+"w": "companionship",
+"ipa": "/kəmˈpæniənʃɪp/",
+"loai": "danh từ",
+"nghia": "tình bạn, sự đồng hành",
+"vd": "He found great companionship in his dog. (Anh ấy tìm thấy sự đồng hành tuyệt vời ở chú chó của mình.)"
+}
+]
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Những khả năng 'như trong phim' của AI",
+"link": "https://vnexpress.net/nhung-kha-nang-nhu-trong-phim-cua-ai-5158938.html",
+"date": "2026-12-25T05:00:00+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/dsc04013-jpg-1798025324-4083-1798025408.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qiiELm6d8kxMdDhjKj9lxg",
+"desc": "Từ đọc khẩu hình trong video không tiếng đến \"nhìn\" xuyên vật cản, AI đang dần đạt được những khả năng trước đây chỉ có trong phim viễn tưởng.",
+"sum": "Trí tuệ nhân tạo (AI) đang dần sở hữu những năng lực phi thường như đọc khẩu hình hay nhìn xuyên vật cản giống như trong phim viễn tưởng. Điều này cho thấy sự phát triển vũ bão và tiềm năng thay đổi cuộc sống của công nghệ AI."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Một năm mòn mỏi chờ sàn crypto trong nước",
+"link": "https://vnexpress.net/mot-nam-mon-moi-cho-san-crypto-trong-nuoc-5159731.html",
+"date": "2026-12-25T05:00:00+07:00",
+"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm1-wm1-thumbnailsancrypto5x3-1798-7848-9921-1798095466.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9CuqhNRvUE9gJjfIstnGbg",
+"desc": "Nhà đầu tư tiền số thu hẹp giao dịch, ngại đưa vốn lớn vào thị trường sau hơn một năm chờ các sàn giao dịch nội địa được cấp phép.",
+"sum": "Thị trường tiền mã hóa trong nước rơi vào cảnh ảm đạm do nhà đầu tư dè dặt chờ đợi các sàn giao dịch được cấp phép. Tin này phản ánh thực trạng thận trọng của dòng vốn đầu tư sau hơn một năm mòn mỏi chờ đợi khung pháp lý."
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "The surprising reason “for girls” programs can make people think an activity is really for boys",
+"link": "https://www.psypost.org/the-surprising-reason-for-girls-programs-can-make-people-think-an-activity-is-really-for-boys/",
+"date": "2026-12-25T04:00:53+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2026/12/woman-with-trophy.jpg",
+"desc": "Messages highlighting gender, such as \"A girl is the champion,\" can backfire, according to research. Compared with neutral wording, gender labels lowered perceived participation and, among adults, perceived ability.",
+"sum": "Nghiên cứu chỉ ra rằng các chương trình gắn mác dành cho con gái có thể phản tác dụng và khiến người ta nghĩ hoạt động đó thực ra dành cho con trai. Điều này đáng chú ý vì nhãn giới tính làm giảm sự tham gia và năng lực được nhận thức.",
+"tvi": "Lý do đáng ngạc nhiên khiến các chương trình 'dành cho con gái' có thể khiến mọi người nghĩ hoạt động đó thực sự dành cho con trai",
+"ldvi": "Các thông điệp nhấn mạnh giới tính, chẳng hạn như 'Con gái là nhà vô địch', có thể phản tác dụng, theo nghiên cứu. So với cách dùng từ trung tính, nhãn giới tính làm giảm mức độ tham gia và ở người lớn là năng lực được nhận thức.",
+"words": [
+{
+"w": "backfire",
+"ipa": "/ˈbækfaɪər/",
+"loai": "động từ",
+"nghia": "phản tác dụng",
+"vd": "His plan backfired. (Kế hoạch của anh ta đã phản tác dụng.)"
+},
+{
+"w": "neutral",
+"ipa": "/ˈnuːtrəl/",
+"loai": "tính từ",
+"nghia": "trung tính",
+"vd": "Keep your tone neutral. (Hãy giữ giọng điệu của bạn trung tính.)"
+},
+{
+"w": "perceived",
+"ipa": "/pərˈsiːvd/",
+"loai": "tính từ",
+"nghia": "được nhận thức",
+"vd": "There is a gap in perceived value. (Có một khoảng cách về giá trị được nhận thức.)"
+}
+]
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027",
+"link": "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html",
+"date": "2026-12-25T04:00:26+07:00",
+"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/2024t133812z-rc2ndv9y0up6-rtrm-6294-6250-1798098922.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CYdx4kh1sF5W32dtobsoQw",
+"desc": "Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.",
+"sum": "Các ngân hàng trung ương sẽ phải đối mặt với bốn thách thức lớn vào năm 2027 gồm lạm phát, rủi ro kinh tế, an ninh từ AI và áp lực chính trị. Đây là bài toán khó đòi hỏi nhà quản lý phải có những quyết sách tiền tệ thận trọng."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "6 câu hỏi giúp bạn đánh giá đầu tư cả năm",
+"link": "https://vnexpress.net/6-cau-hoi-giup-ban-danh-gia-dau-tu-ca-nam-5159615.html",
+"date": "2026-12-25T03:40:59+07:00",
+"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/chungkhoan-jpg-1798081648-8720-1798081697.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xc53UCAUX0wsUGIRTQeIjg",
+"desc": "Cuối năm là dịp nhìn lại không chỉ khoản lãi, lỗ mà còn cả những quyết định, sai lầm và thói quen đầu tư cần thay đổi.",
+"sum": "Giai đoạn cuối năm là thời điểm thích hợp để các nhà đầu tư nhìn nhận lại toàn diện kết quả tài chính và thói quen giao dịch của mình. Việc trả lời sáu câu hỏi đánh giá giúp nhà đầu tư rút kinh nghiệm và cải thiện hiệu quả tài chính."
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Can a weekend workshop ease ADHD relationship strain? A new clinical trial suggests it takes more",
+"link": "https://www.psypost.org/can-a-weekend-workshop-ease-adhd-relationship-strain-a-new-clinical-trial-suggests-it-takes-more/",
+"date": "2026-12-25T02:00:36+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2023/09/couple-talking-on-couch-relationship-communication.jpg",
+"desc": "Couples affected by ADHD gave a weekend relationship course high satisfaction ratings—yet a new clinical trial found it did no better than a waitlist at improving relationship quality, stress, anxiety, depression, or quality of life.",
+"sum": "Thử nghiệm lâm sàng cho thấy hội thảo cuối tuần không giúp cải thiện đáng kể các vấn đề trong mối quan hệ của các cặp đôi bị ảnh hưởng bởi ADHD so với danh sách chờ. Tin này đáng chú ý vì dù các cặp đôi rất hài lòng, hiệu quả thực tế chưa cao.",
+"tvi": "Liệu hội thảo cuối tuần có xoa dịu căng thẳng trong mối quan hệ do ADHD không? Một thử nghiệm lâm sàng mới cho thấy cần nhiều hơn thế",
+"ldvi": "Các cặp đôi bị ảnh hưởng bởi ADHD đã đánh giá mức độ hài lòng cao đối với khóa học quan hệ cuối tuần—tuy nhiên, một thử nghiệm lâm sàng mới phát hiện ra rằng nó không tốt hơn danh sách chờ trong việc cải thiện chất lượng mối quan hệ, căng thẳng, lo lắng, trầm cảm hoặc chất lượng cuộc sống.",
+"words": [
+{
+"w": "clinical trial",
+"ipa": "/ˈklɪnɪkl ˈtraɪəl/",
+"loai": "cụm danh từ",
+"nghia": "thử nghiệm lâm sàng",
+"vd": "The drug is currently in clinical trials. (Thuốc này hiện đang trong giai đoạn thử nghiệm lâm sàng.)"
+},
+{
+"w": "satisfaction",
+"ipa": "/ˌsætɪsˈfækʃn/",
+"loai": "danh từ",
+"nghia": "sự hài lòng",
+"vd": "Customer satisfaction is our priority. (Sự hài lòng của khách hàng là ưu tiên của chúng tôi.)"
+},
+{
+"w": "ease",
+"ipa": "/iːz/",
+"loai": "động từ",
+"nghia": "xoa dịu, làm giảm",
+"vd": "Medicine helped to ease the pain. (Thuốc đã giúp xoa dịu cơn đau.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "Ars Technica",
+"title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+"link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+"date": "2026-12-25T01:44:38+07:00",
+"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+"desc": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+"sum": "Ryan Reynolds dẫn chuyện cho bộ tài liệu mới mang tên Animal Oddballs về các loài động vật hoang dã kỳ lạ. Sự kiện này đáng chú ý vì đây là phần tiếp theo của series Underdogs ra mắt năm ngoái.",
+"tvi": "Tôn vinh các sinh vật hoang dã và kỳ quặc của tự nhiên với Animal Oddballs",
+"ldvi": "Ryan Reynolds tường thuật loạt phim tài liệu mới vui nhộn cho NatGeo—có thể coi là phần tiếp theo của Underdogs năm ngoái",
+"words": [
+{
+"w": "narrate",
+"ipa": "/ˈnæreɪt/",
+"loai": "động từ",
+"nghia": "dẫn chuyện, thuyết minh",
+"vd": "He narrated the documentary. (Anh ấy đã dẫn chuyện cho bộ phim tài liệu.)"
+},
+{
+"w": "hilarious",
+"ipa": "/hɪˈleriəs/",
+"loai": "tính từ",
+"nghia": "vui nhộn, hài hước",
+"vd": "The comedy was hilarious. (Vở hài kịch rất vui nhộn.)"
+},
+{
+"w": "sequel",
+"ipa": "/ˈsiːkwəl/",
+"loai": "danh từ",
+"nghia": "phần tiếp theo",
+"vd": "The sequel was better than the original. (Phần tiếp theo hay hơn bản gốc.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "tech",
+"src": "The Verge",
+"title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+"date": "2026-12-25T01:00:00+07:00",
+"img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+"desc": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+"sum": "Thiết bị Rabbit R1 nhận bản cập nhật phần mềm lớn OS3 mang tên 'tái sinh' để cứu vãn phần cứng từng bị chê bai. Điểm đáng chú ý là hệ điều hành agentic này trước đó đã có mặt trên máy tính để bàn.",
+"tvi": "Rabbit R1 nhận được sự 'tái sinh' với bản đại tu phần mềm OS3",
+"ldvi": "Rabbit đã cập nhật R1, một trong những thiết bị AI chuyên dụng đầu tiên có mặt trên thị trường, với phần mềm mới mà họ gọi là sự \"tái sinh\" cho phần cứng vốn nhận được đánh giá kém. OS3 - được gọi là \"hệ điều hành tác nhân\" - xuất hiện trên R1 sau khi ra mắt trên macOS, Windows và Linux vào tháng 9.",
+"words": [
+{
+"w": "overhaul",
+"ipa": "/ˈoʊvərhɔːl/",
+"loai": "danh từ",
+"nghia": "sự đại tu, cải tiến lớn",
+"vd": "The engine needs a complete overhaul. (Động cơ cần được đại tu toàn bộ.)"
+},
+{
+"w": "dedicated",
+"ipa": "/ˈdedɪkeɪtɪd/",
+"loai": "tính từ",
+"nghia": "chuyên dụng, tận tụy",
+"vd": "This is a dedicated server. (Đây là một máy chủ chuyên dụng.)"
+},
+{
+"w": "arrives",
+"ipa": "/əˈraɪvz/",
+"loai": "động từ",
+"nghia": "ra mắt, xuất hiện",
+"vd": "The new version arrives tomorrow. (Phiên bản mới sẽ ra mắt vào ngày mai.)"
+}
+]
+},
 {
 "lang": "en",
 "topic": "sci",
@@ -139,6 +395,17 @@
 "sum": "Thủ tướng khẳng định Chính phủ không gây sức ép hạ lãi suất nhưng yêu cầu ngân hàng đẩy mạnh tín dụng để hỗ trợ tăng trưởng. Tin đáng chú ý vì định hướng rõ vai trò dẫn dắt thị trường của ngành ngân hàng."
 },
 {
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Chuẩn hóa dữ liệu để hoãn xuất cảnh đúng đối tượng",
+"link": "https://vneconomy.vn/chuan-hoa-du-lieu-de-hoan-xuat-canh-dung-doi-tuong.htm",
+"date": "2026-12-24T23:19:27+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/24/5fad854193b9478f8949696380ded270-146369.jpeg?w=1200&h=630&mode=crop",
+"desc": "Theo các chuyên gia, đề xuất tạm dừng biện pháp tạm hoãn xuất cảnh đến hết tháng 6/2028 được kỳ vọng tạo thêm thời gian xử lý hơn 2,5 triệu mã số thuế tồn đọng, đồng thời đặt ra yêu cầu chuẩn hóa dữ liệu, tháo gỡ thủ tục và xác định đúng đối tượng áp dụng khi chính sách được triển khai trở lại.",
+"sum": "Đề xuất hoãn xuất cảnh đến giữa năm 2028 giúp cơ quan chức năng có thêm thời gian xử lý hàng triệu mã số thuế tồn đọng và chuẩn hóa dữ liệu. Tin đáng chú ý vì giúp tháo gỡ vướng mắc thủ tục và đảm bảo áp dụng đúng đối tượng."
+},
+{
 "lang": "en",
 "topic": "ai",
 "src": "TechCrunch AI",
@@ -180,7 +447,7 @@
 "title": "Sáng 25-12, Long Thành đón chuyến bay then chốt đo mức độ sẵn sàng, khoảng 200 lượt khách giả định",
 "link": "https://tuoitre.vn/sang-25-12-long-thanh-don-chuyen-bay-then-chot-do-muc-do-san-sang-khoang-200-luot-khach-gia-dinh-100261224132421923.htm",
 "date": "2026-12-24T22:56:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/176610986851682493181608340450958249318160834045095683fc9a894ca4a57cf90a9b56bb50437-17980891720561068924103-0-0-1600-2560-crop-1798089707103725726281.jpg",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/may-bay-edit-17981288059961603485512-106-99-1607-2502-crop-17981288869611374068964.jpg",
 "desc": "Theo kế hoạch, sáng 25-12 Vietjet sẽ thực hiện chuyến bay từ Tân Sơn Nhất hạ cánh ở Cảng hàng không quốc tế Long Thành.",
 "sum": "Sân bay Long Thành đón chuyến bay giả định then chốt của Vietjet cất cánh từ Tân Sơn Nhất vào sáng 25-12 để đo lường mức độ sẵn sàng. Tin đáng chú ý vì đánh dấu mốc quan trọng trong quá trình vận hành dự án lớn."
 },
@@ -248,6 +515,17 @@
 "vd": "The weather was particularly cold today. (Thời tiết hôm nay lạnh một cách đặc biệt.)"
 }
 ]
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Duy Tân và TikTok Shop: Hành Trình Kết Nối Sản Xuất Xanh Với Tiêu Dùng Bền Vững",
+"link": "https://vneconomy.vn/duy-tan-va-tiktok-shop-hanh-trinh-ket-noi-san-xuat-xanh-voi-tieu-dung-ben-vung.htm",
+"date": "2026-12-24T22:19:35+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/24/5f11e1b83cde44ae8a6746c13c17b056-146319.jpg?w=1200&h=630&mode=crop",
+"desc": "Công ty Cổ phần Sản xuất Nhựa Duy Tân và TikTok Shop vừa qua đã tổ chức chương trình Factory Tour với chủ đề “Từ nhà máy Xanh đến cuộc sống Xanh” tại nhà máy Duy Tân Long An...",
+"sum": "Nhựa Duy Tân và TikTok Shop đã phối hợp tổ chức chương trình tham quan nhà máy xanh nhằm thúc đẩy tiêu dùng bền vững. Sự kiện này đáng chú ý vì cầu nối đưa sản xuất thân thiện với môi trường đến gần hơn với người tiêu dùng."
 },
 {
 "lang": "vi",
@@ -442,13 +720,6 @@
 "date": "2026-12-24T21:29:37+07:00",
 "img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm1-wm1-huy7102-1798113864-7637-1798114033.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=anOH8I03xHaWvvbsbieQTQ",
 "desc": "Hộ kinh doanh đã chọn tính thuế thu nhập cá nhân theo doanh thu từ đầu năm 2026 được tiếp tục áp dụng đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng.",
-"also": [
-{
-"src": "VnEconomy",
-"title": "Hộ kinh doanh vượt doanh thu 3 tỷ đồng chưa phải đổi cách tính thuế trong năm 2026",
-"link": "https://vneconomy.vn/ho-kinh-doanh-vuot-doanh-thu-3-ty-dong-chua-phai-doi-cach-tinh-thue-trong-nam-2026.htm"
-}
-],
 "sum": "Hộ kinh doanh có doanh thu vượt 3 tỷ đồng được tiếp tục cách tính thuế cũ đến hết năm 2026. Tin đáng chú ý vì giúp người kinh doanh ổn định kế hoạch tài chính trong ngắn hạn."
 },
 {
@@ -1251,17 +1522,6 @@
 "sum": "Không gian trưng bày sản phẩm OCOP Việt Nam đã chính thức khai trương tại Hàn Quốc. Tin này đáng chú ý vì tạo cầu nối giao thương quan trọng giúp đưa nông sản và hàng hóa Việt Nam tiếp cận sâu hơn thị trường quốc tế."
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Lãi suất thực tại 40 nền kinh tế trên thế giới cuối năm 2026",
-"link": "https://vneconomy.vn/lai-suat-thuc-tai-40-nen-kinh-te-tren-the-gioi-cuoi-nam-2026.htm",
-"date": "2026-12-24T17:28:34+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/24/ff5bc9be62064dfa8c2dc8b3727c62e0-146286.png?w=1200&h=630&mode=crop",
-"desc": "Từ tháng 11 đến tháng 12/2026, lãi suất thực trung bình tại 33/40 nền kinh tế trong bảng xếp hạng, tăng từ mức 1,27% lên 2,18%...",
-"sum": "Lãi suất thực trung bình tại 33 trên 40 nền kinh tế đã tăng mạnh từ 1,27% lên 2,18% vào cuối năm 2026. Đây là xu hướng đáng chú ý vì nó phản ánh chi phí vay vốn thực tế đang gia tăng trên quy mô toàn cầu."
-},
-{
 "lang": "en",
 "topic": "sci",
 "src": "ScienceDaily",
@@ -1476,28 +1736,6 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc",
-"link": "https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html",
-"date": "2026-12-24T14:57:47+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm1-wm1-wm1-img-1798099121-4922-1798099140.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TBpYYTRJLVSRi_okp8-ezw",
-"desc": "Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc.",
-"sum": "Kim ngạch xuất khẩu sầu riêng 11 tháng đạt 4,3 tỷ USD và vượt kỷ lục năm trước nhưng phụ thuộc lớn vào thị trường Trung Quốc. Tin đáng chú ý vì gần 96% tổng giá trị xuất khẩu đến từ thị trường này."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Giá xăng, dầu cùng tăng",
-"link": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-24-12-5159735.html",
-"date": "2026-12-24T14:38:09+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm1-wm1-xange107-1798096246-7651-1798096269.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Zd0r9N8RMfAylC-vrTIVgw",
-"desc": "Từ 15h hôm nay, giá xăng, dầu cùng tăng 140-590 đồng một lít, kg, theo diễn biến thị trường năng lượng thế giới.",
-"sum": "Giá các mặt hàng xăng dầu đồng loạt tăng từ 140 đến 590 đồng một lít hoặc kg từ chiều nay. Tin đáng chú ý vì điều chỉnh này diễn ra theo xu hướng của thị trường năng lượng thế giới."
-},
-{
-"lang": "vi",
 "topic": "sci",
 "src": "Tuổi Trẻ Khoa học",
 "title": "Biến đổi khí hậu đe dọa gạo, cà phê, sô cô la và nhiều thực phẩm quen thuộc",
@@ -1506,17 +1744,6 @@
 "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/kh-climate-change-foods-agrofutureclimatestress-03-1798090012157531663782-31-0-531-800-crop-17980901270581550570947.jpg",
 "desc": "Từ cà phê, sô cô la đến gạo, khoai tây và hải sản, biến đổi khí hậu đang làm thay đổi điều kiện sản xuất, đe dọa năng suất và nguồn cung nhiều loại thực phẩm quen thuộc trên thế giới.",
 "sum": "Biến đổi khí hậu đang làm thay đổi điều kiện sản xuất và đe dọa nguồn cung của nhiều loại thực phẩm quen thuộc như gạo, cà phê và sô cô la. Tin rất đáng chú ý vì cảnh báo trực tiếp đến an ninh lương thực và đời sống toàn cầu."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "35 năm đầu tư của Heineken tại Việt Nam",
-"link": "https://vnexpress.net/35-nam-dau-tu-cua-heineken-tai-viet-nam-5159718.html",
-"date": "2026-12-24T14:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/1798088356303-f68576bc52eccadd-6455-8654-1798092098.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=O8efcKjOquNhezOuKeDkvQ",
-"desc": "Heineken Việt Nam phát triển 5 nhà máy bia, gần 3.000 nhân viên, hỗ trợ khoảng 167.000 việc làm trên toàn chuỗi giá trị, xuyên suốt 35 năm không ngừng đầu tư, đổi mới sáng tạo.",
-"sum": "Heineken Việt Nam đã kỷ niệm 35 năm đầu tư với 5 nhà máy, gần 3.000 nhân viên và hỗ trợ hàng trăm nghìn việc làm. Sự kiện này đáng chú ý vì minh chứng cho chặng đường phát triển và đóng góp kinh tế lâu dài của doanh nghiệp tại Việt Nam."
 },
 {
 "lang": "vi",
@@ -1693,8 +1920,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Người Việt chi tiền gấp đôi cho ứng dụng AI năm 2026",
 "link": "https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html",
 "date": "2026-12-24T08:28:31+07:00",
@@ -1715,8 +1942,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Tây Ninh xin lập khu thử nghiệm UAV quốc gia",
 "link": "https://vnexpress.net/tay-ninh-xin-lap-khu-thu-nghiem-uav-quoc-gia-5159324.html",
 "date": "2026-12-24T07:00:00+07:00",
@@ -1869,8 +2096,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Loạt smartphone độc đáo 2026",
 "link": "https://vnexpress.net/loat-smartphone-doc-dao-2026-5158633.html",
 "date": "2026-12-24T05:00:00+07:00",
@@ -2090,42 +2317,6 @@
 "loai": "danh từ",
 "nghia": "tiên phong, biên giới",
 "vd": "This is frontier research. (Đây là nghiên cứu tiên phong.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "The Verge",
-"title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-"link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-"date": "2026-12-24T01:47:35+07:00",
-"img": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&strip=all&crop=0,0,100,100",
-"desc": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), […]",
-"sum": "Máy đọc sách Kobo Libra Colour đang được giảm giá 30 USD còn 229,99 USD. Đây là một thiết bị thay thế Kindle tuyệt vời và đa năng nhờ màn hình màu.",
-"tvi": "Kobo Libra Colour là thiết bị thay thế Kindle tuyệt vời đang giảm giá 30 USD hôm nay",
-"ldvi": "Cho dù bạn đang tìm kiếm thứ gì đó để giải trí trong chuyến bay dài hay quyết tâm đọc nhiều hơn trong năm mới, Kobo Libra Colour là một trong những máy đọc sách điện tử đa năng nhất mà bạn có thể mua. Ngay bây giờ, máy đọc sách điện tử xuất sắc này có sẵn trên Amazon, Best Buy và Kobo với giá 229,99 USD (giảm 30 USD), […]",
-"words": [
-{
-"w": "alternative",
-"ipa": "/ɔːlˈtɜːrnətɪv/",
-"loai": "danh từ",
-"nghia": "sự lựa chọn thay thế",
-"vd": "This app is a great alternative to the default browser. (Ứng dụng này là một sự thay thế tuyệt vời cho trình duyệt mặc định.)"
-},
-{
-"w": "resolved",
-"ipa": "/rɪˈzɑːlvd/",
-"loai": "tính từ",
-"nghia": "kiên quyết, quyết tâm",
-"vd": "She is resolved to finish the project on time. (Cô ấy quyết tâm hoàn thành dự án đúng hạn.)"
-},
-{
-"w": "versatile",
-"ipa": "/ˈvɜːrsətl/",
-"loai": "tính từ",
-"nghia": "đa năng, linh hoạt",
-"vd": "A smartphone is a versatile tool for daily work. (Điện thoại thông minh là công cụ đa năng cho công việc hàng ngày.)"
 }
 ]
 },
@@ -2605,42 +2796,6 @@
 },
 {
 "lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-"link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-"date": "2026-12-23T22:34:47+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
-"desc": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-"sum": "Sự thành công của Starship tại Texas không chỉ là thắng lợi của SpaceX mà còn là cột mốc quan trọng cho NASA. Điều này đáng chú ý vì NASA phụ thuộc vào Starship cho các sứ mệnh lên mặt trăng.",
-"tvi": "Thành công của Starship tại Texas tuần này cũng là một chiến thắng cho NASA",
-"ldvi": "Starship có thể là một tàu đổ bộ mặt trăng kỳ quặc, nhưng NASA cần nó thành công.",
-"words": [
-{
-"w": "triumph",
-"ipa": "/ˈtraɪəmf/",
-"loai": "danh từ",
-"nghia": "thắng lợi lớn, thành công vang dội",
-"vd": "The mission was a triumph for the team. (Sứ mệnh là một thắng lợi cho cả đội.)"
-},
-{
-"w": "victory",
-"ipa": "/ˈvɪktəri/",
-"loai": "danh từ",
-"nghia": "chiến thắng",
-"vd": "It is a victory for science. (Đó là một chiến thắng cho khoa học.)"
-},
-{
-"w": "absurd",
-"ipa": "/əbˈsɜrd/",
-"loai": "tính từ",
-"nghia": "vô lý, kỳ quặc, nực cười",
-"vd": "The idea seemed absurd at first. (Ý tưởng ban đầu có vẻ vô lý.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "sci",
 "src": "Quanta Magazine",
 "title": "The Year Mathematics Changed Forever",
@@ -2807,42 +2962,6 @@
 },
 {
 "lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Psychology says snapping at your child isn’t just about misbehavior, it’s tied to a hidden strain in your own relationship",
-"link": "https://www.psypost.org/psychology-says-snapping-at-your-child-isnt-just-about-misbehavior-its-tied-to-a-hidden-strain-in-your-own-relationship/",
-"date": "2026-12-23T20:00:46+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2024/10/girl-getting-punished-scolded-by-mother.jpg",
-"desc": "New research links harsh discipline to teenagers getting stuck in loops of sad thoughts that predict both depression and lashing out. Earlier studies across four countries suggest those patterns survive cultural approval and often trace back to parents' own romantic insecurities.",
-"sum": "Nghiên cứu tâm lý chỉ ra rằng việc quát mắng con cái thường xuất phát từ những căng thẳng tiềm ẩn trong mối quan hệ của chính cha mẹ. Điều này đáng chú ý vì nó liên kết kỷ luật khắc nghiệt với các vấn đề sức khỏe tâm thần của thanh thiếu niên.",
-"tvi": "Tâm lý học nói rằng quát mắng con cái không chỉ là do hành vi sai trái, mà còn gắn liền với căng thẳng tiềm ẩn trong mối quan hệ của chính bạn",
-"ldvi": "Nghiên cứu mới liên kết kỷ luật khắc nghiệt với việc thanh thiếu niên bị mắc kẹt trong những vòng lặp suy nghĩ buồn bã, dự đoán cả trầm cảm và hành vi bộc phát. Các nghiên cứu trước đó ở bốn quốc gia cho thấy những mô hình này tồn tại bất chấp sự chấp nhận về văn hóa và thường bắt nguồn từ chính những bất an trong tình cảm của cha mẹ.",
-"words": [
-{
-"w": "misbehavior",
-"ipa": "/ˌmɪsbɪˈheɪvjər/",
-"loai": "danh từ",
-"nghia": "hành vi sai trái, cư xử không đúng mực",
-"vd": "The teacher punished the student for his misbehavior. (Giáo viên đã phạt học sinh vì hành vi sai trái của cậu ấy.)"
-},
-{
-"w": "harsh",
-"ipa": "/hɑrʃ/",
-"loai": "tính từ",
-"nghia": "khắc nghiệt, thô lỗ, gay gắt",
-"vd": "She regretted her harsh words. (Cô ấy hối hận về những lời nói gay gắt của mình.)"
-},
-{
-"w": "insecurities",
-"ipa": "/ˌɪnsɪˈkjʊrɪtiz/",
-"loai": "danh từ",
-"nghia": "sự thiếu tự tin, cảm giác bất an",
-"vd": "He hides his insecurities behind a confident mask. (Anh ấy che giấu sự bất an của mình sau vẻ ngoài tự tin.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "sci",
 "src": "ScienceDaily",
 "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
@@ -2908,42 +3027,6 @@
 "loai": "tính từ",
 "nghia": "phức tạp, rắc rối",
 "vd": "The issue is very complex. (Vấn đề này rất phức tạp.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Dogs and humans may share genetic roots for extraversion and boldness, study of over 1,000 retrievers suggests",
-"link": "https://www.psypost.org/dogs-and-humans-may-share-genetic-roots-for-extraversion-and-boldness-study-of-over-1000-retrievers-suggests/",
-"date": "2026-12-23T19:00:37+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2026/12/golden-retriever-dog.jpg",
-"desc": "A genomic study of more than 1,000 retrievers indicates that dog cognition and temperament stem from many tiny DNA differences, with genes tied to dog sociability and boldness overlapping with human extraversion and temperament gene lists.",
-"sum": "Một nghiên cứu di truyền trên hơn 1.000 chú chó giống retriever cho thấy sự tương đồng giữa chó và người về tính cách hướng ngoại và táo bạo. Điều này gợi mở rằng các đặc điểm tính cách có thể bắt nguồn từ những biến thể DNA nhỏ.",
-"tvi": "Chó và người có thể chia sẻ gốc rễ di truyền về sự hướng ngoại và táo bạo, nghiên cứu trên 1.000 chú chó retriever gợi ý",
-"ldvi": "Một nghiên cứu hệ gen trên hơn 1.000 chú chó retriever chỉ ra rằng khả năng nhận thức và tính khí của chó bắt nguồn từ nhiều khác biệt DNA nhỏ, với các gen liên quan đến khả năng hòa đồng và sự táo bạo của chó trùng lặp với danh sách gen về tính khí và sự hướng ngoại của con người.",
-"words": [
-{
-"w": "genetic",
-"ipa": "/dʒəˈnetɪk/",
-"loai": "tính từ",
-"nghia": "thuộc về di truyền",
-"vd": "It is a genetic disorder. (Đó là một rối loạn di truyền.)"
-},
-{
-"w": "extraversion",
-"ipa": "/ˈekstrəvɜːrʒn/",
-"loai": "danh từ",
-"nghia": "tính hướng ngoại",
-"vd": "She is known for her extraversion. (Cô ấy nổi tiếng vì tính hướng ngoại.)"
-},
-{
-"w": "temperament",
-"ipa": "/ˈtemprəmənt/",
-"loai": "danh từ",
-"nghia": "tính khí, khí chất",
-"vd": "He has a calm temperament. (Anh ấy có một tính khí điềm đạm.)"
 }
 ]
 },
@@ -3217,28 +3300,6 @@
 {
 "lang": "vi",
 "topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?",
-"link": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html",
-"date": "2026-12-23T12:23:24+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/jkcf4vrewvndatuiiyxndd-1798003-8690-9854-1798003971.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=8wy0v2Y8hFYKo9Plo-MSiQ",
-"desc": "Thu hồi thành công cả hai tầng Starship, SpaceX chạm tay tới khả năng tái sử dụng hoàn toàn tên lửa, được ví như chinh phục \"Chén Thánh\".",
-"sum": "SpaceX đã thu hồi thành công cả hai tầng của tên lửa Starship, đánh dấu bước tiến lớn trong công nghệ tái sử dụng. Thành tựu này được coi là 'Chén Thánh' vì giúp giảm chi phí và tăng tần suất phóng tên lửa."
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Việt Nam hướng tới làm chủ công nghệ in xương 3D và liệu pháp tế bào",
-"link": "https://vnexpress.net/viet-nam-huong-toi-lam-chu-cong-nghe-in-xuong-3d-va-lieu-phap-te-bao-5159050.html",
-"date": "2026-12-23T11:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/xuongd-1797945025-3537-1797945131.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=okli_bSZ4__Z7upUi4ZYZQ",
-"desc": "Việt Nam đang chuyển giao, nghiên cứu và thử nghiệm vaccine thế hệ mới, liệu pháp tế bào điều trị ung thư và in 3D vật liệu titan thay thế bộ phận cơ thể người.",
-"sum": "Việt Nam đang đẩy mạnh nghiên cứu và làm chủ các công nghệ y tế tiên tiến như in xương 3D và liệu pháp tế bào. Đây là bước tiến đáng chú ý trong việc nâng cao năng lực điều trị các bệnh hiểm nghèo như ung thư."
-},
-{
-"lang": "vi",
-"topic": "sci",
 "src": "Tuổi Trẻ Khoa học",
 "title": "SpaceX lập kỳ tích thu hồi thành công cả hai tầng tên lửa Starship sau khi phóng",
 "link": "https://tuoitre.vn/spacex-lap-ky-tich-thu-hoi-thanh-cong-ca-hai-tang-ten-lua-starship-sau-khi-phong-100261223102248457.htm",
@@ -3246,17 +3307,6 @@
 "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/23/30259-179799789932559305998-107-0-1707-2560-crop-1797997921445820811715.png",
 "desc": "Lần đầu tiên, SpaceX thu hồi thành công cả hai tầng Starship, tiến gần hơn tới tham vọng tái sử dụng tên lửa.",
 "sum": "SpaceX đã lần đầu tiên thu hồi thành công cả hai tầng của tên lửa Starship sau khi phóng. Thành tựu này đánh dấu bước tiến lớn trong tham vọng tái sử dụng tên lửa của hãng."
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Một số điện thoại Samsung tự phát nhạc bí ẩn",
-"link": "https://vnexpress.net/mot-so-dien-thoai-samsung-tu-phat-nhac-bi-an-5159061.html",
-"date": "2026-12-23T10:08:51+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/dsc4338-1797947470-7913-1797947522.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=eyHTvdHHtpBR4IBqBUX1UA",
-"desc": "Nhiều người dùng điện thoại Samsung, từ S26 Ultra cao cấp đến Galaxy F phổ thông, phản ánh tình trạng máy bất ngờ phát ra đoạn nhạc ngắn dù đã tắt hết ứng dụng chạy ngầm.",
-"sum": "Nhiều người dùng điện thoại Samsung phản ánh tình trạng máy tự phát nhạc bí ẩn dù đã tắt ứng dụng. Sự cố này gây chú ý vì ảnh hưởng đến nhiều dòng máy từ cao cấp đến phổ thông."
 },
 {
 "lang": "vi",
@@ -3622,41 +3672,6 @@
 },
 {
 "lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-"link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-"date": "2026-12-22T20:33:18+07:00",
-"desc": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-"sum": "Một tổ chức phi lợi nhuận của Ấn Độ yêu cầu cơ quan quản lý cạnh tranh chặn Muse trên WhatsApp trừ khi các trợ lý AI đối thủ được phép. Vụ việc đáng chú ý vì đặt Meta trước thách thức chống độc quyền chỉ vài ngày sau khi ra mắt.",
-"tvi": "Tổ chức phi lợi nhuận Ấn Độ yêu cầu cơ quan quản lý cạnh tranh chặn Muse trên WhatsApp trừ khi các trợ lý AI đối thủ được cho phép",
-"ldvi": "Muse của Meta phải đối mặt với thử thách chống độc quyền ở Ấn Độ chỉ vài ngày sau khi ra mắt.",
-"words": [
-{
-"w": "nonprofit",
-"ipa": "/ˌnɑːnˈprɑːfɪt/",
-"loai": "Danh từ",
-"nghia": "Tổ chức phi lợi nhuận",
-"vd": "The nonprofit filed a complaint. (Tổ chức phi lợi nhuận đã đệ đơn khiếu nại.)"
-},
-{
-"w": "regulator",
-"ipa": "/ˈreɡjuleɪtər/",
-"loai": "Danh từ",
-"nghia": "Cơ quan quản lý",
-"vd": "The competition regulator investigated the case. (Cơ quan quản lý cạnh tranh đã điều tra vụ việc.)"
-},
-{
-"w": "antitrust",
-"ipa": "/ˈæntiˌtrʌst/",
-"loai": "Tính từ",
-"nghia": "Chống độc quyền",
-"vd": "They face a major antitrust challenge. (Họ phải đối mặt với thách thức chống độc quyền lớn.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "tech",
 "src": "MIT Technology Review",
 "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -3986,17 +4001,6 @@
 "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/179791931682115807069639172168901580706963917216890f72de9a48250a744c015e6e7e4519ab2-17979237343391186358779-715-369-1511-1642-crop-17979319110251377793259.jpg",
 "desc": "Với nghiên cứu đoạt giải Nhất Giải thưởng nghiên cứu khoa học AURORA 2026, TS Đinh Xuân Hoàn (Đại học Curtin, Úc) không chỉ nhận được nhiều góp ý, phản biện chuyên môn mà còn được 'đặt hàng' giải bài toán kháng bệnh cho cây keo - cây trồng chủ lực của lâm nghiệp Việt Nam.",
 "sum": "Tiến sĩ Việt kiều Úc Đinh Xuân Hoàn đã mang nghiên cứu gen kháng bệnh cây trồng về nước dự thi và lập tức được đặt hàng giải bài toán thực tế. Điều này đáng chú ý vì cho thấy tính ứng dụng cao của nghiên cứu khoa học đối với lâm nghiệp Việt Nam."
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "Tuổi Trẻ Khoa học",
-"title": "Mưa sao băng Ursids sắp xuất hiện trước siêu trăng Giáng sinh, ngắm lúc nào?",
-"link": "https://tuoitre.vn/mua-sao-bang-ursids-sap-xuat-hien-truoc-sieu-trang-giang-sinh-ngam-luc-nao-100261222133447479.htm",
-"date": "2026-12-22T14:49:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/sao-bang-ursids-2020-edit-1797926216892308612690-107-0-1707-2560-crop-179792626607750620782.jpg",
-"desc": "Mưa sao băng Ursids sẽ đạt cực đại vào rạng sáng 23-12, với khoảng 10 vệt mỗi giờ. Người yêu thiên văn Việt Nam có thể quan sát trước khi siêu trăng Giáng sinh xuất hiện.",
-"sum": "Mưa sao băng Ursids sẽ đạt cực đại vào rạng sáng ngày 23/12 với tần suất khoảng 10 vệt mỗi giờ. Đây là sự kiện thiên văn đáng chú ý mà người yêu thiên văn Việt Nam có thể quan sát trước khi siêu trăng xuất hiện."
 },
 {
 "lang": "en",
@@ -4365,17 +4369,6 @@
 "sum": "Các nhà khoa học Đan Mạch phát triển mô hình AI có khả năng dự báo nguy cơ tử vong của bệnh nhân qua ảnh khuôn mặt. Tin này đáng chú ý vì mở ra bước tiến mới trong việc ứng dụng trí tuệ nhân tạo vào y tế."
 },
 {
-"lang": "vi",
-"topic": "tech",
-"src": "Tuổi Trẻ Nhịp sống số",
-"title": "Lo AI phát hiện lỗ hổng mã hóa, Microsoft đẩy sớm 2 năm kế hoạch bảo mật",
-"link": "https://tuoitre.vn/lo-ai-phat-hien-lo-hong-ma-hoa-microsoft-day-som-2-nam-ke-hoach-bao-mat-100261220230700506.htm",
-"date": "2026-12-21T08:23:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/20/simon-ray-ticjqelfmg4-unsplash-17977808569401740674114-45-0-1645-2560-crop-17977810120561264113032.jpg",
-"desc": "Microsoft đẩy sớm 2 năm kế hoạch nâng cấp lớp bảo mật Internet về cuối năm 2027 trước lo ngại AI sớm tìm ra điểm yếu mã hóa.",
-"sum": "Microsoft quyết định đẩy sớm kế hoạch nâng cấp bảo mật Internet về cuối năm 2027. Động thái này rất đáng chú ý vì hãng công nghệ lo ngại AI có thể sớm phát hiện ra các lỗ hổng mã hóa hiện nay."
-},
-{
 "lang": "en",
 "topic": "sci",
 "src": "Quanta Magazine",
@@ -4556,12 +4549,12 @@
 ],
 "digest": {
 "points": [
-"UNESCO cảnh báo sóng thần tại Địa Trung Hải là không thể tránh khỏi (ScienceDaily).",
-"Phó thủ tướng yêu cầu đầu tư lưới truyền tải để tăng nhập điện cho miền Bắc (VnExpress Kinh doanh).",
-"Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí (CafeF Chứng khoán).",
-"Ứng dụng quản lý công việc nổi tiếng Things hiện đã tích hợp với ChatGPT và Claude (TechCrunch AI).",
-"Tàu vũ trụ quan sát Trái Đất để tìm cách nhận diện đại dương trên ngoại hành tinh (Ars Technica)."
+"Giáo sư Võ Thành Nhân đã có 10 năm mở đường cho kỹ thuật cấy van tim (VnExpress Số hóa).",
+"Vật liệu làm từ vỏ cua và kén tằm có khả năng nâng vật nặng gấp 50.000 lần trọng lượng (Tuổi Trẻ Khoa học).",
+"Các kỹ sư Việt Nam đã tự phát triển thành công dòng sản phẩm AI Laptop (VnExpress Số hóa).",
+"Một công ty quản lý quỹ tại Việt Nam đã áp dụng AI để thay thế hoàn toàn nhân sự ở một vị trí (CafeF Chứng khoán).",
+"Thiết bị điều khiển nhiệt độ thông minh của Aqara đang được giảm giá 25% trong hôm nay (The Verge)."
 ],
-"at": "2026-12-25T00:55:31+07:00"
+"at": "2026-12-25T08:42:48+07:00"
 }
 }
