@@ -1,6 +1,182 @@
 {
-"updated": "2026-12-26T00:55:51+07:00",
+"updated": "2026-12-26T08:37:45+07:00",
 "items": [
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Giá ớt lao dốc, nông dân lo thua lỗ nặng",
+"link": "https://vnexpress.net/gia-ot-lao-doc-nong-dan-lo-thua-lo-nang-5160095.html",
+"date": "2026-12-26T07:23:37+07:00",
+"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/12-1798171098-7631-1798171459.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=o-xbflTCg-DLZ4UxsOdtKw",
+"desc": "Ớt chín đầu vụ đông giảm còn 9.000-10.000 đồng mỗi kg, chỉ bằng khoảng một phần mười cùng kỳ năm ngoái, khiến nông dân nguy cơ thua lỗ.",
+"sum": "Giá ớt chín đầu vụ đông giảm mạnh xuống chỉ còn 9.000-10.000 đồng mỗi kg, bằng một phần mười năm ngoái. Điều này đáng chú ý vì đẩy người trồng ớt vào nguy cơ thua lỗ nặng nề."
+},
+{
+"lang": "en",
+"topic": "econ",
+"src": "NPR Business",
+"title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+"link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+"date": "2026-12-26T07:01:13+07:00",
+"img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6080333",
+"desc": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+"sum": "Số vụ tai nạn giao thông trên một con đường ở Louisiana đã tăng 3,000% kể từ khi Meta bắt đầu xây dựng trung tâm dữ liệu. Tin này đáng chú ý vì cho thấy tác động hạ tầng quy mô lớn đến an toàn địa phương.",
+"tvi": "Các vụ tai nạn trên một con đường ở Louisiana tăng 3.000% kể từ khi xây dựng trung tâm dữ liệu của Meta",
+"ldvi": "Kể từ khi công ty công nghệ Meta bắt đầu xây dựng trung tâm dữ liệu trị giá 50 tỷ USD ở miền bắc Louisiana hai năm trước, khu vực này đã chứng kiến sự gia tăng đột biến các vụ tai nạn trên các con đường xung quanh.",
+"words": [
+{
+"w": "surge",
+"ipa": "/sɜːrdʒ/",
+"loai": "danh từ",
+"nghia": "sự tăng vọt",
+"vd": "The area has seen a surge in traffic. (Khu vực này đã chứng kiến lượng giao thông tăng vọt.)"
+},
+{
+"w": "construction",
+"ipa": "/kənˈstrʌkʃn/",
+"loai": "danh từ",
+"nghia": "việc xây dựng",
+"vd": "The construction will last for two years. (Việc xây dựng sẽ kéo dài trong hai năm.)"
+},
+{
+"w": "surrounding",
+"ipa": "/səˈraʊndɪŋ/",
+"loai": "tính từ",
+"nghia": "xung quanh",
+"vd": "They explored the surrounding areas. (Họ đã khám phá các khu vực xung quanh.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "2026 was the year AI pace-quitting became a thing",
+"link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+"date": "2026-12-26T06:25:29+07:00",
+"desc": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+"sum": "Các nhà nghiên cứu AI đang áp dụng xu hướng 'pace-quitting' do lo ngại tiến độ phát triển vượt xa sự an toàn. Điều này đáng chú ý vì có thể định hình lại cuộc đua trí tuệ nhân tạo.",
+"tvi": "Năm 2026 là thời điểm hiện tượng 'pace-quitting' trong giới AI xuất hiện",
+"ldvi": "Quên việc nghỉ việc trong tức giận đi — các nhà nghiên cứu AI đang từ bỏ nhịp độ làm việc vì lo ngại rằng sự phát triển đang vượt xa tính an toàn, thúc đẩy làn sóng quản lý có thể định hình lại cuộc đua hướng tới siêu trí tuệ vào năm 2027 và sau đó.",
+"words": [
+{
+"w": "outstripping",
+"ipa": "/ˌaʊtˈstrɪpɪŋ/",
+"loai": "động từ",
+"nghia": "vượt xa, bỏ xa",
+"vd": "Demand is outstripping supply. (Nhu cầu đang vượt quá nguồn cung.)"
+},
+{
+"w": "regulation",
+"ipa": "/ˌreɡjuˈleɪʃn/",
+"loai": "danh từ",
+"nghia": "quy định, sự quản lý",
+"vd": "New regulations were introduced. (Các quy định mới đã được ban hành.)"
+},
+{
+"w": "reshape",
+"ipa": "/ˌriːˈʃeɪp/",
+"loai": "động từ",
+"nghia": "định hình lại",
+"vd": "Technology will reshape the industry. (Công nghệ sẽ định hình lại ngành công nghiệp này.)"
+}
+]
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "HoSE chính thức công bố 153 cổ phiếu vào bảng chính, có những mã nào?",
+"link": "https://tuoitre.vn/hose-chinh-thuc-cong-bo-153-co-phieu-vao-bang-chinh-co-nhung-ma-nao-100261226005226954.htm",
+"date": "2026-12-26T05:02:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/qdchungkhoanocbs12-1798220104809206123755-49-0-1649-2560-crop-17982206991232000758428.jpg",
+"desc": "Từ ngày 28-12, HoSE chính thức phân loại 712 cổ phiếu niêm yết vào hai bảng Prime Board (bảng chính) và Standard Board (bảng tiêu chuẩn). Trong số 153 mã thuộc bảng chính, có 22 mã chuyển niêm yết từ HNX sang HoSE.",
+"sum": "HoSE chính thức phân loại 712 cổ phiếu niêm yết vào bảng chính và bảng tiêu chuẩn, trong đó có 153 mã vào bảng chính. Việc này rất đáng chú ý với nhà đầu tư để nắm bắt sự thay đổi cách phân loại cổ phiếu."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Lộ ảnh mô hình của iPhone 18, 18e và Air 2",
+"link": "https://vnexpress.net/lo-anh-mo-hinh-cua-iphone-18-18e-va-air-2-5159922.html",
+"date": "2026-12-26T05:00:00+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/sonny-dickson-iphonee-air-dumm-4619-6335-1798124442.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=qpCn4WhkWg7_mzIc0rMzpA",
+"desc": "Ảnh mô hình thực tế cho thấy bộ đôi iPhone 18 và 18e có thiết kế gần tương đồng, trong khi iPhone Air 2 bổ sung ống kính thứ hai.",
+"sum": "Ảnh mô hình thực tế hé lộ iPhone 18 và 18e có thiết kế tương đồng còn iPhone Air 2 có thêm ống kính thứ hai. Thông tin này thu hút sự chú ý của tín đồ công nghệ đang mong chờ dòng sản phẩm mới."
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "IQ scores started falling earlier than thought, but a surge in high school attendance hid the decline, study finds",
+"link": "https://www.psypost.org/rising-high-school-attendance-temporarily-masked-an-earlier-decline-in-iq-scores/",
+"date": "2026-12-26T04:00:55+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2024/12/iq-brain-intelligence.jpg",
+"desc": "A massive study of nearly 580,000 Norwegian men finds that IQ scores began declining earlier among higher-income groups, while surging high school attendance temporarily hid that drop among lower-income peers.",
+"sum": "Điểm IQ bắt đầu giảm sớm hơn tưởng tượng nhưng việc đi học trung học tăng cao đã che giấu điều này. Nghiên cứu này đáng chú ý vì mang cái nhìn mới về xu hướng trí thông minh.",
+"tvi": "Điểm IQ bắt đầu giảm sớm hơn tưởng tượng, nhưng tỷ lệ học sinh trung học tăng cao đã che giấu sự sụt giảm này, nghiên cứu cho thấy",
+"ldvi": "Một nghiên cứu quy mô lớn với gần 580.000 nam giới Na Uy phát hiện ra rằng điểm IQ bắt đầu giảm sớm hơn ở các nhóm có thu nhập cao hơn, trong khi tỷ lệ đi học trung học tăng vọt đã tạm thời che giấu sự sụt giảm đó ở những người có thu nhập thấp hơn.",
+"words": [
+{
+"w": "declining",
+"ipa": "/dɪˈklaɪnɪŋ/",
+"loai": "động từ",
+"nghia": "giảm sút",
+"vd": "Sales are declining rapidly. (Doanh số đang giảm sút nhanh chóng.)"
+},
+{
+"w": "temporarily",
+"ipa": "/ˈtempərərli/",
+"loai": "trạng từ",
+"nghia": "tạm thời",
+"vd": "The office is closed temporarily. (Văn phòng tạm thời đóng cửa.)"
+},
+{
+"w": "attendance",
+"ipa": "/əˈtendəns/",
+"loai": "danh từ",
+"nghia": "sự tham dự, chuyên cần",
+"vd": "School attendance is mandatory. (Việc đi học ở trường là bắt buộc.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Sex matters more, not less, to wives’ happiness when they do most of the housework, study finds",
+"link": "https://www.psypost.org/sex-matters-more-not-less-to-wives-happiness-when-they-do-most-of-the-housework-study-finds/",
+"date": "2026-12-26T02:00:15+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2026/12/asian-japanese-couple-in-bed.jpg",
+"desc": "Married people tended to be happier in years when they had more sex. But for women, that link was weaker when housework was split evenly and stronger when they did nearly all of it.",
+"sum": "Chuyện chăn gối ảnh hưởng nhiều hơn đến hạnh phúc của người vợ làm hầu hết việc nhà. Điều này đáng chú ý vì làm sáng tỏ động lực trong hôn nhân.",
+"tvi": "Chuyện chăn gối quan trọng hơn, chứ không phải kém hơn, đối với hạnh phúc của người vợ khi họ làm phần lớn việc nhà, nghiên cứu cho thấy",
+"ldvi": "Những người đã kết hôn có xu hướng hạnh phúc hơn trong những năm họ có nhiều hoạt động tình dục hơn. Nhưng đối với phụ nữ, mối liên hệ đó yếu hơn khi việc nhà được chia đều và mạnh hơn khi họ làm gần như toàn bộ.",
+"words": [
+{
+"w": "tended",
+"ipa": "/ˈtended/",
+"loai": "động từ",
+"nghia": "có khuynh hướng",
+"vd": "He tended to be quiet. (Anh ấy có xu hướng ít nói.)"
+},
+{
+"w": "weaker",
+"ipa": "/ˈwiːkər/",
+"loai": "tính từ",
+"nghia": "yếu hơn",
+"vd": "The signal is weaker here. (Tín hiệu ở đây yếu hơn.)"
+},
+{
+"w": "evenly",
+"ipa": "/ˈiːvənli/",
+"loai": "trạng từ",
+"nghia": "một cách đều đặn",
+"vd": "Distribute the workload evenly. (Phân chia khối lượng công việc đều đặn.)"
+}
+]
+},
 {
 "lang": "vi",
 "topic": "stock",
@@ -94,8 +270,8 @@
 },
 {
 "lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
+"topic": "tech",
+"src": "VnExpress Số hóa",
 "title": "Tàu Voyager 1 'hồi sinh' nhờ giải pháp từ 45 năm trước",
 "link": "https://vnexpress.net/tau-voyager-1-hoi-sinh-nho-giai-phap-tu-45-nam-truoc-5160171.html",
 "date": "2026-12-26T00:00:00+07:00",
@@ -113,6 +289,17 @@
 "img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/wm1-wm1-huy7102-1798215146-9836-1798216121.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Z5obrZKpIS2KXU5kksL8Bw",
 "desc": "Người nộp thuế ngừng hoạt động từ đủ 10 năm liên tục, không còn nợ và đáp ứng các điều kiện khác sẽ được cơ quan thuế đóng mã số thuế.",
 "sum": "Cơ quan thuế sẽ tiến hành đóng mã số thuế đối với những người nộp thuế đã ngừng hoạt động từ đủ 10 năm và không còn nợ đọng. Tin đáng chú ý giúp làm sạch dữ liệu quản lý thuế đối với các trường hợp tồn đọng lâu năm."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
+"link": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
+"date": "2026-12-25T23:25:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/tam-hoan-xuat-canh-vi-nghia-vu-thue-17949878148971829942809-1797309190313862559600-8-0-464-730-crop-17975856547011909892145.png",
+"desc": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên cũng được tạm ngưng áp dụng biện pháp này trong 180 ngày để rà soát nghĩa vụ thuế.",
+"sum": "Cơ quan chức năng chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh đối với kiều bào và người nợ thuế. Động thái này đáng chú ý vì tạo điều kiện thuận lợi hơn cho kiều bào và người nợ thuế trong việc rà soát nghĩa vụ."
 },
 {
 "lang": "vi",
@@ -804,28 +991,6 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Chuyên gia nước ngoài gợi ý cách để TP.HCM trở thành điểm hẹn mua sắm của thế giới",
-"link": "https://tuoitre.vn/chuyen-gia-nuoc-ngoai-goi-y-cach-de-tphcm-tro-thanh-diem-hen-mua-sam-cua-the-gioi-10026122516073608.htm",
-"date": "2026-12-25T17:52:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/qdi7797-1798189531276706602857-107-0-1707-2560-crop-17981896017991364203079.jpg",
-"desc": "Thay vì chỉ mua sắm khi đến TP.HCM du lịch, liệu du khách quốc tế có thể lên kế hoạch đến thành phố vì muốn mua sắm, như cách họ tìm đến Singapore hay khu Ginza của Tokyo (Nhật Bản)?",
-"sum": "Chuyên gia nước ngoài hiến kế giúp TP.HCM trở thành điểm hẹn mua sắm tầm cỡ thế giới như Singapore hay Tokyo. Tin đáng chú ý vì định hướng biến mua sắm thành lý lực hút du khách quốc tế đến thành phố."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Hiến kế giữ chân du khách: Mở tour 10.000 - 50.000 USD/khách thăm hang động hoặc lặn biển ở Cồn Cỏ",
-"link": "https://tuoitre.vn/hien-ke-giu-chan-du-khach-mo-tour-10000-50000-usd-khach-tham-hang-dong-hoac-lan-bien-o-con-co-100261225144617574.htm",
-"date": "2026-12-25T17:46:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/son-doong-rem-nuoc-o-vong-khung-long-17981850844351215656882-42-0-1292-2000-crop-1798185552927327477522.jpg",
-"desc": "Một đêm ngủ dưới địa đạo Vịnh Mốc với giá 100.000 USD cho đoàn 10 khách, du thuyền trên sông Nhật Lệ, lặn biển Cồn Cỏ… là những ý tưởng được doanh nghiệp đưa ra để du khách ở lại Quảng Trị lâu hơn.",
-"sum": "Doanh nghiệp đề xuất các tour du lịch độc đáo giá trị cao như ngủ địa đạo Vịnh Mốc hay lặn biển Cồn Cỏ. Tin đáng chú ý vì đây là giải pháp giữ chân du khách và tăng thời gian lưu trú tại Quảng Trị."
-},
-{
-"lang": "vi",
 "topic": "stock",
 "src": "CafeF Chứng khoán",
 "title": "Tự doanh CTCK gom hơn 200 tỷ đồng tại 2 cổ phiếu ngân hàng phiên cuối tuần",
@@ -1088,17 +1253,6 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "VietPhoenixAir công bố bộ nhận diện thương hiệu mới",
-"link": "https://vnexpress.net/vietphoenixair-cong-bo-bo-nhan-dien-thuong-hieu-moi-5160042.html",
-"date": "2026-12-25T14:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/anh-logo-vietphoenixair-179818-5487-2637-1798180818.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=i500iX_PBmHKGXqc7CSGvw",
-"desc": "VietPhoenixAir chọn hình tượng chim phượng thời Lý làm cảm hứng thiết kế bộ nhận diện mới, trong lộ trình chuyển đổi thương hiệu dự kiến hoàn tất năm 2027.",
-"sum": "Hãng hàng không VietPhoenixAir đã công bố bộ nhận diện thương hiệu mới lấy cảm hứng từ chim phượng thời Lý. Sự kiện này đáng chú ý vì đánh dấu bước ngoặt quan trọng trong lộ trình chuyển đổi thương hiệu sẽ hoàn tất vào năm 2027."
-},
-{
-"lang": "vi",
 "topic": "tech",
 "src": "VnExpress Số hóa",
 "title": "Sam Altman: 'AI thông minh hơn con người ở một số khía cạnh'",
@@ -1132,8 +1286,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Hôm nay đóng cổng Chung kết Tech Awards 2026",
 "link": "https://vnexpress.net/hom-nay-dong-cong-chung-ket-tech-awards-2026-5158505.html",
 "date": "2026-12-25T11:00:00+07:00",
@@ -1143,8 +1297,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Trạm ISS hỏng máy bơm amoniac",
 "link": "https://vnexpress.net/tram-iss-hong-may-bom-amoniac-5159880.html",
 "date": "2026-12-25T10:00:00+07:00",
@@ -1919,42 +2073,6 @@
 },
 {
 "lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Gift givers tend to value originality and surprise more than recipients, study suggests",
-"link": "https://www.psypost.org/gift-givers-tend-to-value-originality-and-surprise-more-than-recipients-study-suggests/",
-"date": "2026-12-24T19:00:21+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2026/12/gifting-wrapped-present.jpg",
-"desc": "New research in Behavioral Sciences suggests people imagining giving a gift prioritize surprise and creativity more than those imagining receiving one. In two experiments, givers also came up with more creative ideas than imagined recipients.",
-"sum": "Nghiên cứu cho thấy người tặng quà thường đề cao tính độc đáo và bất ngờ hơn người nhận. Phát hiện này giúp hiểu rõ hơn tâm lý học hành vi trong việc tặng quà.",
-"tvi": "Nghiên cứu cho thấy người tặng quà thường coi trọng tính độc đáo và sự bất ngờ hơn người nhận",
-"ldvi": "Nghiên cứu mới trên tạp chí Behavioral Sciences cho thấy những người tưởng tượng việc tặng quà ưu tiên sự bất ngờ và sáng tạo hơn những người tưởng tượng nhận quà. Trong hai thí nghiệm, người tặng cũng đưa ra nhiều ý tưởng sáng tạo hơn so với suy nghĩ của người nhận.",
-"words": [
-{
-"w": "recipients",
-"ipa": "/rɪˈsɪpiənts/",
-"loai": "danh từ",
-"nghia": "người nhận",
-"vd": "The recipients of the scholarship were very happy. (Những người nhận học bổng rất vui mừng.)"
-},
-{
-"w": "prioritize",
-"ipa": "/praɪˈɔːrətaɪz/",
-"loai": "động từ",
-"nghia": "ưu tiên",
-"vd": "You should prioritize your tasks. (Bạn nên ưu tiên các nhiệm vụ của mình.)"
-},
-{
-"w": "experiments",
-"ipa": "/ɪkˈsperɪm preferências/",
-"loai": "danh từ",
-"nghia": "các thí nghiệm",
-"vd": "The science experiments yielded results. (Các thí nghiệm khoa học đã mang lại kết quả.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "tech",
 "src": "Ars Technica",
 "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -2460,17 +2578,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Mô hình OpenAI mới đang khuấy động ngành game thế nào",
-"link": "https://vnexpress.net/mo-hinh-openai-moi-dang-khuay-dong-nganh-game-the-nao-5159415.html",
-"date": "2026-12-24T10:30:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/thumb-1798018744.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-kaWouneXz0WVr7joEqMEA",
-"desc": "Mô hình GPT-6.3 Astra mới của OpenAI giúp một người có thể tạo ra trò chơi 3D trong vài giờ thay vì một đội ngũ phát triển làm trong vài tuần.",
-"sum": "Mô hình GPT-6.3 Astra mới của OpenAI cho phép một cá nhân tạo ra trò chơi 3D chỉ trong vài giờ. Đây là bước đột phá lớn giúp rút ngắn đáng kể thời gian và nhân lực phát triển game."
-},
-{
 "lang": "en",
 "topic": "philo",
 "src": "The Marginalian",
@@ -2550,42 +2657,6 @@
 "loai": "danh từ",
 "nghia": "đạo diễn",
 "vd": "He is a famous film director. (Ông ấy là một đạo diễn phim nổi tiếng.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Hallucinations aren’t only for people with mental illness: about 1 in 5 adults report them monthly, scientists find",
-"link": "https://www.psypost.org/hallucinations-arent-only-for-people-with-mental-illness-about-1-in-5-adults-report-them-monthly-scientists-find/",
-"date": "2026-12-24T06:00:11+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2025/07/eyes.jpg",
-"desc": "Hallucinations turned out to be about as hard to ignore as an earworm. A French survey found the two experiences share many features, though hallucinations felt more foreign and, when visual, more distressing.",
-"sum": "Khoa học phát hiện hiện tượng ảo giác không chỉ xảy ra ở người bệnh tâm thần mà khoảng 1/5 người trưởng thành gặp phải hàng tháng. Điều này đáng chú ý vì nó phổ biến và có nhiều điểm tương đồng với các trải nghiệm âm thanh lặp lại trong đầu.",
-"tvi": "Ảo giác không chỉ dành cho người bệnh tâm thần: các nhà khoa học phát hiện khoảng 1 trong 5 người lớn gặp phải mỗi tháng",
-"ldvi": "Ảo giác hóa ra khó phớt lờ như một giai điệu cứ văng vẳng trong đầu. Một khảo sát của Pháp cho thấy hai trải nghiệm này có nhiều điểm chung, dù ảo giác có vẻ xa lạ hơn và, nếu là thị giác, thì gây phiền toái hơn.",
-"words": [
-{
-"w": "hallucination",
-"ipa": "/həˌluːsɪˈneɪʃn/",
-"loai": "danh từ",
-"nghia": "ảo giác",
-"vd": "He suffered from visual hallucinations. (Anh ấy bị ảo giác thị giác.)"
-},
-{
-"w": "distressing",
-"ipa": "/dɪˈstresɪŋ/",
-"loai": "tính từ",
-"nghia": "gây đau khổ, lo lắng",
-"vd": "The news was deeply distressing. (Tin tức thực sự gây lo lắng sâu sắc.)"
-},
-{
-"w": "survey",
-"ipa": "/ˈsɜːrveɪ/",
-"loai": "danh từ",
-"nghia": "khảo sát",
-"vd": "A recent survey showed surprising results. (Một cuộc khảo sát gần đây cho thấy kết quả đáng ngạc nhiên.)"
 }
 ]
 },
@@ -3773,41 +3844,6 @@
 },
 {
 "lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Are we in the middle of the next crypto war?",
-"link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-"date": "2026-12-22T22:00:00+07:00",
-"desc": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-"sum": "Các hạn chế về mật mã do các phòng thí nghiệm AI lớn áp đặt đang làm giới mật mã học Mỹ bất mãn. Sự việc này đáng chú ý vì nó phản ánh cuộc chiến lâu năm về quyền kiểm soát mã hóa.",
-"tvi": "Chúng ta có đang ở giữa cuộc chiến tiền điện tử tiếp theo?",
-"ldvi": "Các hạn chế về phân tích mật mã gần đây do các phòng thí nghiệm AI lớn giới thiệu đã làm cộng đồng mật mã học Mỹ tức giận. Nhiều người coi đây là phiên bản mới nhất trong cuộc chiến kéo dài về việc ai kiểm soát mã hóa.",
-"words": [
-{
-"w": "cryptanalysis",
-"ipa": "/ˌkrɪptəˈnæləsɪs/",
-"loai": "Danh từ",
-"nghia": "Sự phân tích mật mã",
-"vd": "Cryptanalysis helps security experts find flaws in encryption. (Phân tích mật mã giúp các chuyên gia bảo mật tìm ra lỗi trong mã hóa.)"
-},
-{
-"w": "riled",
-"ipa": "/raɪld/",
-"loai": "Tính từ",
-"nghia": "Bực bội, tức giận",
-"vd": "The new policy riled many employees. (Chính sách mới làm nhiều nhân viên bực bội.)"
-},
-{
-"w": "iteration",
-"ipa": "/ˌɪtəˈreɪʃn/",
-"loai": "Danh từ",
-"nghia": "Phiên bản, sự lặp lại",
-"vd": "This is the latest iteration of the software. (Đây là phiên bản mới nhất của phần mềm.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "tech",
 "src": "MIT Technology Review",
 "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -4138,42 +4174,6 @@
 "img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/22/17979080551861941912619438373494191054179184037807d4f3c254877f145df5d2adfb918c0f8-1797908113716690415975-61-0-1080-1630-crop-179790812906161005248.jpg",
 "desc": "Thiết bị mạng 5G do doanh nghiệp Việt Nam phát triển đã có đơn hàng từ Ấn Độ, Mỹ và UAE, trong khi mạng 5G trong nước phủ sóng 93,4% dân số.",
 "sum": "Thiết bị mạng 5G do Việt Nam sản xuất đã xuất khẩu thành công sang Mỹ, Ấn Độ và UAE, đồng thời phủ sóng hơn 93% dân số trong nước. Thành tựu này khẳng định năng lực công nghệ cao của Việt Nam trên bản đồ viễn thông thế giới."
-},
-{
-"lang": "en",
-"topic": "econ",
-"src": "NPR Business",
-"title": "Merger of two banks creates largest Black-owned bank in the U.S.",
-"link": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
-"date": "2026-12-22T07:05:31+07:00",
-"img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065224",
-"desc": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
-"sum": "Hai ngân hàng vừa hợp nhất để tạo thành ngân hàng do người da đen làm chủ lớn nhất tại Mỹ. Tổ chức này cam kết tiếp tục phục vụ các doanh nghiệp nhỏ và cộng đồng còn thiếu thốn dịch vụ.",
-"tvi": "Sự hợp nhất của hai ngân hàng tạo ra ngân hàng do người da đen làm chủ lớn nhất tại Mỹ",
-"ldvi": "Một vụ sáp nhập gần đây đã tạo ra ngân hàng do người da đen làm chủ lớn nhất cả nước. Các quan chức cho biết ngân hàng này vẫn sẽ phục vụ các doanh nghiệp nhỏ và các cộng đồng chưa được phục vụ đầy đủ.",
-"words": [
-{
-"w": "merger",
-"ipa": "/ˈmɜːrdʒər/",
-"loai": "danh từ",
-"nghia": "sự sáp nhập, hợp nhất",
-"vd": "The merger of the two companies was successful. (Sự sáp nhập của hai công ty đã thành công.)"
-},
-{
-"w": "underserved",
-"ipa": "/ˌʌndərˈsɜːrvd/",
-"loai": "tính từ",
-"nghia": "thiếu thốn dịch vụ, chưa được quan tâm đúng mức",
-"vd": "The clinic provides care to underserved communities. (Phòng khám cung cấp dịch vụ chăm sóc cho các cộng đồng thiếu thốn dịch vụ.)"
-},
-{
-"w": "officials",
-"ipa": "/əˈfɪʃlz/",
-"loai": "danh từ",
-"nghia": "quan chức, người có thẩm quyền",
-"vd": "Government officials are investigating the matter. (Các quan chức chính phủ đang điều tra vụ việc.)"
-}
-]
 },
 {
 "lang": "en",
@@ -4535,12 +4535,12 @@
 ],
 "digest": {
 "points": [
-"Tàu Voyager 1 đã được 'hồi sinh' thành công nhờ áp dụng giải pháp kỹ thuật từ 45 năm trước (VnExpress Khoa học).",
-"TP.HCM hiện đang quản lý hơn 5.500 thiết bị bức xạ và nguồn phóng xạ với mức phạt vi phạm lên tới 2 tỉ đồng (Tuổi Trẻ Kinh doanh).",
-"Công ty quản lý quỹ thuộc TPBank đang ứng dụng AI thay thế chuyên viên phân tích, tạo áp lực lớn cho nhân sự tài chính (Tuổi Trẻ Kinh doanh).",
-"Tỉnh Quảng Trị đang nghiên cứu đầu tư tổ hợp trung tâm dữ liệu xanh gần 400 ha với công suất 366 MW (VnEconomy).",
-"Kính thiên văn Hubble vừa phát hiện một thiên hà kỳ lạ có phần tâm quay ngang rất bất thường (ScienceDaily)."
+"Tàu Voyager 1 hồi sinh thành công nhờ việc áp dụng các giải pháp kỹ thuật từ 45 năm trước (VnExpress Số hóa).",
+"Quảng Trị đang nghiên cứu dự án tổ hợp trung tâm dữ liệu xanh rộng gần 400 ha (VnEconomy).",
+"TP.HCM hiện đang quản lý hơn 5.500 thiết bị bức xạ và nguồn phóng xạ (Tuổi Trẻ Kinh doanh).",
+"Công ty quản lý quỹ thuộc TPBank bắt đầu sử dụng trí tuệ nhân tạo để thay thế chuyên viên phân tích (Tuổi Trẻ Kinh doanh).",
+"Dự luật mới đưa ra các quy định cụ thể về việc siết chặt bán chip của Mỹ sang Trung Quốc (VnExpress Kinh doanh)."
 ],
-"at": "2026-12-26T00:56:12+07:00"
+"at": "2026-12-26T08:38:13+07:00"
 }
 }

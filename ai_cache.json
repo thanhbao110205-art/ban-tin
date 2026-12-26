@@ -1,13 +1,13 @@
 {
 "_digest": {
 "points": [
-"Tàu Voyager 1 đã được 'hồi sinh' thành công nhờ áp dụng giải pháp kỹ thuật từ 45 năm trước (VnExpress Khoa học).",
-"TP.HCM hiện đang quản lý hơn 5.500 thiết bị bức xạ và nguồn phóng xạ với mức phạt vi phạm lên tới 2 tỉ đồng (Tuổi Trẻ Kinh doanh).",
-"Công ty quản lý quỹ thuộc TPBank đang ứng dụng AI thay thế chuyên viên phân tích, tạo áp lực lớn cho nhân sự tài chính (Tuổi Trẻ Kinh doanh).",
-"Tỉnh Quảng Trị đang nghiên cứu đầu tư tổ hợp trung tâm dữ liệu xanh gần 400 ha với công suất 366 MW (VnEconomy).",
-"Kính thiên văn Hubble vừa phát hiện một thiên hà kỳ lạ có phần tâm quay ngang rất bất thường (ScienceDaily)."
+"Tàu Voyager 1 hồi sinh thành công nhờ việc áp dụng các giải pháp kỹ thuật từ 45 năm trước (VnExpress Số hóa).",
+"Quảng Trị đang nghiên cứu dự án tổ hợp trung tâm dữ liệu xanh rộng gần 400 ha (VnEconomy).",
+"TP.HCM hiện đang quản lý hơn 5.500 thiết bị bức xạ và nguồn phóng xạ (Tuổi Trẻ Kinh doanh).",
+"Công ty quản lý quỹ thuộc TPBank bắt đầu sử dụng trí tuệ nhân tạo để thay thế chuyên viên phân tích (Tuổi Trẻ Kinh doanh).",
+"Dự luật mới đưa ra các quy định cụ thể về việc siết chặt bán chip của Mỹ sang Trung Quốc (VnExpress Kinh doanh)."
 ],
-"at": "2026-12-26T00:56:12+07:00"
+"at": "2026-12-26T08:38:13+07:00"
 },
 "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/": {
 "sum": "Một chuyên gia gấp nếp protein chia sẻ góc nhìn về toán học, trí tuệ nhân tạo và tương lai của ngành sinh học cấu trúc. Bài viết đáng chú ý vì mang lại cái nhìn sâu sắc về cách làm khoa học trong kỷ nguyên AI mới.",
@@ -261,34 +261,6 @@
 }
 ]
 },
-"https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s": {
-"sum": "Hai ngân hàng vừa hợp nhất để tạo thành ngân hàng do người da đen làm chủ lớn nhất tại Mỹ. Tổ chức này cam kết tiếp tục phục vụ các doanh nghiệp nhỏ và cộng đồng còn thiếu thốn dịch vụ.",
-"tvi": "Sự hợp nhất của hai ngân hàng tạo ra ngân hàng do người da đen làm chủ lớn nhất tại Mỹ",
-"ldvi": "Một vụ sáp nhập gần đây đã tạo ra ngân hàng do người da đen làm chủ lớn nhất cả nước. Các quan chức cho biết ngân hàng này vẫn sẽ phục vụ các doanh nghiệp nhỏ và các cộng đồng chưa được phục vụ đầy đủ.",
-"words": [
-{
-"w": "merger",
-"ipa": "/ˈmɜːrdʒər/",
-"loai": "danh từ",
-"nghia": "sự sáp nhập, hợp nhất",
-"vd": "The merger of the two companies was successful. (Sự sáp nhập của hai công ty đã thành công.)"
-},
-{
-"w": "underserved",
-"ipa": "/ˌʌndərˈsɜːrvd/",
-"loai": "tính từ",
-"nghia": "thiếu thốn dịch vụ, chưa được quan tâm đúng mức",
-"vd": "The clinic provides care to underserved communities. (Phòng khám cung cấp dịch vụ chăm sóc cho các cộng đồng thiếu thốn dịch vụ.)"
-},
-{
-"w": "officials",
-"ipa": "/əˈfɪʃlz/",
-"loai": "danh từ",
-"nghia": "quan chức, người có thẩm quyền",
-"vd": "Government officials are investigating the matter. (Các quan chức chính phủ đang điều tra vụ việc.)"
-}
-]
-},
 "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm": {
 "sum": "Thiết bị mạng 5G do Việt Nam sản xuất đã xuất khẩu thành công sang Mỹ, Ấn Độ và UAE, đồng thời phủ sóng hơn 93% dân số trong nước. Thành tựu này khẳng định năng lực công nghệ cao của Việt Nam trên bản đồ viễn thông thế giới."
 },
@@ -429,34 +401,6 @@
 "loai": "động từ",
 "nghia": "thuyết phục",
 "vd": "She tried to persuade him to stay. (Cô ấy cố gắng thuyết phục anh ấy ở lại.)"
-}
-]
-},
-"https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": {
-"sum": "Các hạn chế về mật mã do các phòng thí nghiệm AI lớn áp đặt đang làm giới mật mã học Mỹ bất mãn. Sự việc này đáng chú ý vì nó phản ánh cuộc chiến lâu năm về quyền kiểm soát mã hóa.",
-"tvi": "Chúng ta có đang ở giữa cuộc chiến tiền điện tử tiếp theo?",
-"ldvi": "Các hạn chế về phân tích mật mã gần đây do các phòng thí nghiệm AI lớn giới thiệu đã làm cộng đồng mật mã học Mỹ tức giận. Nhiều người coi đây là phiên bản mới nhất trong cuộc chiến kéo dài về việc ai kiểm soát mã hóa.",
-"words": [
-{
-"w": "cryptanalysis",
-"ipa": "/ˌkrɪptəˈnæləsɪs/",
-"loai": "Danh từ",
-"nghia": "Sự phân tích mật mã",
-"vd": "Cryptanalysis helps security experts find flaws in encryption. (Phân tích mật mã giúp các chuyên gia bảo mật tìm ra lỗi trong mã hóa.)"
-},
-{
-"w": "riled",
-"ipa": "/raɪld/",
-"loai": "Tính từ",
-"nghia": "Bực bội, tức giận",
-"vd": "The new policy riled many employees. (Chính sách mới làm nhiều nhân viên bực bội.)"
-},
-{
-"w": "iteration",
-"ipa": "/ˌɪtəˈreɪʃn/",
-"loai": "Danh từ",
-"nghia": "Phiên bản, sự lặp lại",
-"vd": "This is the latest iteration of the software. (Đây là phiên bản mới nhất của phần mềm.)"
 }
 ]
 },
@@ -1254,34 +1198,6 @@
 }
 ]
 },
-"https://www.psypost.org/hallucinations-arent-only-for-people-with-mental-illness-about-1-in-5-adults-report-them-monthly-scientists-find/": {
-"sum": "Khoa học phát hiện hiện tượng ảo giác không chỉ xảy ra ở người bệnh tâm thần mà khoảng 1/5 người trưởng thành gặp phải hàng tháng. Điều này đáng chú ý vì nó phổ biến và có nhiều điểm tương đồng với các trải nghiệm âm thanh lặp lại trong đầu.",
-"tvi": "Ảo giác không chỉ dành cho người bệnh tâm thần: các nhà khoa học phát hiện khoảng 1 trong 5 người lớn gặp phải mỗi tháng",
-"ldvi": "Ảo giác hóa ra khó phớt lờ như một giai điệu cứ văng vẳng trong đầu. Một khảo sát của Pháp cho thấy hai trải nghiệm này có nhiều điểm chung, dù ảo giác có vẻ xa lạ hơn và, nếu là thị giác, thì gây phiền toái hơn.",
-"words": [
-{
-"w": "hallucination",
-"ipa": "/həˌluːsɪˈneɪʃn/",
-"loai": "danh từ",
-"nghia": "ảo giác",
-"vd": "He suffered from visual hallucinations. (Anh ấy bị ảo giác thị giác.)"
-},
-{
-"w": "distressing",
-"ipa": "/dɪˈstresɪŋ/",
-"loai": "tính từ",
-"nghia": "gây đau khổ, lo lắng",
-"vd": "The news was deeply distressing. (Tin tức thực sự gây lo lắng sâu sắc.)"
-},
-{
-"w": "survey",
-"ipa": "/ˈsɜːrveɪ/",
-"loai": "danh từ",
-"nghia": "khảo sát",
-"vd": "A recent survey showed surprising results. (Một cuộc khảo sát gần đây cho thấy kết quả đáng ngạc nhiên.)"
-}
-]
-},
 "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": {
 "sum": "Sam Altman đề xuất thành lập một cơ quan liên bang mới và cho rằng sự an toàn của AI đòi hỏi sự chú ý từ chính phủ. Tin này đáng chú ý vì phản ánh mối lo ngại của giới công nghệ về việc các mô hình AI đang vượt trội hơn con người.",
 "tvi": "Sam Altman đề xuất cơ quan liên bang mới, nói rằng an toàn AI 'cần sự quan tâm của chính phủ liên bang'",
@@ -1607,9 +1523,6 @@
 },
 "https://vnexpress.net/el-nino-se-dat-dinh-trong-thang-1-2027-5159449.html": {
 "sum": "Tổ chức Khí tượng Thế giới cảnh báo đợt El Nino mạnh nhất sẽ đạt đỉnh vào tháng 1/2027. Thông tin này đáng chú ý vì có thể gây thiên tai diện rộng và phá vỡ kỷ lục nhiệt độ toàn cầu."
-},
-"https://vnexpress.net/mo-hinh-openai-moi-dang-khuay-dong-nganh-game-the-nao-5159415.html": {
-"sum": "Mô hình GPT-6.3 Astra mới của OpenAI cho phép một cá nhân tạo ra trò chơi 3D chỉ trong vài giờ. Đây là bước đột phá lớn giúp rút ngắn đáng kể thời gian và nhân lực phát triển game."
 },
 "https://tuoitre.vn/tam-gui-lap-ky-luc-guinness-voi-bo-gene-lon-gap-30-lan-con-nguoi-100261224080855363.htm": {
 "sum": "Cây tầm gửi châu Âu vừa lập kỷ lục Guinness với bộ gene lớn gấp 30 lần con người, chứa tới 94 tỉ ký tự ADN. Đây là bộ gene lớn nhất từng được lắp ráp hoàn chỉnh ở cấp độ nhiễm sắc thể."
@@ -1987,34 +1900,6 @@
 "loai": "danh từ",
 "nghia": "thước phim",
 "vd": "The camera captured security footage. (Camera đã ghi lại thước phim an ninh.)"
-}
-]
-},
-"https://www.psypost.org/gift-givers-tend-to-value-originality-and-surprise-more-than-recipients-study-suggests/": {
-"sum": "Nghiên cứu cho thấy người tặng quà thường đề cao tính độc đáo và bất ngờ hơn người nhận. Phát hiện này giúp hiểu rõ hơn tâm lý học hành vi trong việc tặng quà.",
-"tvi": "Nghiên cứu cho thấy người tặng quà thường coi trọng tính độc đáo và sự bất ngờ hơn người nhận",
-"ldvi": "Nghiên cứu mới trên tạp chí Behavioral Sciences cho thấy những người tưởng tượng việc tặng quà ưu tiên sự bất ngờ và sáng tạo hơn những người tưởng tượng nhận quà. Trong hai thí nghiệm, người tặng cũng đưa ra nhiều ý tưởng sáng tạo hơn so với suy nghĩ của người nhận.",
-"words": [
-{
-"w": "recipients",
-"ipa": "/rɪˈsɪpiənts/",
-"loai": "danh từ",
-"nghia": "người nhận",
-"vd": "The recipients of the scholarship were very happy. (Những người nhận học bổng rất vui mừng.)"
-},
-{
-"w": "prioritize",
-"ipa": "/praɪˈɔːrətaɪz/",
-"loai": "động từ",
-"nghia": "ưu tiên",
-"vd": "You should prioritize your tasks. (Bạn nên ưu tiên các nhiệm vụ của mình.)"
-},
-{
-"w": "experiments",
-"ipa": "/ɪkˈsperɪm preferências/",
-"loai": "danh từ",
-"nghia": "các thí nghiệm",
-"vd": "The science experiments yielded results. (Các thí nghiệm khoa học đã mang lại kết quả.)"
 }
 ]
 },
@@ -2554,9 +2439,6 @@
 "https://vnexpress.net/techcom-life-ra-mat-chuong-trinh-dac-quyen-song-tron-5160141.html": {
 "sum": "Techcom Life vừa ra mắt chương trình đặc quyền 'sống trọn' nhằm cung cấp các giải pháp tài chính và chăm sóc sức khỏe. Tin này đáng chú ý vì mang đến những tiện ích cao cấp dành riêng cho khách hàng VIP của ngân hàng."
 },
-"https://vnexpress.net/vietphoenixair-cong-bo-bo-nhan-dien-thuong-hieu-moi-5160042.html": {
-"sum": "Hãng hàng không VietPhoenixAir đã công bố bộ nhận diện thương hiệu mới lấy cảm hứng từ chim phượng thời Lý. Sự kiện này đáng chú ý vì đánh dấu bước ngoặt quan trọng trong lộ trình chuyển đổi thương hiệu sẽ hoàn tất vào năm 2027."
-},
 "https://vnexpress.net/sam-altman-ai-thong-minh-hon-con-nguoi-o-mot-so-khia-canh-5160007.html": {
 "sum": "CEO OpenAI Sam Altman nhận định trí tuệ nhân tạo đang thông minh hơn con người ở một số khía cạnh và kêu gọi chính phủ định hướng rõ ràng. Tin này đáng chú ý vì phản ánh tầm ảnh hưởng ngày càng lớn của AI và nhu cầu quản lý từ cơ quan nhà nước."
 },
@@ -2969,12 +2851,6 @@
 "https://tuoitre.vn/ra-mat-nen-tang-giao-thong-tap-trung-tren-vneid-ket-noi-nhieu-phuong-thuc-di-lai-100261225173345979.htm": {
 "sum": "Nền tảng giao thông tập trung trên VNeID vừa ra mắt giúp tích hợp nhu cầu đi lại từ đường bộ, đường sắt đến hàng không. Tin đáng chú ý vì mang lại sự tiện lợi cho người dân khi quy tụ nhiều phương thức di chuyển trên một ứng dụng."
 },
-"https://tuoitre.vn/chuyen-gia-nuoc-ngoai-goi-y-cach-de-tphcm-tro-thanh-diem-hen-mua-sam-cua-the-gioi-10026122516073608.htm": {
-"sum": "Chuyên gia nước ngoài hiến kế giúp TP.HCM trở thành điểm hẹn mua sắm tầm cỡ thế giới như Singapore hay Tokyo. Tin đáng chú ý vì định hướng biến mua sắm thành lý lực hút du khách quốc tế đến thành phố."
-},
-"https://tuoitre.vn/hien-ke-giu-chan-du-khach-mo-tour-10000-50000-usd-khach-tham-hang-dong-hoac-lan-bien-o-con-co-100261225144617574.htm": {
-"sum": "Doanh nghiệp đề xuất các tour du lịch độc đáo giá trị cao như ngủ địa đạo Vịnh Mốc hay lặn biển Cồn Cỏ. Tin đáng chú ý vì đây là giải pháp giữ chân du khách và tăng thời gian lưu trú tại Quảng Trị."
-},
 "https://cafef.vn/tu-doanh-ctck-gom-hon-200-ty-dong-tai-2-co-phieu-ngan-hang-phien-cuoi-tuan-188261225170906272.chn": {
 "sum": "Khối tự doanh công ty chứng khoán đã gom hơn 200 tỷ đồng vào hai cổ phiếu ngân hàng trong phiên cuối tuần. Tin đáng chú ý vì ghi nhận giao dịch đột biến và tâm điểm mua ròng tập trung vào một số mã như EIB và STB."
 },
@@ -3048,5 +2924,129 @@
 },
 "https://vnexpress.net/bo-tai-chinh-chua-nang-nguong-doanh-thu-mien-thue-ho-kinh-doanh-len-3-ty-dong-5160263.html": {
 "sum": "Bộ Tài chính quyết định chưa nâng ngưỡng doanh thu miễn thuế cho hộ kinh doanh lên 3 tỷ đồng. Việc này đáng chú ý vì mức 1 tỷ đồng hiện tại đã giúp hơn 96% hộ kinh doanh được miễn thuế."
+},
+"https://vnexpress.net/gia-ot-lao-doc-nong-dan-lo-thua-lo-nang-5160095.html": {
+"sum": "Giá ớt chín đầu vụ đông giảm mạnh xuống chỉ còn 9.000-10.000 đồng mỗi kg, bằng một phần mười năm ngoái. Điều này đáng chú ý vì đẩy người trồng ớt vào nguy cơ thua lỗ nặng nề."
+},
+"https://tuoitre.vn/hose-chinh-thuc-cong-bo-153-co-phieu-vao-bang-chinh-co-nhung-ma-nao-100261226005226954.htm": {
+"sum": "HoSE chính thức phân loại 712 cổ phiếu niêm yết vào bảng chính và bảng tiêu chuẩn, trong đó có 153 mã vào bảng chính. Việc này rất đáng chú ý với nhà đầu tư để nắm bắt sự thay đổi cách phân loại cổ phiếu."
+},
+"https://vnexpress.net/lo-anh-mo-hinh-cua-iphone-18-18e-va-air-2-5159922.html": {
+"sum": "Ảnh mô hình thực tế hé lộ iPhone 18 và 18e có thiết kế tương đồng còn iPhone Air 2 có thêm ống kính thứ hai. Thông tin này thu hút sự chú ý của tín đồ công nghệ đang mong chờ dòng sản phẩm mới."
+},
+"https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm": {
+"sum": "Cơ quan chức năng chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh đối với kiều bào và người nợ thuế. Động thái này đáng chú ý vì tạo điều kiện thuận lợi hơn cho kiều bào và người nợ thuế trong việc rà soát nghĩa vụ."
+},
+"https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction": {
+"sum": "Số vụ tai nạn giao thông trên một con đường ở Louisiana đã tăng 3,000% kể từ khi Meta bắt đầu xây dựng trung tâm dữ liệu. Tin này đáng chú ý vì cho thấy tác động hạ tầng quy mô lớn đến an toàn địa phương.",
+"tvi": "Các vụ tai nạn trên một con đường ở Louisiana tăng 3.000% kể từ khi xây dựng trung tâm dữ liệu của Meta",
+"ldvi": "Kể từ khi công ty công nghệ Meta bắt đầu xây dựng trung tâm dữ liệu trị giá 50 tỷ USD ở miền bắc Louisiana hai năm trước, khu vực này đã chứng kiến sự gia tăng đột biến các vụ tai nạn trên các con đường xung quanh.",
+"words": [
+{
+"w": "surge",
+"ipa": "/sɜːrdʒ/",
+"loai": "danh từ",
+"nghia": "sự tăng vọt",
+"vd": "The area has seen a surge in traffic. (Khu vực này đã chứng kiến lượng giao thông tăng vọt.)"
+},
+{
+"w": "construction",
+"ipa": "/kənˈstrʌkʃn/",
+"loai": "danh từ",
+"nghia": "việc xây dựng",
+"vd": "The construction will last for two years. (Việc xây dựng sẽ kéo dài trong hai năm.)"
+},
+{
+"w": "surrounding",
+"ipa": "/səˈraʊndɪŋ/",
+"loai": "tính từ",
+"nghia": "xung quanh",
+"vd": "They explored the surrounding areas. (Họ đã khám phá các khu vực xung quanh.)"
+}
+]
+},
+"https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": {
+"sum": "Các nhà nghiên cứu AI đang áp dụng xu hướng 'pace-quitting' do lo ngại tiến độ phát triển vượt xa sự an toàn. Điều này đáng chú ý vì có thể định hình lại cuộc đua trí tuệ nhân tạo.",
+"tvi": "Năm 2026 là thời điểm hiện tượng 'pace-quitting' trong giới AI xuất hiện",
+"ldvi": "Quên việc nghỉ việc trong tức giận đi — các nhà nghiên cứu AI đang từ bỏ nhịp độ làm việc vì lo ngại rằng sự phát triển đang vượt xa tính an toàn, thúc đẩy làn sóng quản lý có thể định hình lại cuộc đua hướng tới siêu trí tuệ vào năm 2027 và sau đó.",
+"words": [
+{
+"w": "outstripping",
+"ipa": "/ˌaʊtˈstrɪpɪŋ/",
+"loai": "động từ",
+"nghia": "vượt xa, bỏ xa",
+"vd": "Demand is outstripping supply. (Nhu cầu đang vượt quá nguồn cung.)"
+},
+{
+"w": "regulation",
+"ipa": "/ˌreɡjuˈleɪʃn/",
+"loai": "danh từ",
+"nghia": "quy định, sự quản lý",
+"vd": "New regulations were introduced. (Các quy định mới đã được ban hành.)"
+},
+{
+"w": "reshape",
+"ipa": "/ˌriːˈʃeɪp/",
+"loai": "động từ",
+"nghia": "định hình lại",
+"vd": "Technology will reshape the industry. (Công nghệ sẽ định hình lại ngành công nghiệp này.)"
+}
+]
+},
+"https://www.psypost.org/rising-high-school-attendance-temporarily-masked-an-earlier-decline-in-iq-scores/": {
+"sum": "Điểm IQ bắt đầu giảm sớm hơn tưởng tượng nhưng việc đi học trung học tăng cao đã che giấu điều này. Nghiên cứu này đáng chú ý vì mang cái nhìn mới về xu hướng trí thông minh.",
+"tvi": "Điểm IQ bắt đầu giảm sớm hơn tưởng tượng, nhưng tỷ lệ học sinh trung học tăng cao đã che giấu sự sụt giảm này, nghiên cứu cho thấy",
+"ldvi": "Một nghiên cứu quy mô lớn với gần 580.000 nam giới Na Uy phát hiện ra rằng điểm IQ bắt đầu giảm sớm hơn ở các nhóm có thu nhập cao hơn, trong khi tỷ lệ đi học trung học tăng vọt đã tạm thời che giấu sự sụt giảm đó ở những người có thu nhập thấp hơn.",
+"words": [
+{
+"w": "declining",
+"ipa": "/dɪˈklaɪnɪŋ/",
+"loai": "động từ",
+"nghia": "giảm sút",
+"vd": "Sales are declining rapidly. (Doanh số đang giảm sút nhanh chóng.)"
+},
+{
+"w": "temporarily",
+"ipa": "/ˈtempərərli/",
+"loai": "trạng từ",
+"nghia": "tạm thời",
+"vd": "The office is closed temporarily. (Văn phòng tạm thời đóng cửa.)"
+},
+{
+"w": "attendance",
+"ipa": "/əˈtendəns/",
+"loai": "danh từ",
+"nghia": "sự tham dự, chuyên cần",
+"vd": "School attendance is mandatory. (Việc đi học ở trường là bắt buộc.)"
+}
+]
+},
+"https://www.psypost.org/sex-matters-more-not-less-to-wives-happiness-when-they-do-most-of-the-housework-study-finds/": {
+"sum": "Chuyện chăn gối ảnh hưởng nhiều hơn đến hạnh phúc của người vợ làm hầu hết việc nhà. Điều này đáng chú ý vì làm sáng tỏ động lực trong hôn nhân.",
+"tvi": "Chuyện chăn gối quan trọng hơn, chứ không phải kém hơn, đối với hạnh phúc của người vợ khi họ làm phần lớn việc nhà, nghiên cứu cho thấy",
+"ldvi": "Những người đã kết hôn có xu hướng hạnh phúc hơn trong những năm họ có nhiều hoạt động tình dục hơn. Nhưng đối với phụ nữ, mối liên hệ đó yếu hơn khi việc nhà được chia đều và mạnh hơn khi họ làm gần như toàn bộ.",
+"words": [
+{
+"w": "tended",
+"ipa": "/ˈtended/",
+"loai": "động từ",
+"nghia": "có khuynh hướng",
+"vd": "He tended to be quiet. (Anh ấy có xu hướng ít nói.)"
+},
+{
+"w": "weaker",
+"ipa": "/ˈwiːkər/",
+"loai": "tính từ",
+"nghia": "yếu hơn",
+"vd": "The signal is weaker here. (Tín hiệu ở đây yếu hơn.)"
+},
+{
+"w": "evenly",
+"ipa": "/ˈiːvənli/",
+"loai": "trạng từ",
+"nghia": "một cách đều đặn",
+"vd": "Distribute the workload evenly. (Phân chia khối lượng công việc đều đặn.)"
+}
+]
 }
 }
