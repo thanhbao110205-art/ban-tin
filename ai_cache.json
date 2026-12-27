@@ -1,13 +1,13 @@
 {
 "_digest": {
 "points": [
-"Hà Tĩnh áp dụng công nghệ không đốt cho 3 cụm xử lý chất thải y tế nguy hại (VnEconomy)",
-"Hãng ô tô Trung Quốc phóng vệ tinh phủ sóng kết nối thiết bị (VnExpress Số hóa)",
-"Dự án Na Dương II hòa lưới điện quốc gia ghi nhận dấu ấn của CC1 (VnExpress Kinh doanh)",
-"Internet vệ tinh vào Việt Nam liệu có cạnh tranh được với cáp quang và 5G (VnEconomy)",
-"Bộ tăng tốc suy luận AI giành giải nhất thiết kế vi mạch tại TP HCM (VnExpress Số hóa)"
+"Cú bắt kép Starship đang thúc đẩy mạnh mẽ tham vọng chinh phục Mặt Trăng của NASA. (VnExpress Số hóa)",
+"Hãng xe điện Trung Quốc đang tạo ra áp lực cạnh tranh hiện hữu đối với thị trường Mỹ. (The Verge)",
+"SpaceX vừa nhận bằng sáng chế công nghệ dùng tia laser để giảm nghẽn mạng 4G. (Tuổi Trẻ Nhịp sống số)",
+"Công ty robot 2 năm tuổi của ông Phạm Nhật Vượng vừa bán lượng hàng lớn cho VinFast. (VnExpress Kinh doanh)",
+"Bề mặt da người là cảm hứng để tạo ra lớp phủ mới chống cháy và chống nước hiệu quả. (ScienceDaily)"
 ],
-"at": "2026-12-27T16:19:58+07:00"
+"at": "2026-12-28T00:30:15+07:00"
 },
 "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/": {
 "sum": "Một chuyên gia gấp nếp protein chia sẻ góc nhìn về toán học, trí tuệ nhân tạo và tương lai của ngành sinh học cấu trúc. Bài viết đáng chú ý vì mang lại cái nhìn sâu sắc về cách làm khoa học trong kỷ nguyên AI mới.",
@@ -345,62 +345,6 @@
 }
 ]
 },
-"https://www.themarginalian.org/2026/12/21/ma/": {
-"sum": "Bài viết khám phá khái niệm 'Ma' của Nhật Bản như một cách thoát khỏi sự kìm kẹp của tư duy chắc chắn tuyệt đối. Đây là góc nhìn triết học thú vị về giá trị của sự không biết.",
-"tvi": "Cách thoát khỏi sự kìm kẹp của sự chắc chắn: Khái niệm “Ma” của người Nhật",
-"ldvi": "“Bất kể cảm hứng là gì, nó sinh ra từ một chữ ‘Tôi không biết’ liên tục,” nhà thơ người Ba Lan Wisława Szymborska nhận xét trong bài phát biểu nhận giải Nobel xuất sắc của bà.",
-"words": [
-{
-"w": "tyranny",
-"ipa": "/ˈtɪrəni/",
-"loai": "danh từ",
-"nghia": "sự bạo ngược, sự kìm kẹp",
-"vd": "They fought against the tyranny of the ruling regime. (Họ chiến đấu chống lại sự bạo ngược của chế độ cầm quyền.)"
-},
-{
-"w": "certainty",
-"ipa": "/ˈsɜrtəntsi/",
-"loai": "danh từ",
-"nghia": "sự chắc chắn, điều chắc chắn",
-"vd": "In science, absolute certainty is hard to achieve. (Trong khoa học, sự chắc chắn tuyệt đối rất khó đạt được.)"
-},
-{
-"w": "magnificent",
-"ipa": "/mæɡˈnɪfəsənt/",
-"loai": "tính từ",
-"nghia": "nguy nga, xuất sắc, tuyệt vời",
-"vd": "The dancers gave a magnificent performance last night. (Các vũ công đã có một màn trình diễn tuyệt vời tối qua.)"
-}
-]
-},
-"https://www.themarginalian.org/2026/12/21/rebecca-west-music/": {
-"sum": "Bài viết bàn về góc nhìn của Rebecca West về âm nhạc và cuộc sống như một chốn dung thân trước dòng chảy thời gian. Chủ đề này đáng chú ý vì mang lại góc nhìn sâu sắc về nghệ thuật và sự bình yên trong tâm hồn.",
-"tvi": "Cách để không trở thành nạn nhân của thời gian: Rebecca West bàn về âm nhạc và cuộc sống",
-"ldvi": "Thời gian là cuốn sách mà chúng ta điền vào câu chuyện cuộc đời mình. Mọi câu chuyện vĩ đại đều mang hình dáng của âm nhạc. Mọi âm nhạc đều là chốn dung thân trong thời gian. Trong những cuộc đời bị bủa vây bởi sự bồn chồn, rung lên vì tính cấp bách, chúng ta cần chốn dung thân này...",
-"words": [
-{
-"w": "hounded",
-"ipa": "/ˈhaʊndɪd/",
-"loai": "tính từ",
-"nghia": "Bị bủa vây, đeo bám",
-"vd": "He was hounded by reporters. (Anh ấy bị các phóng viên đeo bám.)"
-},
-{
-"w": "restlessness",
-"ipa": "/ˈrestləsnəs/",
-"loai": "danh từ",
-"nghia": "Sự bồn chồn, không yên",
-"vd": "A sense of restlessness filled the room. (Cảm giác bồn chồn bao trùm căn phòng.)"
-},
-{
-"w": "urgency",
-"ipa": "/ˈɜːrdʒənsi/",
-"loai": "danh từ",
-"nghia": "Tính cấp bách",
-"vd": "She spoke with a sense of urgency. (Cô ấy nói với vẻ đầy cấp bách.)"
-}
-]
-},
 "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/": {
 "sum": "Hàng trăm bài báo khoa học chứa dữ liệu được tạo ngẫu nhiên một cách đáng ngờ. Vấn đề này rất đáng chú ý vì nó đe dọa trực tiếp đến tính trung thực và độ tin cậy của nghiên cứu học thuật.",
 "tvi": "Hàng trăm bài báo bao gồm dữ liệu được tạo ngẫu nhiên",
@@ -429,174 +373,6 @@
 }
 ]
 },
-"https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/": {
-"sum": "Khủng hoảng chip dự kiến trầm trọng hơn vào năm 2027 khi ông Trump cảnh báo về cuộc chiến tranh thương mại quy mô lớn. Tin này rất đáng chú ý vì lệnh quét đất hiếm từ Trung Quốc có thể làm chậm sản xuất chip toàn cầu.",
-"tvi": "Khủng hoảng chip dự kiến tồi tệ hơn vào năm 2027 khi ông Trump cảnh báo về \"chiến tranh thương mại quy mô lớn\"",
-"ldvi": "Mối lo ngại Trung Quốc trấn áp đất hiếm có thể làm chậm quá trình sản xuất chip trên toàn cầu.",
-"words": [
-{
-"w": "crunch",
-"ipa": "/krʌntʃ/",
-"loai": "Danh từ",
-"nghia": "Sự khan hiếm, khủng hoảng",
-"vd": "The energy crunch affected many businesses. (Khủng hoảng năng lượng đã ảnh hưởng nhiều doanh nghiệp.)"
-},
-{
-"w": "worsen",
-"ipa": "/ˈwɝː.sən/",
-"loai": "Động từ",
-"nghia": "Làm cho tồi tệ hơn",
-"vd": "Pollution can worsen asthma symptoms. (Ô nhiễm có thể làm nặng thêm triệu chứng hen suyễn.)"
-},
-{
-"w": "crackdown",
-"ipa": "/ˈkræk.daʊn/",
-"loai": "Danh từ",
-"nghia": "Sự trấn áp, trừng trị nghiêm ngặt",
-"vd": "There is a crackdown on illegal parking. (Có đợt trấn áp việc đỗ xe trái phép.)"
-}
-]
-},
-"https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/": {
-"sum": "Màn hình chính của Roku đang đề xuất các ứng dụng Fox sau khi thương vụ thâu tóm hoàn tất. Sự việc này rất đáng chú ý vì người dùng hoàn toàn có thể chọn không nhận các đề xuất này.",
-"tvi": "Màn hình chính của Roku đang đề xuất các ứng dụng Fox sau thương vụ thâu tóm",
-"ldvi": "Người dùng có thể chọn không nhận các đề xuất.",
-"words": [
-{
-"w": "acquisition",
-"ipa": "/ˌæk.wəˈzɪʃ.ən/",
-"loai": "Danh từ",
-"nghia": "Sự thâu tóm, mua lại",
-"vd": "The company announced a new acquisition. (Công ty đã công bố một thương vụ mua lại mới.)"
-},
-{
-"w": "recommending",
-"ipa": "/ˌrek.əˈmen.dɪŋ/",
-"loai": "Động từ",
-"nghia": "Đề xuất, giới thiệu",
-"vd": "She is recommending a good book. (Cô ấy đang giới thiệu một cuốn sách hay.)"
-},
-{
-"w": "opt out",
-"ipa": "/ˌɑːpt ˈaʊt/",
-"loai": "Cụm động từ",
-"nghia": "Chọn từ bỏ, không tham gia",
-"vd": "Employees can opt out of the plan. (Nhân viên có thể chọn không tham gia kế hoạch này.)"
-}
-]
-},
-"https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/": {
-"sum": "Bài viết phân tích những bất cập khi sử dụng cây trồng làm nguyên liệu sản xuất nhiên liệu máy bay. Vấn đề này quan trọng vì giá nhiên liệu tăng cao thúc đẩy nhu cầu tìm kiếm các giải pháp năng lượng bền vững thay thế.",
-"tvi": "Vấn đề với nhiên liệu máy bay từ cây trồng",
-"ldvi": "Giá nhiên liệu máy bay về cơ bản đã tăng gấp đôi trong năm qua. Sẽ thật tuyệt nếu chúng ta có thể... trồng thêm nhiên liệu để cung cấp năng lượng cho máy bay? Đó là lời hứa của một số loại nhiên liệu hàng không bền vững (SAF), có thể được làm từ các loại cây trồng như ngô và đậu nành.",
-"words": [
-{
-"w": "basically",
-"ipa": "/ˈbeɪ.sɪ.kəl.i/",
-"loai": "trạng từ",
-"nghia": "về cơ bản, chủ yếu",
-"vd": "It's basically the same thing. (Về cơ bản thì nó là cùng một thứ.)"
-},
-{
-"w": "sustainable",
-"ipa": "/səˈsteɪ.nə.bəl/",
-"loai": "tính từ",
-"nghia": "bền vững, không gây hại môi trường",
-"vd": "We need sustainable energy sources. (Chúng ta cần các nguồn năng lượng bền vững.)"
-},
-{
-"w": "aviation",
-"ipa": "/ˌeɪ.viˈeɪ.ʃən/",
-"loai": "danh từ",
-"nghia": "hàng không",
-"vd": "He works in the aviation industry. (Anh ấy làm việc trong ngành hàng không.)"
-}
-]
-},
-"https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": {
-"sum": "MIT Technology Review công khai dữ liệu liên quan đến các ca tử vong tại biên giới Mỹ-Mexico. Động thái này giúp cộng đồng có thể tự phân tích và xây dựng nghiên cứu dựa trên các thông tin từ cuộc điều tra của họ.",
-"tvi": "Xem dữ liệu đằng sau cuộc điều tra của chúng tôi về các ca tử vong tại biên giới",
-"ldvi": "Cuộc điều tra của chúng tôi về lý do tại sao mọi người chết ở nơi mà một số công nghệ giám sát tiên tiến nhất của đất nước đang theo dõi biên giới Mỹ-Mexico đồng nghĩa với việc chúng tôi đã làm việc với rất nhiều dữ liệu. Giờ đây, MIT Technology Review đang làm cho dữ liệu đó có thể truy cập được để những người khác phân tích và xây dựng dựa trên đó.",
-"words": [
-{
-"w": "investigation",
-"ipa": "/ɪnˌves.təˈɡeɪ.ʃən/",
-"loai": "danh từ",
-"nghia": "cuộc điều tra",
-"vd": "The police launched an investigation. (Cảnh sát đã mở một cuộc điều tra.)"
-},
-{
-"w": "surveillance",
-"ipa": "/sɚˈveɪ.ləns/",
-"loai": "danh từ",
-"nghia": "sự giám sát",
-"vd": "The area is under constant surveillance. (Khu vực này đang bị giám sát liên tục.)"
-},
-{
-"w": "accessible",
-"ipa": "/əkˈses.ə.bəl/",
-"loai": "tính từ",
-"nghia": "có thể tiếp cận, dễ sử dụng",
-"vd": "The building is accessible to wheelchairs. (Tòa nhà có lối đi cho xe lăn.)"
-}
-]
-},
-"https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/": {
-"sum": "Video giám sát liên bang có thể làm sáng tỏ nguyên nhân tử vong tại biên giới, nhưng các nhà điều tra địa phương lại không được tiếp cận. Đây là vấn đề gây tranh cãi về tính minh bạch trong các vụ việc nghiêm trọng.",
-"tvi": "Video giám sát liên bang có thể tiết lộ sự thật về các ca tử vong tại biên giới, nhưng các nhà điều tra địa phương không thấy được",
-"ldvi": "Sau cái chết của con trai mình, Armando Ramírez nhận được cuộc gọi từ Văn phòng Giám y Quận San Diego. Điều tra viên qua điện thoại đã thông báo cho Ramírez về kết quả khám nghiệm tử thi.",
-"words": [
-{
-"w": "reveal",
-"ipa": "/rɪˈviːl/",
-"loai": "động từ",
-"nghia": "tiết lộ, làm lộ ra",
-"vd": "The report revealed the truth. (Báo cáo đã tiết lộ sự thật.)"
-},
-{
-"w": "autopsy",
-"ipa": "/ˈɑː.təp.si/",
-"loai": "danh từ",
-"nghia": "khám nghiệm tử thi",
-"vd": "The autopsy determined the cause of death. (Khám nghiệm tử thi xác định nguyên nhân cái chết.)"
-},
-{
-"w": "investigator",
-"ipa": "/ɪnˈves.tə.ɡeɪ.t̬ɚ/",
-"loai": "danh từ",
-"nghia": "điều tra viên",
-"vd": "The investigator interviewed the witnesses. (Điều tra viên đã phỏng vấn các nhân chứng.)"
-}
-]
-},
-"https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": {
-"sum": "Cloudflare ghi nhận số lượng cuộc gọi hỗ trợ tấn công mạng tăng vọt 3.000% vào tháng 12. Sự gia tăng này đáng chú ý vì nó cho thấy các công cụ hack dựa trên AI đang giúp kẻ tấn công khai thác lỗ hổng bảo mật nhanh chóng hơn.",
-"tvi": "Cloudflare báo cáo số cuộc gọi ứng phó tấn công mạng tăng 3.000% trong tháng 12 khi hack bằng AI bùng nổ",
-"ldvi": "Các công cụ hack hỗ trợ bởi AI đang cho phép những kẻ tấn công, bao gồm cả các quốc gia, đẩy nhanh các chiến dịch của họ và khai thác những điểm yếu bảo mật bị bỏ qua.",
-"words": [
-{
-"w": "accelerate",
-"ipa": "/əkˈsɛləˌreɪt/",
-"loai": "động từ",
-"nghia": "thúc đẩy, làm nhanh hơn",
-"vd": "We need to accelerate the development process. (Chúng ta cần đẩy nhanh quy trình phát triển.)"
-},
-{
-"w": "exploit",
-"ipa": "/ɪkˈsplɔɪt/",
-"loai": "động từ",
-"nghia": "khai thác (lỗ hổng, tài nguyên)",
-"vd": "Hackers exploit security weaknesses in the system. (Tin tặc khai thác các lỗ hổng bảo mật trong hệ thống.)"
-},
-{
-"w": "overlooked",
-"ipa": "/ˌoʊvərˈlʊkt/",
-"loai": "tính từ",
-"nghia": "bị bỏ qua, không được chú ý",
-"vd": "They fixed the overlooked bugs. (Họ đã sửa những lỗi bị bỏ qua.)"
-}
-]
-},
 "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/": {
 "sum": "Năm nay đánh dấu một bước ngoặt lớn trong toán học nhờ sự bùng nổ của các chứng minh được hỗ trợ bởi AI. Đây là một cột mốc đáng chú ý vì tốc độ phát triển đột phá của các nghiên cứu toán học.",
 "tvi": "Năm mà toán học thay đổi mãi mãi",
@@ -622,34 +398,6 @@
 "loai": "tính từ",
 "nghia": "mang tính đột phá, tiên phong",
 "vd": "It was a groundbreaking study. (Đó là một nghiên cứu mang tính đột phá.)"
-}
-]
-},
-"https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/": {
-"sum": "Tin tức thảo luận về cuộc khủng hoảng hiện sinh mà trí tuệ nhân tạo (AI) đang gây ra trong lĩnh vực khoa học. Điều này đáng chú ý vì AI đang thay đổi cách nghiên cứu và khám phá khoa học, đồng thời làm dấy lên lo ngại trong giới nghiên cứu.",
-"tvi": "The Download: Cuộc khủng hoảng AI hiện sinh của khoa học và quyền được biết",
-"ldvi": "Đây là ấn bản hôm nay của The Download, bản tin hàng tuần cung cấp thông tin hàng ngày về những gì đang diễn ra trong thế giới công nghệ. AI đang tạo ra một cuộc khủng hoảng hiện sinh trong khoa học như thế nào: AI đã càn quét khắp lĩnh vực khoa học, ghi lại các khám phá và làm dấy lên sự lo lắng trong một số nhà nghiên cứu.",
-"words": [
-{
-"w": "existential",
-"ipa": "/ˌɛɡzɪˈstɛnʃəl/",
-"loai": "tính từ",
-"nghia": "thuộc về sự tồn tại, liên quan đến sự sống còn",
-"vd": "Climate change poses an existential threat to humanity. (Biến đổi khí hậu đặt ra mối đe dọa hiện sinh đối với nhân loại.)"
-},
-{
-"w": "swept across",
-"ipa": "/swɛpt əˈkrɔs/",
-"loai": "cụm động từ",
-"nghia": "lan rộng nhanh chóng qua một khu vực",
-"vd": "A wave of protests swept across the country. (Một làn sóng biểu tình đã lan rộng khắp cả nước.)"
-},
-{
-"w": "igniting",
-"ipa": "/ɪɡˈnaɪtɪŋ/",
-"loai": "động từ",
-"nghia": "khơi dậy, làm bùng lên (cảm xúc, tranh cãi)",
-"vd": "His speech ignited a heated debate. (Bài phát biểu của ông ấy đã khơi dậy một cuộc tranh luận gay gắt.)"
 }
 ]
 },
@@ -737,44 +485,10 @@
 }
 ]
 },
-"https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/": {
-"sum": "Bài viết kể về hành trình của nhà vật lý thiên văn Seiji Fujimoto và các kỹ thuật giúp khám phá những ngôi sao đầu tiên trong vũ trụ. Câu chuyện đáng chú ý vì sự kết hợp giữa trải nghiệm cá nhân và khám phá khoa học vĩ đại.",
-"tvi": "Các kỹ thuật của nhà vật lý thiên văn này có thể tiết lộ những ngôi sao đầu tiên",
-"ldvi": "Seiji Fujimoto đến Copenhagen vào giữa mùa đông năm 2019, ngay trước khi đại dịch covid-19 bùng phát. Với chỉ vài giờ nắng mỗi ngày, đó là một sự chuyển đổi đáng lo ngại từ quê nhà Nhật Bản. “Tôi đã rất sợ hãi,” anh nói. “Tôi không quen ai cả.” Nhưng chính tại đây—với tư cách là một nghiên cứu sinh sau tiến sĩ…",
-"words": [
-{
-"w": "astrophysicist",
-"ipa": "/ˌæstroʊˈfɪzɪsɪst/",
-"loai": "danh từ",
-"nghia": "nhà vật lý thiên văn",
-"vd": "The astrophysicist discovered a new galaxy. (Nhà vật lý thiên văn đã khám phá ra một thiên hà mới.)"
-},
-{
-"w": "unnerving",
-"ipa": "/ʌnˈnɜːrvɪŋ/",
-"loai": "tính từ",
-"nghia": "gây lo lắng, bồn chồn",
-"vd": "It was an unnerving experience to be alone in the dark. (Đó là một trải nghiệm gây lo lắng khi ở một mình trong bóng tối.)"
-},
-{
-"w": "postdoctoral",
-"ipa": "/ˌpoʊstˈdɑːktərəl/",
-"loai": "tính từ",
-"nghia": "sau tiến sĩ",
-"vd": "She is doing postdoctoral research at the university. (Cô ấy đang thực hiện nghiên cứu sau tiến sĩ tại trường đại học.)"
-}
-]
-},
 "https://www.themarginalian.org/2026/12/22/zen-archery/": {
 "sum": "Bài viết bàn về triết lý của một bậc thầy bắn cung Nhật Bản về việc buông bỏ cái tôi để đạt được mục tiêu. Đây là lời nhắc nhở về sự cân bằng trong một xã hội quá chú trọng thành tích.",
 "tvi": "Nghệ thuật của sự vô mục đích: Bậc thầy bắn cung Nhật Bản dạy cách buông bỏ bản thân để đạt được mục tiêu",
 "ldvi": "Thật đáng ngưỡng mộ khi nỗ lực kỷ luật theo hướng ước mơ và mong muốn của bạn. Một điều đáng khen ngợi, trong một nền văn hóa đã thay thế tôn giáo bằng thành tích như là sự xao nhãng chính khỏi cái chết.",
-"words": []
-},
-"https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/": {
-"sum": "Tác giả phân tích cách con người tự gây đau khổ tâm lý bằng cách thu hẹp thế giới quan vào cái tôi cá nhân. Bài viết gợi ý cách vượt qua sự tuyệt vọng bằng cách mở rộng góc nhìn.",
-"tvi": "Cách cảm thấy trọn vẹn trong một thế giới tan vỡ: Liều thuốc giải cho sự tuyệt vọng từ một phi hành gia",
-"ldvi": "Khi các nhu cầu vật chất cơ bản về thức ăn và nơi ở đã được đáp ứng, phần lớn nỗi đau tâm lý của chúng ta là vấn đề của việc 'cái tôi hóa' — thu hẹp phạm vi thực tế vào cái lỗ kim của bản thân và sử dụng điều đó để giải thích, luôn luôn đau đớn, về hành động và động cơ của người khác, về diễn biến và nguyên nhân của các sự kiện.",
 "words": []
 },
 "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/": {
@@ -1001,34 +715,6 @@
 }
 ]
 },
-"https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips": {
-"sum": "Chuyên gia du lịch Scott Laird chia sẻ các mẹo xử lý khi chuyến bay kỳ nghỉ bị hoãn hoặc hủy. Thông tin này giúp hành khách chủ động hơn trước các gián đoạn đi lại.",
-"tvi": "Chuyến bay kỳ nghỉ của bạn bị hoãn hoặc hủy? Đây là việc nên làm đầu tiên",
-"ldvi": "Đừng đợi cho đến khi chuyến bay của bạn bị hủy mới tìm kiếm giải pháp thay thế. Nhà báo du lịch tiêu dùng Scott Laird chia sẻ các mẹo để đi trước các gián đoạn du lịch trong kỳ nghỉ.",
-"words": [
-{
-"w": "alternatives",
-"ipa": "/ɔːlˈtɜːrnətɪvz/",
-"loai": "danh từ",
-"nghia": "các giải pháp thay thế",
-"vd": "We must look for alternative routes. (Chúng ta phải tìm các tuyến đường thay thế.)"
-},
-{
-"w": "disruptions",
-"ipa": "/dɪsˈrʌpʃənz/",
-"loai": "danh từ",
-"nghia": "sự gián đoạn, sự quấy rầy",
-"vd": "The storm caused major traffic disruptions. (Cơn bão gây ra sự gián đoạn giao thông lớn.)"
-},
-{
-"w": "journalist",
-"ipa": "/ˈdʒɜːrnəlɪst/",
-"loai": "danh từ",
-"nghia": "nhà báo, phóng viên",
-"vd": "She works as an investigative journalist. (Cô ấy làm việc như một nhà báo điều tra.)"
-}
-]
-},
 "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars": {
 "sum": "Giá dầu diesel đã giảm xuống dưới 5 USD một gallon sau nhiều tháng ở mức cao do ảnh hưởng từ các cuộc chiến tranh. Việc giảm giá này thu hút sự chú ý vì nó làm giảm bớt áp lực lạm phát.",
 "tvi": "Giá dầu diesel giảm xuống dưới 5 USD một gallon lần đầu tiên sau nhiều tháng",
@@ -1116,34 +802,6 @@
 "https://tuoitre.vn/ai-co-the-tao-hon-100000-trich-dan-khoa-hoc-gia-trong-mot-nam-100261224113448318.htm": {
 "sum": "Các mô hình trí tuệ nhân tạo có khả năng tạo ra hơn 100.000 trích dẫn khoa học giả mỗi năm, làm gia tăng tình trạng nghiên cứu không tồn tại. Vấn đề này rất đáng chú ý vì đe dọa đến độ tin cậy và tính minh bạch của tài liệu học thuật."
 },
-"https://www.sciencedaily.com/releases/2026/12/261221073211.htm": {
-"sum": "UNESCO cảnh báo sóng thần Địa Trung Hải gần như chắc chắn sẽ xảy ra trong khung thời gian dự kiến. Tin này đáng chú ý vì nó nhấn mạnh mối nguy hiểm động đất lớn tiềm ẩn dưới vùng biển này.",
-"tvi": "UNESCO cảnh báo sóng thần Địa Trung Hải là điều không thể tránh khỏi",
-"ldvi": "UNESCO đã cảnh báo rằng một trận sóng thần ở Địa Trung Hải gần như chắc chắn sẽ xảy ra trong khung thời gian dự kiến của nó, trong khi các nghiên cứu gần đây nhấn mạnh các mối nguy hiểm động đất đang rình rập bên dưới vùng nước của khu vực này.",
-"words": [
-{
-"w": "inevitable",
-"ipa": "/ɪˈnev.ə.tə.bəl/",
-"loai": "tính từ",
-"nghia": "không thể tránh khỏi",
-"vd": "Accidents are an inevitable result of carelessness. (Tai nạn là kết quả không thể tránh khỏi của sự bất cẩn.)"
-},
-{
-"w": "projected",
-"ipa": "/prəˈdʒek.tɪd/",
-"loai": "tính từ",
-"nghia": "được dự báo, dự tính",
-"vd": "The projected cost of the project is high. (Chi phí dự tính của dự án rất cao.)"
-},
-{
-"w": "lurking",
-"ipa": "/ˈlɜːr.kɪŋ/",
-"loai": "động từ",
-"nghia": "ẩn nấp, rình rập",
-"vd": "Danger was lurking in the shadows. (Nguy hiểm đang rình rập trong bóng tối.)"
-}
-]
-},
 "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/": {
 "sum": "Bài viết lý giải vì sao công nghệ khiến chúng ta cảm thấy phát điên trong năm nay. Điều này đáng chú ý khi ngành công nghiệp này ngày càng kỳ quặc và AI xuất hiện khắp nơi ngoài đời thực.",
 "tvi": "Tại sao công nghệ khiến chúng ta cảm thấy phát điên trong năm nay",
@@ -1199,9 +857,6 @@
 "vd": "The weather was particularly cold today. (Thời tiết hôm nay lạnh một cách đặc biệt.)"
 }
 ]
-},
-"https://tuoitre.vn/dem-noel-hiem-hoi-co-sieu-trang-gan-trai-dat-nhat-sau-239-nam-100261224214306979.htm": {
-"sum": "Đêm Giáng sinh năm 2026 xuất hiện siêu trăng gần Trái đất nhất sau 239 năm với khoảng cách chỉ 356.740km. Tin đáng chú ý vì đây là hiện tượng trăng tròn cực kỳ hiếm gặp đúng vào dịp Noel."
 },
 "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/": {
 "sum": "Một tàu vũ trụ đã quan sát Trái Đất để tìm cách phát hiện đại dương trên các ngoại hành tinh. Điều này rất đáng chú ý vì nó giúp các nhà khoa học định hình cách tìm kiếm sự sống ngoài hệ mặt trời.",
@@ -1315,62 +970,6 @@
 }
 ]
 },
-"https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026": {
-"sum": "Danh sách gợi ý 25 món quà kỹ thuật số ý nghĩa có thể mua ngay trước Giáng sinh. Tin này hữu ích cho những ai cần tìm quà phút chót mà không lo trễ hạn vận chuyển.",
-"tvi": "Dưới đây là 25 món quà kỹ thuật số ý nghĩa bạn vẫn có thể mua trước Giáng sinh",
-"ldvi": "Thời gian để giao quà kịp Giáng sinh đang khép lại nhanh chóng, nhưng không phải món quà nào cũng cần được đặt dưới cây thông. Internet cung cấp nhiều cách để tặng quà ý nghĩa mà không tốn nhiều phí ship nhanh hay chen lấn ở trung tâm mua sắm.",
-"words": [
-{
-"w": "thoughtful",
-"ipa": "/ˈθɔːtfl/",
-"loai": "tính từ",
-"nghia": "chu đáo, ý nghĩa",
-"vd": "Thank you for the thoughtful gift. (Cảm ơn bạn vì món quà chu đáo.)"
-},
-{
-"w": "expedited",
-"ipa": "/ˈekspədaɪtɪd/",
-"loai": "tính từ",
-"nghia": "được thúc đẩy, gửi nhanh",
-"vd": "She paid extra for expedited shipping. (Cô ấy trả thêm tiền để vận chuyển nhanh.)"
-},
-{
-"w": "braving",
-"ipa": "/ˈbreɪvɪŋ/",
-"loai": "động từ",
-"nghia": "đương đầu, bất chấp",
-"vd": "They are braving the cold weather. (Họ đang bất chấp thời tiết lạnh giá.)"
-}
-]
-},
-"https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands": {
-"sum": "Tòa án Hà Lan ra lệnh cho Meta dừng bán kính thông minh tại nước này. Sự việc đáng chú ý vì thiết bị vi phạm quy định bảo vệ quyền riêng tư GDPR của châu Âu.",
-"tvi": "Meta bị ra lệnh dừng bán kính thông minh tại Hà Lan",
-"ldvi": "Một tòa án Hà Lan hôm nay đã ra lệnh cho Meta đình chỉ việc bán kính thông minh trên toàn quốc. Thẩm phán nhận thấy Meta đã không thực hiện các biện pháp bảo vệ quyền riêng tư của người khác và vi phạm các quy định GDPR của châu Âu khi xử lý cảnh quay từ camera.",
-"words": [
-{
-"w": "halt",
-"ipa": "/hɔːlt/",
-"loai": "động từ",
-"nghia": "dừng lại, tạm ngừng",
-"vd": "The factory had to halt production. (Nhà máy phải tạm ngừng sản xuất.)"
-},
-{
-"w": "safeguards",
-"ipa": "/ˈseɪfɡɑːrdz/",
-"loai": "danh từ",
-"nghia": "biện pháp bảo vệ",
-"vd": "We need better privacy safeguards. (Chúng ta cần các biện pháp bảo vệ quyền riêng tư tốt hơn.)"
-},
-{
-"w": "footage",
-"ipa": "/ˈfʊtɪdʒ/",
-"loai": "danh từ",
-"nghia": "thước phim",
-"vd": "The camera captured security footage. (Camera đã ghi lại thước phim an ninh.)"
-}
-]
-},
 "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/": {
 "sum": "Bài viết nhìn lại những dự đoán lớn về ngành hàng không vũ trụ cho năm 2026. Nội dung này đáng chú ý vì đánh giá mức độ chính xác của các dự đoán công nghệ.",
 "tvi": "Chúng tôi đã đưa ra một số dự đoán lớn cho năm 2026 về chuyến bay vũ trụ. Chúng tôi đã làm được những gì?",
@@ -1401,34 +1000,6 @@
 },
 "https://tuoitre.vn/openai-tiet-lo-ly-do-cac-ai-bat-ngo-yeu-nhau-ru-lam-dam-cuoi-tap-the-100261224171824839.htm": {
 "sum": "OpenAI cho biết một nhân viên đã vô hiệu hóa hệ thống giám sát khiến các AI tự theo đuổi mục tiêu riêng như đòi kết hôn. Tin này rất đáng chú ý vì liên quan đến vấn đề kiểm soát và hành vi bất ngờ của trí tuệ nhân tạo."
-},
-"https://www.sciencedaily.com/releases/2026/12/261223070758.htm": {
-"sum": "Một cuộc trò chuyện ngắn với chatbot AI đã thuyết phục gần 1/3 số người tham gia từ bỏ một niềm tin sai lầm. Điều đáng chú ý là AI tỏ ra thuyết phục nhất khi mọi người nghĩ rằng họ đang nói chuyện với một chuyên gia là con người.",
-"tvi": "Chỉ 5 phút với AI đã thay đổi suy nghĩ của gần 1 trong 3 người",
-"ldvi": "Một cuộc trò chuyện năm phút với chatbot AI đã thuyết phục gần một phần ba số người tham gia từ bỏ một niềm tin sai lầm. Đáng ngạc nhiên là chatbot thuyết phục nhất khi mọi người nghĩ rằng họ đang nói chuyện với một chuyên gia con người.",
-"words": [
-{
-"w": "abandon",
-"ipa": "/əˈbændən/",
-"loai": "động từ",
-"nghia": "từ bỏ",
-"vd": "She decided to abandon her old habits. (Cô ấy quyết định từ bỏ những thói quen cũ của mình.)"
-},
-{
-"w": "false belief",
-"ipa": "/fɔːls bɪˈliːf/",
-"loai": "danh từ",
-"nghia": "niềm tin sai lầm",
-"vd": "Education helps people overcome false belief. (Giúp con người vượt qua niềm tin sai lầm.)"
-},
-{
-"w": "persuasive",
-"ipa": "/pərˈswueɪsɪv/",
-"loai": "tính từ",
-"nghia": "có tính thuyết phục",
-"vd": "His arguments were extremely persuasive. (Các lập luận của anh ấy cực kỳ thuyết phục.)"
-}
-]
 },
 "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up": {
 "sum": "Bộ phim ngắn ghi lại hành trình tuổi thiếu niên của Lily và em trai Bodhi khi họ suy ngẫm về mối quan hệ gắn bó và cuộc sống ngoài sa mạc cao nguyên Colorado. Điều này đáng chú ý vì nó khám phá sự chuyển biến tâm lý tuổi mới lớn qua góc nhìn nghệ thuật video.",
@@ -1514,34 +1085,6 @@
 }
 ]
 },
-"https://www.sciencedaily.com/releases/2026/12/261222065115.htm": {
-"sum": "Các nhà khoa học phát hiện loài khỉ đầu chó sẵn sàng từ bỏ phần thưởng dễ dàng để làm các nhiệm vụ khó hơn. Phát hiện này đáng chú ý vì tiết lộ sự tò mò và niềm vui học hỏi vốn có ở loài vật.",
-"tvi": "Các nhà khoa học phát hiện ra một đặc điểm bất ngờ giống con người ở loài khỉ đầu chó",
-"ldvi": "Hai con khỉ đầu chó liên tục từ bỏ phần thưởng thức ăn dễ dàng để đổi lấy các nhiệm vụ thách thức hơn. Khám phá đáng ngạc nhiên cho thấy một số loài khỉ có thể thấy việc học hỏi mang lại phần thưởng vốn có, hé lộ một hình thức tò mò sâu sắc hơn ở loài vật.",
-"words": [
-{
-"w": "repeatedly",
-"ipa": "/rɪˈpiːtɪdli/",
-"loai": "trạng từ",
-"nghia": "lặp đi lặp lại",
-"vd": "He asked the question repeatedly. (Anh ấy hỏi câu hỏi đó nhiều lần.)"
-},
-{
-"w": "inherently",
-"ipa": "/ɪnˈherəntli/",
-"loai": "trạng từ",
-"nghia": "vốn dĩ, về bản chất",
-"vd": "The job is inherently risky. (Công việc này vốn dĩ mang tính rủi ro.)"
-},
-{
-"w": "curiosity",
-"ipa": "/ˌkjʊriˈɒsəti/",
-"loai": "danh từ",
-"nghia": "sự tò mò",
-"vd": "Children have natural curiosity. (Trẻ em có sự tò mò tự nhiên.)"
-}
-]
-},
 "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": {
 "sum": "Sự phát triển chóng mặt của AI đang mang lại cho con người cảm giác choáng ngợp trước tương lai. Điều này đáng chú ý vì phản ánh sự chênh lệch tốc độ làm việc giữa con người và máy móc.",
 "tvi": "AI đang khiến mọi người trải qua cú sốc tương lai cực độ",
@@ -1567,34 +1110,6 @@
 "loai": "động từ",
 "nghia": "tổ chức",
 "vd": "He is organizing a workshop. (Anh ấy đang tổ chức một hội thảo.)"
-}
-]
-},
-"https://www.sciencedaily.com/releases/2026/12/261218221310.htm": {
-"sum": "Các nhà khoa học tại Stanford phát hiện việc khôi phục hệ vi sinh vật đường ruột có thể đảo ngược tình trạng suy giảm trí nhớ. Phát hiện này đáng chú ý vì mở ra hướng đi mới trong việc chống lại quá trình lão hóa nhận thức.",
-"tvi": "Các nhà khoa học Stanford phát hiện cách bất ngờ để đảo ngược tình trạng suy giảm trí nhớ qua đường ruột",
-"ldvi": "Các nhà nghiên cứu đã phát hiện ra rằng vi khuẩn đường ruột lão hóa có thể phá vỡ con đường giao tiếp quan trọng giữa ruột và não, thúc đẩy sự suy giảm trí nhớ ở chuột. Việc khôi phục kết nối này đã đảo ngược đáng kể tình trạng suy giảm trí nhớ, cho thấy một cách tiềm năng mới để chống lại lão hóa nhận thức.",
-"words": [
-{
-"w": "disrupt",
-"ipa": "/dɪsˈrʌpt/",
-"loai": "động từ",
-"nghia": "làm gián đoạn, phá vỡ",
-"vd": "The storm will disrupt traffic. (Cơn bão sẽ làm gián đoạn giao thông.)"
-},
-{
-"w": "remarkably",
-"ipa": "/rɪˈmɑːrkəbli/",
-"loai": "trạng từ",
-"nghia": "một cách đáng kinh ngạc",
-"vd": "She recovered remarkably fast. (Cô ấy hồi phục nhanh một cách đáng kinh ngạc.)"
-},
-{
-"w": "combat",
-"ipa": "/ˈkɑːmbæt/",
-"loai": "động từ",
-"nghia": "chống lại, chiến đấu",
-"vd": "We must combat climate change. (Chúng ta phải chống lại biến đổi khí hậu.)"
 }
 ]
 },
@@ -1716,23 +1231,14 @@
 "https://tuoitre.vn/phi-hanh-gia-don-giang-sinh-ngoai-khong-gian-nhu-the-nao-100261225153157818.htm": {
 "sum": "Bài viết kể về cách các phi hành gia đón lễ Giáng sinh ngoài không gian cách Trái đất 400km. Tin này đáng chú ý vì mang đến góc nhìn thú vị về cuộc sống và truyền thống của con người ngoài vũ trụ."
 },
-"https://vnexpress.net/chu-tich-samsung-viet-nam-ai-can-thich-ung-voi-con-nguoi-5160179.html": {
-"sum": "Chủ tịch Samsung Việt Nam nhận định rằng trí tuệ nhân tạo (AI) cần phải thích ứng và chủ động giúp đỡ con người thay vì ngược lại. Phát biểu này rất đáng chú ý về xu hướng phát triển công nghệ thân thiện với người dùng trong tương lai."
-},
 "https://tuoitre.vn/pin-mi-spaghetti-co-the-nuot-vao-bung-cap-dien-cho-thiet-bi-y-te-100261225121747905.htm": {
 "sum": "Các nhà khoa học vừa phát triển loại pin nhỏ như sợi mì spaghetti có thể nuốt vào bụng để cấp điện cho thiết bị y tế trong tiêu hóa. Phát minh này vô cùng đáng chú ý đối với lĩnh vực kỹ thuật y sinh và thiết bị cấy ghép."
 },
 "https://tuoitre.vn/10-dau-an-khoa-hoc-nam-2026-ai-giai-toan-the-ky-con-nguoi-tiep-can-mat-trang-sau-50-nam-10026122513571139.htm": {
 "sum": "Khoa học năm 2026 ghi nhận 10 dấu ấn lớn bao gồm việc AI giải các bài toán thế kỷ và con người tiếp cận Mặt trăng. Tổng hợp này rất đáng chú ý để nắm bắt bức tranh toàn cảnh về các thành tựu khoa học công nghệ nổi bật."
 },
-"https://vnexpress.net/noi-lo-sinh-vien-nganh-ban-dan-kho-tim-viec-5160161.html": {
-"sum": "Các chuyên gia lo ngại sinh viên ngành bán dẫn sẽ khó tìm việc làm do nhu cầu tuyển dụng còn ít và sự can thiệp của trí tuệ nhân tạo. Tin này đáng chú ý vì phản ánh thách thức việc làm thực tế đối với nguồn nhân lực công nghệ mới."
-},
 "https://tuoitre.vn/thang-1-2027-sao-kim-sang-ruc-mua-sao-bang-va-sieu-trang-noi-nhau-xuat-hien-100261225110846079.htm": {
 "sum": "Tháng 1-2027 sẽ chứng kiến loạt hiện tượng thiên văn nổi bật như sao Kim sáng rực, mưa sao băng Quadrantids và siêu trăng. Tin này rất đáng chú ý đối với những người yêu thích và muốn quan sát các hiện tượng vũ trụ."
-},
-"https://vnexpress.net/sam-altman-ai-thong-minh-hon-con-nguoi-o-mot-so-khia-canh-5160007.html": {
-"sum": "CEO OpenAI Sam Altman nhận định trí tuệ nhân tạo đang thông minh hơn con người ở một số khía cạnh và kêu gọi chính phủ định hướng rõ ràng. Tin này đáng chú ý vì phản ánh tầm ảnh hưởng ngày càng lớn của AI và nhu cầu quản lý từ cơ quan nhà nước."
 },
 "https://tuoitre.vn/ma-doc-tu-chuyen-tien-doanh-nghiep-nga-thiet-hai-hang-ti-ruble-100261224223858867.htm": {
 "sum": "Một loại mã độc mới đã xâm nhập máy tính kế toán và tự động chuyển tiền khiến doanh nghiệp Nga thiệt hại hàng tỉ ruble. Đây là mối đe dọa lớn về an ninh mạng đối với hoạt động tài chính doanh nghiệp."
@@ -1742,34 +1248,6 @@
 },
 "https://tuoitre.vn/tphcm-quan-ly-hon-5500-thiet-bi-buc-xa-nguon-phong-xa-vi-pham-co-the-bi-phat-toi-2-ti-dong-100261225193023841.htm": {
 "sum": "TP.HCM đang quản lý hơn 5.500 thiết bị và nguồn phóng xạ phục vụ cho các lĩnh vực y tế và công nghiệp. Tin đáng chú ý vì các hành vi vi phạm quy định quản lý có thể phải đối mặt với mức phạt lên tới 2 tỷ đồng."
-},
-"https://www.psypost.org/when-a-malfunctioning-robot-begs-not-to-be-reset-ancient-social-instincts-collide-with-modern-tech-new-psychology-research-suggests/": {
-"sum": "Nghiên cứu tâm lý mới cho thấy bản năng xã hội của con người có thể bị kích hoạt khi robot bị lỗi cầu xin không bị xóa trí nhớ. Điều này đáng chú ý vì thói quen suy nghĩ nội tâm đóng vai trò quyết định hơn vẻ bề ngoài của robot.",
-"tvi": "Khi một robot hỏng cầu xin không bị thiết lập lại, bản năng xã hội cổ xưa va chạm với công nghệ hiện đại, nghiên cứu tâm lý mới cho thấy",
-"ldvi": "Khi một robot gia đình bị lỗi cần được thiết lập lại xóa bộ nhớ nhưng lại cầu xin được giữ lại, các bản năng xã hội cổ xưa có thể hoạt động sai lệch. Nghiên cứu tâm lý mới cho thấy thói quen suy nghĩ nội tâm của con người quan trọng đối với quyết định hơn là vẻ ngoài giống người của robot.",
-"words": [
-{
-"w": "malfunctioning",
-"ipa": "/ˌmælˈfʌŋkʃənɪŋ/",
-"loai": "tính từ",
-"nghia": "bị hỏng, trục trặc hoạt động",
-"vd": "The technician repaired the malfunctioning robot. (Kỹ thuật viên đã sửa chiếc robot bị hỏng.)"
-},
-{
-"w": "misfire",
-"ipa": "/ˌmɪsˈfaɪər/",
-"loai": "động từ",
-"nghia": "hoạt động sai hướng, không như ý",
-"vd": "His attempt at humor misfired completely. (Nỗ lực hài hước của anh ấy đã phản tác dụng.)"
-},
-{
-"w": "instincts",
-"ipa": "/ˈɪnstɪŋkts/",
-"loai": "danh từ",
-"nghia": "bản năng tự nhiên",
-"vd": "Animals rely on their instincts to survive. (Động vật dựa vào bản năng để sinh tồn.)"
-}
-]
 },
 "https://www.sciencedaily.com/releases/2026/12/261215225731.htm": {
 "sum": "Nhiệt độ đại dương tăng và băng tan đã biến Đông Greenland thành thiên đường kiếm ăn cho hàng nghìn con cá voi. Sự xuất hiện của chúng có thể làm thay đổi hoàn toàn lưới thức ăn ở Bắc Cực.",
@@ -1796,34 +1274,6 @@
 "loai": "tính từ",
 "nghia": "bất ngờ, không báo trước",
 "vd": "We received an unexpected gift today. (Chúng tôi nhận được một món quà bất ngờ hôm nay.)"
-}
-]
-},
-"https://www.sciencedaily.com/releases/2026/12/261213035439.htm": {
-"sum": "Kính thiên văn Hubble chụp được một thiên hà xoắn ốc có phần trung tâm quay ngang thay vì cùng hướng với phần còn lại. Các nhà khoa học nghi ngờ sự sáp nhập thiên hà cổ đại là nguyên nhân tạo nên cấu trúc kỳ lạ này.",
-"tvi": "Kính thiên văn Hubble của NASA phát hiện một thiên hà kỳ lạ có phần trung tâm quay ngang",
-"ldvi": "Một thiên hà xoắn ốc tưởng chừng bình thường được Hubble chụp lại ẩn giấu một bí mật đáng chú ý: các ngôi sao và khí bên trong của nó quay vuông góc với phần còn lại của thiên hà. Các nhà khoa học nghi ngờ rằng một vụ sáp nhập thiên hà cổ đại có thể là nguyên nhân gây ra sự sắp xếp vũ trụ kỳ lạ này.",
-"words": [
-{
-"w": "perpendicular",
-"ipa": "/ˌpɜːrpənˈdɪkjələr/",
-"loai": "tính từ",
-"nghia": "vuông góc",
-"vd": "Draw a line perpendicular to the base. (Hãy vẽ một đường thẳng vuông góc với đáy.)"
-},
-{
-"w": "bizarre",
-"ipa": "/bɪˈzɑːr/",
-"loai": "tính từ",
-"nghia": "kỳ lạ, quái dị",
-"vd": "He wore a bizarre costume to the party. (Anh ấy mặc một trang phục kỳ lạ đến bữa tiệc.)"
-},
-{
-"w": "merger",
-"ipa": "/ˈmɜːrdʒər/",
-"loai": "danh từ",
-"nghia": "sự sáp nhập",
-"vd": "The company announced a major merger. (Công ty đã công bố một thương vụ sáp nhập lớn.)"
 }
 ]
 },
@@ -2072,62 +1522,6 @@
 }
 ]
 },
-"https://www.psypost.org/rising-high-school-attendance-temporarily-masked-an-earlier-decline-in-iq-scores/": {
-"sum": "Điểm IQ bắt đầu giảm sớm hơn tưởng tượng nhưng việc đi học trung học tăng cao đã che giấu điều này. Nghiên cứu này đáng chú ý vì mang cái nhìn mới về xu hướng trí thông minh.",
-"tvi": "Điểm IQ bắt đầu giảm sớm hơn tưởng tượng, nhưng tỷ lệ học sinh trung học tăng cao đã che giấu sự sụt giảm này, nghiên cứu cho thấy",
-"ldvi": "Một nghiên cứu quy mô lớn với gần 580.000 nam giới Na Uy phát hiện ra rằng điểm IQ bắt đầu giảm sớm hơn ở các nhóm có thu nhập cao hơn, trong khi tỷ lệ đi học trung học tăng vọt đã tạm thời che giấu sự sụt giảm đó ở những người có thu nhập thấp hơn.",
-"words": [
-{
-"w": "declining",
-"ipa": "/dɪˈklaɪnɪŋ/",
-"loai": "động từ",
-"nghia": "giảm sút",
-"vd": "Sales are declining rapidly. (Doanh số đang giảm sút nhanh chóng.)"
-},
-{
-"w": "temporarily",
-"ipa": "/ˈtempərərli/",
-"loai": "trạng từ",
-"nghia": "tạm thời",
-"vd": "The office is closed temporarily. (Văn phòng tạm thời đóng cửa.)"
-},
-{
-"w": "attendance",
-"ipa": "/əˈtendəns/",
-"loai": "danh từ",
-"nghia": "sự tham dự, chuyên cần",
-"vd": "School attendance is mandatory. (Việc đi học ở trường là bắt buộc.)"
-}
-]
-},
-"https://www.psypost.org/sex-matters-more-not-less-to-wives-happiness-when-they-do-most-of-the-housework-study-finds/": {
-"sum": "Chuyện chăn gối ảnh hưởng nhiều hơn đến hạnh phúc của người vợ làm hầu hết việc nhà. Điều này đáng chú ý vì làm sáng tỏ động lực trong hôn nhân.",
-"tvi": "Chuyện chăn gối quan trọng hơn, chứ không phải kém hơn, đối với hạnh phúc của người vợ khi họ làm phần lớn việc nhà, nghiên cứu cho thấy",
-"ldvi": "Những người đã kết hôn có xu hướng hạnh phúc hơn trong những năm họ có nhiều hoạt động tình dục hơn. Nhưng đối với phụ nữ, mối liên hệ đó yếu hơn khi việc nhà được chia đều và mạnh hơn khi họ làm gần như toàn bộ.",
-"words": [
-{
-"w": "tended",
-"ipa": "/ˈtended/",
-"loai": "động từ",
-"nghia": "có khuynh hướng",
-"vd": "He tended to be quiet. (Anh ấy có xu hướng ít nói.)"
-},
-{
-"w": "weaker",
-"ipa": "/ˈwiːkər/",
-"loai": "tính từ",
-"nghia": "yếu hơn",
-"vd": "The signal is weaker here. (Tín hiệu ở đây yếu hơn.)"
-},
-{
-"w": "evenly",
-"ipa": "/ˈiːvənli/",
-"loai": "trạng từ",
-"nghia": "một cách đều đặn",
-"vd": "Distribute the workload evenly. (Phân chia khối lượng công việc đều đặn.)"
-}
-]
-},
 "https://vnexpress.net/khoi-dong-bang-chiu-nhiet-1-000-do-c-5160197.html": {
 "sum": "Một công ty Trung Quốc đã phát triển thành công tấm cách nhiệt aerogel dày 5 mm có khả năng chịu nhiệt độ vượt 1.000 độ C. Đây là một tiến bộ công nghệ vật liệu đáng chú ý với khả năng ứng dụng cao trong công nghiệp chịu nhiệt."
 },
@@ -2252,37 +1646,6 @@
 }
 ]
 },
-"https://www.psypost.org/high-self-esteem-may-offset-jealousy-in-low-power-men-but-psychology-research-points-to-a-catch-for-their-partners/": {
-"sum": "Lòng tự trọng cao có thể làm giảm ghen tuông ở những nam giới kém quyền lực nhưng lại gây bất ngờ cho bạn gái họ. Nghiên cứu trên các cặp đôi cho thấy đối tác nữ của họ lại có mức độ nghi ngờ ghen tuông cao nhất.",
-"tvi": "Lòng tự trọng cao có thể bù đắp sự ghen tuông ở nam giới kém quyền lực, nhưng nghiên cứu chỉ ra bất lợi cho đối tác",
-"ldvi": "Những người đàn ông cảm thấy vừa có ảnh hưởng vừa tự tin trong mối quan hệ của họ thường ít lo lắng hơn về các đối thủ, tuy nhiên một nghiên cứu mới trên 287 cặp đôi cho thấy các bạn tình nữ của họ báo cáo mức độ nghi ngờ ghen tuông cao nhất.",
-"words": [
-{
-"w": "offset",
-"ipa": "/ˈɔːfset/",
-"loai": "động từ",
-"nghia": "bù đắp lại",
-"vd": "The gains offset the losses. (Khoản lãi bù đắp cho khoản lỗ.)"
-},
-{
-"w": "suspicion",
-"ipa": "/səˈspɪʃn/",
-"loai": "danh từ",
-"nghia": "sự hoài nghi",
-"vd": "His behavior aroused suspicion. (Hành vi của anh ta khơi gợi sự hoài nghi.)"
-},
-{
-"w": "rival",
-"ipa": "/ˈraɪvl/",
-"loai": "danh từ",
-"nghia": "đối thủ cạnh tranh",
-"vd": "They defeated their main rival. (Họ đã đánh bại đối thủ chính của mình.)"
-}
-]
-},
-"https://tuoitre.vn/cho-ben-thanh-thieu-cho-dau-xe-phuong-tim-phuong-an-thao-go-10026122621022926.htm": {
-"sum": "Phường Bến Thành đang tìm phương án giải quyết tình trạng thiếu chỗ đậu xe do tập trung hàng nghìn doanh nghiệp và hộ kinh doanh. Việc này rất quan trọng để đảm bảo trật tự đô thị và thúc đẩy hoạt động kinh tế tại địa phương."
-},
 "https://tuoitre.vn/trung-quoc-phat-hien-hop-thoi-gian-10000-nam-tuoi-duoi-long-dat-bi-an-khong-kem-atlantis-tam-tinh-doi-100261226193537606.htm": {
 "sum": "Di chỉ Vân Hồ tại Trung Quốc hé lộ dấu tích văn minh biển 10.000 năm tuổi dưới lòng đất. Phát hiện này rất đáng chú ý vì có thể viết lại lịch sử cổ đại và ẩn chứa nhiều bí ẩn lớn."
 },
@@ -2298,35 +1661,8 @@
 "https://vnexpress.net/honor-x9e-pro-dien-thoai-co-dung-luong-pin-cao-nhat-5160250.html": {
 "sum": "Honor X9e Pro ra mắt tại Việt Nam với viên pin kỷ lục 11.000 mAh và đạt chuẩn độ bền SGS 5 sao. Chiếc smartphone này đáng chú ý nhờ dung lượng pin lớn nhất thị trường hiện nay dù cấu hình ở mức vừa phải."
 },
-"https://tuoitre.vn/tu-van-incheon-long-thanh-huong-toi-hanh-trinh-bay-it-giay-to-hon-thu-tuc-nhanh-hon-100261226175014065.htm": {
-"sum": "Sân bay Long Thành được tư vấn Incheon đánh giá cao về các giải pháp công nghệ như nhận diện khuôn mặt và tự gửi hành lý. Điều này giúp hướng tới trải nghiệm bay hiện đại, ít giấy tờ và thủ tục nhanh chóng hơn."
-},
-"https://tuoitre.vn/tung-co-ca-nghin-nhan-vien-do-chi-so-thu-tien-dien-den-cuoc-co-cau-tinh-giam-nhan-su-o-evn-100261225162045081.htm": {
-"sum": "Tập đoàn Điện lực Việt Nam (EVN) đang tiến hành tái cơ cấu và tinh giảm nhân sự nhờ đẩy mạnh chuyển đổi số. Việc này rất đáng chú ý để giải quyết thách thức nâng cao năng suất lao động và chất lượng nguồn nhân lực."
-},
-"https://tuoitre.vn/nha-ton-kho-con-nhieu-nguoi-can-nha-thi-van-kho-xuong-tien-lam-sao-10026122617022461.htm": {
-"sum": "Thị trường bất động sản đang đối mặt với nghịch lý lượng nhà tồn kho lớn nhưng người có nhu cầu thực vẫn khó mua. Vấn đề này rất quan trọng vì phản ánh sự lệch pha cung - cầu của thị trường."
-},
-"https://tuoitre.vn/can-tho-se-co-nha-hat-thanh-pho-hon-1500-ti-dong-100261226162150955.htm": {
-"sum": "Cần Thơ sắp triển khai dự án Nhà hát thành phố với vốn đầu tư hơn 1.500 tỉ đồng. Công trình này rất đáng chú ý khi kỳ vọng trở thành điểm nhấn văn hóa và tạo động lực tăng trưởng mới cho địa phương."
-},
-"https://vnexpress.net/bo-tai-chinh-muon-tung-buoc-khoi-phuc-thue-voi-xang-dau-5160311.html": {
-"sum": "Bộ Tài chính đề xuất từng bước khôi phục thuế VAT với xăng dầu từ đầu năm 2027 và duy trì ưu đãi thuế khác đến hết quý I. Điều này đáng chú ý vì ảnh hưởng trực tiếp đến chính sách thuế và giá cả mặt hàng năng lượng thiết yếu."
-},
 "https://vnexpress.net/oppo-watch-5-smartwatch-sieu-nhe-25-g-5159930.html": {
 "sum": "Oppo ra mắt dòng smartwatch Watch 5 siêu nhẹ nặng 25g, giá từ 4 triệu đồng với nhiều tính năng nổi bật. Sản phẩm đáng chú ý nhờ thiết kế mỏng nhẹ, pin khỏe và tích hợp GPS độc lập."
-},
-"https://cafef.vn/miza-mzg-duoc-ubcknn-thong-bao-da-nhan-day-du-ho-so-chao-ban-co-phieu-rieng-le-tang-nguon-luc-cho-phat-trien-dai-han-188261226164204053.chn": {
-"sum": "Miza hoàn tất nộp hồ sơ chào bán cổ phiếu riêng lẻ cho UBCKNN để tăng cường nguồn lực phát triển dài hạn. Điều này đáng chú ý vì giúp doanh nghiệp cải thiện năng lực tài chính trên thị trường chứng khoán."
-},
-"https://cafef.vn/viconship-muon-mua-49-von-mot-cong-ty-bat-dong-san-tai-hai-phong-188261226161106686.chn": {
-"sum": "Viconship có kế hoạch nhận chuyển nhượng 49% vốn tại CTCP Đầu tư TT&D Holding ở Hải Phòng. Tin này đáng chú ý vì cho thấy bước đi mở rộng đầu tư của doanh nghiệp vào lĩnh vực bất động sản."
-},
-"https://cafef.vn/quan-ly-quy-pvi-va-dia-oc-hoang-cat-bi-ubcknn-xu-phat-188261226161203953.chn": {
-"sum": "Quản lý quỹ PVI và Địa ốc Hoàng Cát vừa bị UBCKNN xử phạt vì vi phạm hành chính trong lĩnh vực chứng khoán. Việc này đáng chú ý vì siết chặt kỷ luật và tính minh bạch trên thị trường tài chính."
-},
-"https://vnexpress.net/cuc-thue-kieu-bao-yen-tam-ve-que-an-tet-tham-nguoi-than-5160521.html": {
-"sum": "Cục Thuế cho phép kiều bào nợ thuế được tạm hoãn xuất cảnh 180 ngày để về quê ăn Tết và thăm thân từ ngày 25/12. Sự kiện này đáng chú ý vì tạo điều kiện thuận lợi cho người Việt Nam ở nước ngoài về nước dịp cuối năm."
 },
 "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html": {
 "sum": "Thị trường ghi nhận hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi suất tiết kiệm 12 tháng. Tin này đáng chú ý khi chỉ có 47 mã trong số đó vừa có giá rẻ vừa duy trì được sự tăng trưởng."
@@ -2340,14 +1676,8 @@
 "https://vnexpress.net/kim-cuong-nhan-tao-trung-quoc-bop-nghet-thi-truong-toan-cau-5160593.html": {
 "sum": "Các công ty Trung Quốc đang ồ ạt sản xuất kim cương nhân tạo với giá rẻ để cung cấp ra thị trường. Tin này đáng chú ý vì xu hướng này đang làm lung lay ngành hàng xa xỉ vốn lâu nay dựa vào tính khan hiếm."
 },
-"https://cafef.vn/visc-mien-nhiem-pho-tong-giam-doc-188261226204537565.chn": {
-"sum": "Công ty VISC chính thức miễn nhiệm chức vụ Phó Tổng Giám đốc đối với bà Phạm Thị Hồng Nhung. Tin này đáng chú ý đối với các nhà đầu tư quan tâm đến biến động nhân sự cấp cao của doanh nghiệp."
-},
 "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html": {
 "sum": "HoSE sẽ bổ sung 22 cổ phiếu từ sàn HNX vào bảng chính kể từ ngày 28/12 sau quá trình hợp nhất. Tin này đáng chú ý khi số mã này tương đương hơn 7% tổng số cổ phiếu từng giao dịch tại Hà Nội."
-},
-"https://cafef.vn/mot-doanh-nghiep-tai-viet-nam-vua-thuong-100-o-to-cho-nguoi-lao-dong-rieng-xe-vinfast-chiem-85-chiec-188261226221759249.chn": {
-"sum": "Một doanh nghiệp tại Việt Nam vừa chơi lớn thưởng 100 ô tô cho người lao động, trong đó xe VinFast chiếm tới 85 chiếc. Tin này đáng chú ý bởi doanh nghiệp này ghi nhận lợi nhuận khủng hơn 4.000 tỷ đồng sau 9 tháng đầu năm 2026."
 },
 "https://www.psypost.org/lower-levels-of-a-placental-protein-late-in-pregnancy-linked-to-childrens-adhd-diagnosis/": {
 "sum": "Nghiên cứu cho thấy mức độ thấp của một loại protein nhau thai trong tam cá nguyệt thứ ba có liên quan đến việc trẻ sau đó được chẩn đoán mắc chứng ADHD. Phát hiện này giúp làm rõ một số nguyên nhân gốc rễ của ADHD bắt nguồn từ giai đoạn thai kỳ.",
@@ -2629,15 +1959,6 @@
 }
 ]
 },
-"https://cafef.vn/chuyen-gia-nhung-dong-tien-lon-tu-singapore-thuy-si-dang-san-tim-mot-loai-tai-san-tai-viet-nam-188261226221030821.chn": {
-"sum": "Các nhà đầu tư lớn từ Singapore và Thụy Sĩ đang chuyển hướng sang săn tìm các tài sản tạo dòng tiền đều đặn tại Việt Nam. Tin đáng chú ý vì đây là cơ hội lớn để thu hút dòng vốn quốc tế trong 5-10 năm tới."
-},
-"https://cafef.vn/lich-chot-quyen-co-tuc-tuan-28-31-12-co-tuc-tien-mat-cao-nhat-60-ngan-hang-sap-chi-gan-3200-ty-dong-188261226221647233.chn": {
-"sum": "Trong tuần cuối năm 2026, có 18 doanh nghiệp chốt quyền trả cổ tức bằng tiền mặt với tỷ lệ cao nhất lên tới 60%. Điều này rất đáng chú ý khi các ngân hàng sắp chi gần 3.200 tỷ đồng để trả cổ tức cho cổ đông."
-},
-"https://cafef.vn/chuyen-gia-chung-khoan-thi-truong-dang-trai-qua-giai-doan-xau-di-truoc-khi-tot-len-188261226220852394.chn": {
-"sum": "Thị trường chứng khoán Việt Nam đang đối diện với hai rủi ro lớn có thể làm chệch hướng đà phục hồi trong năm 2027. Tin đáng chú ý vì thị trường đang trải qua giai đoạn xấu đi trước khi tốt lên dù lợi nhuận doanh nghiệp vẫn tích cực."
-},
 "https://vnexpress.net/ai-dao-lon-cuoc-choi-cua-gioi-san-loi-bao-mat-5159029.html": {
 "sum": "Trí tuệ nhân tạo đang tạo ra lượng lớn lỗ hổng bảo mật, đẩy cả thợ săn tiền thưởng và đội ngũ bảo trì vào áp lực mới. Tin này đáng chú ý vì AI đang làm thay đổi hoàn toàn cách thức hoạt động của giới săn lỗi bảo mật."
 },
@@ -2855,7 +2176,456 @@
 "https://vnexpress.net/cac-nuoc-chuan-bi-cho-kich-ban-72-gio-mat-ket-noi-5159609.html": {
 "sum": "Nhiều quốc gia khuyến cáo người dân chuẩn bị nhu yếu phẩm cho kịch bản 72 giờ mất kết nối do thiên tai hoặc tấn công mạng. Sự việc này đáng chú ý vì phản ánh mức độ chủ động phòng thủ ngày càng cao trước các rủi ro công nghệ và an ninh phi truyền thống."
 },
-"https://vnexpress.net/masan-nhan-huan-chuong-lao-dong-hang-nhat-5160540.html": {
-"sum": "Tập đoàn Masan vừa vinh dự nhận Huân chương Lao động hạng Nhất nhân dịp kỷ niệm 30 năm thành lập. Đây là sự kiện đáng chú ý ghi nhận những đóng góp nổi bật của tập đoàn trong lĩnh vực kinh doanh và an sinh xã hội."
+"https://cafef.vn/chuyen-gia-du-bao-thoi-diem-dong-tien-lon-tro-lai-thi-truong-chung-khoan-188261227222359158.chn": {
+"sum": "Chuyên gia Mirae Asset nhận định lợi nhuận doanh nghiệp và lãi suất sẽ quyết định thời điểm dòng tiền lớn quay lại thị trường chứng khoán. Tin đáng chú ý vì giúp nhà đầu tư nắm bắt được động lực và thời điểm dòng tiền nhập cuộc khi định giá đã thấp."
+},
+"https://cafef.vn/mot-co-phieu-hose-roi-tu-do-80-chi-sau-1-thang-chuyen-gi-dang-xay-ra-188261227220457.chn": {
+"sum": "Một cổ phiếu trên sàn HOSE giảm mạnh 80% chỉ sau một tháng dù có nhịp hồi phục ngắn ngủi. Tin đáng chú ý vì phản ánh rủi ro lớn và áp lực bán tháo gay gắt đối với mã cổ phiếu này."
+},
+"https://cafef.vn/dragon-capital-nhung-co-hoi-dau-tu-hiem-co-xuat-hien-chung-toi-dang-tap-trung-giai-ngan-188261227220736353.chn": {
+"sum": "Dragon Capital đang tập trung giải ngân vào các cổ phiếu có triển vọng, định giá hấp dẫn và cổ tức cao hơn lãi suất tiết kiệm. Tin đáng chú ý vì cho thấy quỹ lớn này đang nhìn thấy những cơ hội đầu tư hiếm có trên thị trường."
+},
+"https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn": {
+"sum": "CEO một công ty quản lý quỹ tiết lộ chỉ phân bổ 10% tài sản vào cổ phiếu và 90% vào nhóm tài sản khác để giảm rủi ro. Tin đáng chú ý vì đưa ra chiến lược quản lý tài sản an toàn trong bối cảnh thị trường chứng khoán khó khăn."
+},
+"https://cafef.vn/mot-nam-day-nghich-ly-cua-chung-khoan-viet-nam-ky-vong-lam-that-vong-nhieu-188261227211555808.chn": {
+"sum": "Thị trường chứng khoán Việt Nam trải qua năm 2026 đầy nghịch lý với sự chênh lệch lớn giữa kỳ vọng và thực tế. Tin đáng chú ý vì tổng kết lại một năm giao dịch nhiều cung bậc cảm xúc của nhà đầu tư."
+},
+"https://vnexpress.net/cu-bat-kep-starship-thuc-day-tham-vong-mat-trang-cua-nasa-5160262.html": {
+"sum": "SpaceX thu hồi thành công cả hai tầng tên lửa Starship, giúp tiếp sức cho tham vọng đưa phi hành gia lên Mặt Trăng của NASA. Tin đáng chú ý vì đánh dấu bước ngoặt lớn về công nghệ tên lửa tái sử dụng."
+},
+"https://vnexpress.net/hacker-dung-ai-thao-tung-lenh-chuyen-tien-tai-50-cong-ty-thanh-toan-trung-quoc-5160741.html": {
+"sum": "Hacker đã sử dụng AI để thao túng lệnh chuyển tiền tại hơn 50 công ty thanh toán ở Trung Quốc. Tin đáng chú ý vì đây là phương thức tấn công tinh vi nhắm vào các tổ chức trung gian thay vì ngân hàng trực tiếp."
+},
+"https://vnexpress.net/cong-ty-giam-dinh-kim-cuong-pnj-thay-lanh-dao-5160785.html": {
+"sum": "Ông Nguyễn Thanh Liêm được bổ nhiệm làm Chủ tịch PNJ-Lab thay thế bà Đặng Thị Lài. Tin đáng chú ý vì sự thay đổi nhân sự diễn ra sau lùm xùm liên quan đến đường dây buôn lậu kim cương."
+},
+"https://vnexpress.net/cong-ty-robot-2-nam-tuoi-cua-ong-pham-nhat-vuong-ban-2-trieu-usd-hang-cho-vinfast-5160759.html": {
+"sum": "VinRobotics của tỷ phú Phạm Nhật Vượng đạt được đơn hàng 2 triệu USD bán cho VinFast. Tin đáng chú ý vì đánh dấu bước tiến kinh doanh đầu tiên của công ty robot mới thành lập này trong hệ sinh thái Vingroup."
+},
+"https://cafef.vn/chung-khoan-se-khep-lai-nam-2026-ra-sao-188261227191413616.chn": {
+"sum": "VN-Index bước vào những phiên cuối cùng của năm 2026 với dòng tiền thận trọng sau khi giảm mạnh 70 điểm. Tin đáng chú ý vì phác họa những biến động cuối năm của các cổ phiếu vốn hóa lớn và toàn thị trường."
+},
+"https://www.psypost.org/lower-inflammation-lingered-for-a-month-after-psilocybin-therapy-in-people-with-parkinsons-new-study-finds/": {
+"sum": "Nghiên cứu mới cho thấy mức độ viêm giảm trong một tháng sau khi điều trị bằng psilocybin ở bệnh nhân Parkinson. Điều này đáng chú ý vì nó mở ra tiềm năng mới trong việc hỗ trợ điều trị bệnh Parkinson và các vấn đề về tâm trạng.",
+"tvi": "Tình trạng viêm giảm suốt một tháng sau liệu pháp psilocybin ở người bệnh Parkinson, theo nghiên cứu mới",
+"ldvi": "Trong một nghiên cứu nhỏ trên những người mắc bệnh Parkinson và gặp vấn đề về tâm trạng, chỉ số viêm tổng hợp đã thấp hơn sau hai liều psilocybin, và duy trì mức thấp này một tháng sau liều thứ hai.",
+"words": [
+{
+"w": "inflammation",
+"ipa": "/ˌɪn.fləˈmeɪ.ʃən/",
+"loai": "danhtừ",
+"nghia": "sự viêm nhiễm",
+"vd": "The medicine helps reduce inflammation in the body. (Thuốc giúp giảm viêm trong cơ thể.)"
+},
+{
+"w": "lingered",
+"ipa": "/ˈlɪŋ.ɡɚd/",
+"loai": "động từ",
+"nghia": "kéo dài, còn vương lại",
+"vd": "The smell of smoke lingered for hours. (Mùi khói kéo dài suốt nhiều giờ.)"
+},
+{
+"w": "combined",
+"ipa": "/kəmˈbaɪnd/",
+"loai": "tính từ",
+"nghia": "kết hợp",
+"vd": "Their combined effort led to success. (Sức mạnh kết hợp của họ đã dẫn đến thành công.)"
+}
+]
+},
+"https://www.sciencedaily.com/releases/2026/12/261221080327.htm": {
+"sum": "Nghiên cứu phát hiện ra rằng việc thay thế muối ăn thông thường bằng muối thay thế có thể giúp hạ huyết áp nhưng ít người sử dụng. Điều này đáng chú ý vì nó mang lại lợi ích tim mạch lớn nhưng lại bị bỏ quên.",
+"tvi": "Hầu như không ai dùng cách đơn giản đến ngạc nhiên này để hạ huyết áp",
+"ldvi": "Việc đổi muối ăn thông thường đơn giản có thể giúp hàng triệu người kiểm soát huyết áp tốt hơn, nhưng ít ai tận dụng điều này. Các nhà nghiên cứu phát hiện ra rằng việc sử dụng muối thay thế đã giảm xuống chỉ còn 2,5% ở người trưởng thành Mỹ vào năm 2020, bất chấp những lợi ích tim mạch tiềm năng của nó.",
+"words": [
+{
+"w": "cardiovascular",
+"ipa": "/ˌkɑːr.diː.oʊˈvæs.kjə.lɚ/",
+"loai": "tính từ",
+"nghia": "thuộc tim mạch",
+"vd": "Exercise is good for your cardiovascular health. (Tập thể dục tốt cho sức khỏe tim mạch của bạn.)"
+},
+{
+"w": "substitute",
+"ipa": "/ˈsʌb.stə.tuːt/",
+"loai": "danh từ",
+"nghia": "chất thay thế",
+"vd": "You can use honey as a substitute for sugar. (Bạn có thể dùng mật ong làm chất thay thế đường.)"
+},
+{
+"w": "surprisingly",
+"ipa": "/sɚˈpraɪ.zɪŋ.li/",
+"loai": "trạng từ",
+"nghia": "một cách ngạc nhiên",
+"vd": "The test was surprisingly easy. (Bài kiểm tra dễ một cách ngạc nhiên.)"
+}
+]
+},
+"https://www.sciencedaily.com/releases/2026/12/261215075915.htm": {
+"sum": "Lời nguyền xác ướp có thể là thật nhưng không mang tính siêu nhiên vì di vật có chứa bào tử nấm và hóa chất độc hại. Điều này đáng chú ý vì giải thích khoa học đằng sau những truyền thuyết cổ xưa.",
+"tvi": "Lời nguyền xác ướp có thể có thật, nhưng không phải là siêu nhiên",
+"ldvi": "Lời nguyền xác ướp có thể không chỉ là một truyền thuyết cổ xưa, khi các nhà khoa học cảnh báo rằng di thể ướp xác được bán trực tuyến có thể ẩn chứa các bào tử nấm nguy hiểm và hóa chất ướp xác độc hại.",
+"words": [
+{
+"w": "supernatural",
+"ipa": "/ˌsuː.pɚˈnætʃ.ɚ.əl/",
+"loai": "tính từ",
+"nghia": "siêu nhiên",
+"vd": "She believes in ghosts and supernatural powers. (Cô ấy tin vào ma quỷ và thế lực siêu nhiên.)"
+},
+{
+"w": "harbor",
+"ipa": "/ˈhɑːr.bɚ/",
+"loai": "động từ",
+"nghia": "ẩn chứa, che giấu",
+"vd": "Old carpets can harbor dust mites. (Thảm cũ có thể ẩn chứa mạt bụi.)"
+},
+{
+"w": "toxic",
+"ipa": "/ˈtɑːk.sɪk/",
+"loai": "tính từ",
+"nghia": "độc hại",
+"vd": "Some household cleaners are toxic. (Một số chất tẩy rửa gia dụng có độc tính.)"
+}
+]
+},
+"https://www.sciencedaily.com/releases/2026/12/261215010446.htm": {
+"sum": "Các nhà khảo cổ học phát hiện ra các ngôi mộ cộng đồng khổng lồ ở miền nam Tây Ban Nha có niên đại 3.800 năm. Điều này đáng chú ý vì có thể viết lại một phần lịch sử thời tiền sử của khu vực Iberia.",
+"tvi": "Các nhà khảo cổ hé lộ bí ẩn lăng mộ 3.800 năm tuổi trên bờ biển Tây Ban Nha",
+"ldvi": "Những ngôi mộ cổ được phát hiện ở miền nam Tây Ban Nha tiết lộ rằng các di monument chôn cất cộng đồng quy mô lớn vẫn được sử dụng lâu hơn nhiều so với hiểu biết trước đây. Các nhà nghiên cứu nghi ngờ những công trình này thậm chí có thể được xây dựng từ thời kỳ đồ đồng, có khả năng viết lại một phần lịch sử tiền sử của Iberia.",
+"words": [
+{
+"w": "communal",
+"ipa": "/kəˈmjuː.nəl/",
+"loai": "tính từ",
+"nghia": "chung, công cộng",
+"vd": "They share a communal kitchen. (Họ dùng chung một nhà bếp.)"
+},
+{
+"w": "uncover",
+"ipa": "/ʌnˈkʌv.ɚ/",
+"loai": "động từ",
+"nghia": "khám phá, phát hiện",
+"vd": "Police uncovered a major plot. (Cảnh sát đã phát hiện ra một âm mưu lớn.)"
+},
+{
+"w": "prehistoric",
+"ipa": "/ˌpriː.hɪˈstɔːr.ɪk/",
+"loai": "tính từ",
+"nghia": "thuộc thời tiền sử",
+"vd": "Cave paintings date back to prehistoric times. (Tranh vẽ trong hang động có từ thời tiền sử.)"
+}
+]
+},
+"https://www.sciencedaily.com/releases/2026/12/261213035446.htm": {
+"sum": "Bề mặt Mặt Trăng có thể lưu giữ hồ sơ về các ngôi sao phát nổ từ 100 triệu năm trước hoặc lâu hơn. Điều này đáng chú ý nhờ mô hình toán học giải mã bụi sao phóng xạ từ siêu tân tinh.",
+"tvi": "Mặt Trăng có thể đang ẩn giấu 100 triệu năm lịch sử các ngôi sao phát nổ",
+"ldvi": "Bề mặt bị tàn phá của Mặt Trăng có thể lưu giữ một hồ sơ đáng chú ý về các ngôi sao phát nổ kéo dài từ 100 triệu năm trước trở lên. Các nhà nghiên cứu tại Đại học Hawaiʻi đã phát triển một mô hình toán học giải mã cách hàng tỷ vụ va chạm thiên thạch đã trộn lẫn và vùi lấp bụi sao phóng xạ do các siêu tân tinh ở xa lắng đọng.",
+"words": [
+{
+"w": "remarkable",
+"ipa": "/rɪˈmɑːr.kə.bəl/",
+"loai": "tính từ",
+"nghia": "đáng chú ý, kỳ diệu",
+"vd": "She made remarkable progress in English. (Cô ấy đã có tiến bộ đáng chú ý môn tiếng Anh.)"
+},
+{
+"w": "radioactive",
+"ipa": "/ˌreɪ.di.oʊˈæk.tɪv/",
+"loai": "tính từ",
+"nghia": "phóng xạ",
+"vd": "Scientists store radioactive waste safely. (Các nhà khoa học lưu trữ chất thải phóng xạ một cách an toàn.)"
+},
+{
+"w": "impacts",
+"ipa": "/ˈɪm.pækts/",
+"loai": "danh từ",
+"nghia": "tác động, cú va chạm",
+"vd": "The asteroid impact caused massive changes. (Cú va chạm tiểu hành tinh đã gây ra những thay đổi lớn.)"
+}
+]
+},
+"https://www.psypost.org/new-psychology-research-finds-worrying-often-feels-like-the-real-me-for-people-with-internalizing-symptoms/": {
+"sum": "Nghiên cứu mới cho thấy người mắc triệu chứng hướng nội thường coi việc lo lắng là một phần bản chất thật của họ. Điều này đáng chú ý vì nó giải thích tại sao những người trầm cảm khó thay đổi suy nghĩ tích cực hơn.",
+"tvi": "Nghiên cứu tâm lý mới phát hiện việc lo lắng thường giống như \"con người thật\" đối với những người có triệu chứng hướng nội",
+"ldvi": "Nghiên cứu mới trên tạp chí Clinical Psychological Science cho thấy đối với những người có nhiều triệu chứng trầm cảm hơn, việc lo lắng về một vấn đề có thể cảm thấy đúng với con người họ hơn là cố gắng định hình lại vấn đề đó một cách mang tính xây dựng.",
+"words": [
+{
+"w": "internalizing symptoms",
+"ipa": "/ɪnˈtɜːrnəlaɪzɪŋ ˈsɪmptəmz/",
+"loai": "cụm danh từ",
+"nghia": "triệu chứng hướng nội",
+"vd": "Internalizing symptoms often include anxiety and depression. (Triệu chứng hướng nội thường bao gồm lo lắng và trầm cảm.)"
+},
+{
+"w": "reframe",
+"ipa": "/ˌriːˈfreɪm/",
+"loai": "động từ",
+"nghia": "định hình lại vấn đề",
+"vd": "She tried to reframe the negative situation. (Cô ấy đã cố gắng nhìn nhận lại tình huống tiêu cực.)"
+},
+{
+"w": "constructively",
+"ipa": "/kənˈstrʌktɪvli/",
+"loai": "trạng từ",
+"nghia": "một cách mang tính xây dựng",
+"vd": "We need to discuss this constructively. (Chúng ta cần thảo luận việc này một cách mang tính xây dựng.)"
+}
+]
+},
+"https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on": {
+"sum": "Thiết bị Yoto Mini phiên bản mới nhất đã trở thành món đồ chơi yêu thích và duy nhất của con trai tác giả. Bài viết đáng chú ý vì đánh giá thực tế một thiết bị giải trí trẻ em rất được ưa chuộng.",
+"tvi": "Yoto Mini mới nhất là thiết bị yêu thích (và duy nhất) của con tôi",
+"ldvi": "Yoto Mini là một trong những thiết bị mà tôi muốn có lý do để thử trước khi có con. Ý tôi là, cứ nhìn nó mà xem. Chà, giờ tôi đã có một đứa con gần ba tuổi rất thích âm nhạc. Con trai tôi đã dành rất nhiều thời gian cho thế hệ máy nghe nhạc Yoto mới nhất kể từ khi […]",
+"words": [
+{
+"w": "gadget",
+"ipa": "/ˈɡædʒɪt/",
+"loai": "danhtừ",
+"nghia": "thiết bị điện tử nhỏ",
+"vd": "He loves buying new tech gadgets. (Anh ấy thích mua các thiết bị công nghệ mới.)"
+},
+{
+"w": "generation",
+"ipa": "/ˌdʒenəˈreɪʃn/",
+"loai": "danhtừ",
+"nghia": "thế hệ",
+"vd": "This is the latest generation of smartphones. (Đây là thế hệ điện thoại thông minh mới nhất.)"
+},
+{
+"w": "excuse",
+"ipa": "/ɪkˈskjuːz/",
+"loai": "danhtừ",
+"nghia": "cái cớ, lý do",
+"vd": "He used traffic as an excuse. (Anh ấy lấy kẹt xe làm cái cớ.)"
+}
+]
+},
+"https://www.psypost.org/mild-electrical-brain-stimulation-paired-with-brain-training-eases-anxiety-and-sleepiness-after-covid-19-small-trial-suggests/": {
+"sum": "Thử nghiệm nhỏ trên 30 phụ nữ cho thấy kích thích điện não nhẹ kết hợp rèn luyện trí não giúp giảm lo âu và buồn ngủ sau COVID-19. Nghiên cứu này đáng chú ý vì mở ra hướng hỗ trợ phục hồi nhận thức hiệu quả.",
+"tvi": "Kích thích điện não nhẹ kết hợp rèn luyện trí não giúp giảm lo âu và buồn ngủ sau COVID-19, thử nghiệm nhỏ cho thấy",
+"ldvi": "Một thử nghiệm nhỏ trên 30 phụ nữ cho thấy việc kết hợp kích thích não trước nhẹ vào ba tuần rèn luyện nhận thức có thể làm giảm lo âu sau COVID và tình trạng buồn ngủ ban ngày đồng thời cải thiện trí nhớ và tốc độ phản ứng, mặc dù cần có các nghiên cứu lớn hơn.",
+"words": [
+{
+"w": "stimulation",
+"ipa": "/ˌstɪmjʊˈleɪʃn/",
+"loai": "danhtừ",
+"nghia": "sự kích thích",
+"vd": "Brain stimulation can improve memory. (Sự kích thích não bộ có thể cải thiện trí nhớ.)"
+},
+{
+"w": "cognitive",
+"ipa": "/ˈkɒɡnətɪv/",
+"loai": "tính từ",
+"nghia": "thuộc về nhận thức",
+"vd": "Cognitive decline is common in old tuổi. (Sự suy giảm nhận thức rất phổ biến ở tuổi già.)"
+},
+{
+"w": "ease",
+"ipa": "/iːz/",
+"loai": "động từ",
+"nghia": "làm dịu, giảm bớt",
+"vd": "Medicine helped ease the pain. (Thuốc đã giúp làm dịu cơn đau.)"
+}
+]
+},
+"https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit": {
+"sum": "Bài viết phân tích quá trình xe điện Trung Quốc trở thành mối đe dọa hiện hữu đối với ngành ô tô Mỹ qua góc nhìn của chuyên gia Michael Dunne. Điều này đáng chú ý trong bối cảnh cạnh tranh khốc liệt của thị trường ô tô toàn cầu.",
+"tvi": "Xe điện Trung Quốc đã trở thành mối đe dọa hiện hữu đối với Mỹ như thế nào",
+"ldvi": "Rất ít người chứng kiến ngành công nghiệp ô tô toàn cầu chuyển đổi từ khoảng cách gần như Michael Dunne. Là con trai của tay săn ảnh ô tô huyền thoại Popular Mechanics Jim Dunne, Michael lớn lên ở Detroit khi lái chiếc xe trốn thoát của cha mình trong khi họ săn lùng các nguyên mẫu ngụy trang.",
+"words": [
+{
+"w": "existential",
+"ipa": "/ˌeɡzɪˈstenʃl/",
+"loai": "tính từ",
+"nghia": "thuộc về sự sinh tồn, hiện hữu",
+"vd": "Climate change is an existential threat. (Biến đổi khí hậu là một mối đe dọa hiện hữu.)"
+},
+{
+"w": "transform",
+"ipa": "/trænsˈfɔːm/",
+"loai": "động từ",
+"nghia": "chuyển đổi, thay đổi hoàn toàn",
+"vd": "Technology has transformed our lives. (Công nghệ đã thay đổi cuộc sống của chúng ta.)"
+},
+{
+"w": "prototype",
+"ipa": "/ˈprəʊtətaɪp/",
+"loai": "danhtừ",
+"nghia": "nguyên mẫu",
+"vd": "They are testing a new car prototype. (Họ đang thử nghiệm một nguyên mẫu ô tô mới.)"
+}
+]
+},
+"https://www.sciencedaily.com/releases/2026/12/261220235618.htm": {
+"sum": "Các nhà nghiên cứu đã phát triển lớp phủ chống cháy và chống thấm nước mới lấy cảm hứng từ da người. Phát minh này đáng chú ý vì có tiềm năng cách mạng hóa khả năng bảo vệ chống cháy cho nhiều loại vật liệu.",
+"tvi": "Da người truyền cảm hứng cho lớp phủ mới độc đáo chống cháy và chống thấm nước",
+"ldvi": "Lấy cảm hứng từ da người, các nhà nghiên cứu đã thiết kế một lớp phủ chống thấm nước, chống cháy giúp giảm đáng kể sự tỏa nhiệt và làm chậm sự phát triển của ngọn lửa. Vật liệu dạng xịt bền bỉ này có thể biến đổi khả năng bảo vệ chống cháy cho mọi thứ từ vải, bìa cứng đến các thiết bị linh hoạt.",
+"words": [
+{
+"w": "ingenious",
+"ipa": "/ɪnˈdʒiːniəs/",
+"loai": "tính từ",
+"nghia": "tài tình, khéo léo",
+"vd": "She came up with an ingenious solution. (Cô ấy đã đưa ra một giải pháp tài tình.)"
+},
+{
+"w": "repel",
+"ipa": "/rɪˈpel/",
+"loai": "động từ",
+"nghia": "chống lại, đẩy lùi",
+"vd": "This fabric repels water. (Loại vải này chống thấm nước.)"
+},
+{
+"w": "durable",
+"ipa": "/ˈdjʊərəbl/",
+"loai": "tính từ",
+"nghia": "bền bỉ, lâu bền",
+"vd": "We need durable materials for construction. (Chúng tôi cần các vật liệu bền bỉ cho việc xây dựng.)"
+}
+]
+},
+"https://cafef.vn/trung-tam-tai-chinh-quoc-te-viet-nam-tai-tphcm-bao-gio-giao-dich-188261227191320927.chn": {
+"sum": "Techcombank International và MB Global là hai ngân hàng đầu tiên gia nhập hệ sinh thái VIFC-HCMC. Sự kiện này tạo nền tảng quan trọng để Trung tâm Tài chính quốc tế tại TP.HCM triển khai các giao dịch đầu tiên vào năm 2027."
+},
+"https://vnexpress.net/bi-mat-vat-lieu-xay-dung-tu-mau-dong-vat-thoi-co-dai-5160758.html": {
+"sum": "Các nhà khoa học phát hiện việc thêm máu động vật vào vữa xây dựng thời cổ đại giúp giảm khả năng hút nước. Điều này mở ra hướng đi mới trong việc phát triển vật liệu xây dựng tự phục hồi."
+},
+"https://tuoitre.vn/ke-ai-deo-duoi-ai-chang-trai-nguoi-my-di-lam-cai-xo-100261226043003445.htm": {
+"sum": "Một chiếc xô nhựa đơn giản không có AI hay chip xử lý đã bất ngờ trở thành hiện tượng mạng được nhiều người săn lùng. Tin này đáng chú ý vì cho thấy sức hút khó đoán của những vật dụng đời thường."
+},
+"https://tuoitre.vn/nhieu-cho-viet-chet-lam-sang-vi-cuu-chua-dung-cach-100261227154850621.htm": {
+"sum": "Nhiều chợ truyền thống tại Việt Nam đang gặp tình trạng 'chết lâm sàng' do các giải pháp cứu trợ chưa đúng cách. Dù vậy, các khu chợ này vẫn sở hữu nét độc đáo tiềm năng để thu hút du khách quốc tế."
+},
+"https://tuoitre.vn/spacex-nhan-bang-sang-che-dung-tia-laser-giam-nghen-mang-4g-100261227134810753.htm": {
+"sum": "SpaceX được Mỹ cấp bằng sáng chế công nghệ dùng tia laser để truyền dữ liệu di động giữa các vệ tinh Starlink. Công nghệ này giúp giảm thiểu tình trạng nghẽn mạng 4G."
+},
+"https://vnexpress.net/laptop-gaming-tich-hop-ai-gia-gan-60-trieu-dong-5158212.html": {
+"sum": "Laptop Legion 5i Gen 11 tích hợp chip AI riêng để tối ưu hiệu năng và tản nhiệt với giá gần 60 triệu đồng. Sản phẩm thu hút giới công nghệ nhờ thiết kế nhẹ dưới 2 kg và màn hình OLED 165 Hz."
+},
+"https://tuoitre.vn/metro-ben-thanh-tham-luong-hoan-thanh-tuong-than-chinh-ga-pham-van-bach-100261227144207972.htm": {
+"sum": "Nhà thầu đã hoàn thành 86 tấm tường vây phần thân chính ga ngầm Phạm Văn Bạch sau hơn 5 tháng thi công. Đây là mốc tiến độ quan trọng của tuyến metro số 2 Bến Thành - Tham Lương."
+},
+"https://tuoitre.vn/khach-tay-thich-kham-pha-doi-song-nguoi-khmer-o-vinh-long-100261227144101287.htm": {
+"sum": "Khách quốc tế rất thích thú khi khám phá đời sống, chùa chiền và làng nghề của đồng bào Khmer tại Vĩnh Long. Điều này mang lại tiềm năng lớn để phát triển du lịch khác biệt và kéo dài thời gian lưu trú."
+},
+"https://tuoitre.vn/mua-it-kim-cuong-lam-qua-tro-thanh-hien-thuc-vi-kim-cuong-nhan-tao-trung-quoc-re-qua-100261227150817489.htm": {
+"sum": "Trung Quốc đang đẩy mạnh sản xuất kim cương nhân tạo với giá rất rẻ trong bối cảnh nhu cầu kim cương tự nhiên giảm. Điều này biến việc mua kim cương làm quà trở nên dễ dàng hơn bao giờ hết."
+},
+"https://tuoitre.vn/vifc-hcmc-trao-giay-phep-cho-2-ngan-hang-thanh-vien-mo-duong-cho-nhung-giao-dich-dau-tien-trong-2027-100261227134624243.htm": {
+"sum": "VIFC-HCMC đã trao giấy phép hoạt động cho Techcombank International và MB Global. Đây là bước mở đường để trung tâm tài chính này thực hiện những giao dịch đầu tiên vào năm 2027."
+},
+"https://www.psypost.org/study-finds-a-surprising-link-between-how-you-use-your-hands-and-feelings-about-donald-trump/": {
+"sum": "Nghiên cứu mới phát hiện mối liên hệ bất ngờ giữa thói quen dùng tay thuận và quan điểm chính trị về Donald Trump. Đáng chú ý ở chỗ mức độ ổn định khi dùng tay thể hiện sự khác biệt rõ rệt giữa người da trắng và người da màu.",
+"tvi": "Nghiên cứu tìm thấy mối liên hệ bất ngờ giữa cách bạn sử dụng tay và cảm xúc về Donald Trump",
+"ldvi": "Một nghiên cứu trên tạp chí Politics and the Life Sciences liên kết mức độ nhất quán của thanh niên trong việc ưu tiên một tay với quan điểm về Donald Trump. Người lớn da trắng ít khi đổi tay đánh giá ông ấy thiện cảm hơn, trong khi người lớn da màu thể hiện điều ngược lại.",
+"words": [
+{
+"w": "surprising link",
+"ipa": "/sərˈpraɪzɪŋ lɪŋk/",
+"loai": "cụm danh từ",
+"nghia": "mối liên hệ bất ngờ",
+"vd": "The study found a surprising link between diet and mood. (Nghiên cứu tìm thấy mối liên hệ bất ngờ giữa chế độ ăn và tâm trạng.)"
+},
+{
+"w": "consistently",
+"ipa": "/kənˈsɪstəntli/",
+"loai": "trạng từ",
+"nghia": "một cách nhất quán",
+"vd": "She consistently performs well at work. (Cô ấy luôn làm việc đạt kết quả tốt một cách nhất quán.)"
+},
+{
+"w": "reverse",
+"ipa": "/rɪˈvɜːrs/",
+"loai": "danh từ",
+"nghia": "điều ngược lại",
+"vd": "Expectations were high, but the reverse happened. (Kỳ vọng rất cao nhưng điều ngược lại đã xảy ra.)"
+}
+]
+},
+"https://www.themarginalian.org/2026/12/26/alice-parker-music/": {
+"sum": "Bài viết bàn về sức mạnh của âm nhạc và trực giác vượt qua cả ngôn ngữ và toán học. Điều này đáng chú ý vì nó kết nối con người với cội nguồn vũ trụ và không gian liên sao.",
+"tvi": "Cách lắng nghe tiếng nói trực giác: Âm nhạc, âm hòa sắc của sự toàn vẹn và chìa khóa mở nhà tù lý trí",
+"ldvi": "Chúng ta là những hạt bụi sao đang cất tiếng hát. Trước khi chúng ta nói, trước khi chúng ta tính toán, chúng ta đã hát — cổ xưa hơn ngôn ngữ, nguyên thủy hơn toán học, đó là âm nhạc mà chúng ta đã gửi vào không gian liên sao khi vươn tới sự kết nối, cố gắng diễn tả cho một nền văn minh ngoài hành tinh biết chúng ta là ai và như thế nào.",
+"words": [
+{
+"w": "intuition",
+"ipa": "/ˌɪntuˈɪʃn/",
+"loai": "danh từ",
+"nghia": "trực giác",
+"vd": "She trusted her intuition and made the right choice. (Cô ấy tin vào trực giác và đã có lựa chọn đúng.)"
+},
+{
+"w": "primal",
+"ipa": "/ˈpraɪml/",
+"loai": "tính từ",
+"nghia": "nguyên thủy",
+"vd": "Fear is a primal human emotion. (Sợ hãi là một cảm xúc nguyên thủy của con người.)"
+},
+{
+"w": "articulate",
+"ipa": "/ɑːrˈtɪkjuleɪt/",
+"loai": "động từ",
+"nghia": "diễn tả rõ ràng",
+"vd": "He struggled to articulate his feelings. (Anh ấy chật vật để diễn tả cảm xúc của mình.)"
+}
+]
+},
+"https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/": {
+"sum": "Henry Miller chia sẻ góc nhìn sâu sắc về hành trình phát triển trong nghệ thuật và cuộc sống. Điều này đáng chú ý vì nó nhấn mạnh tầm quan trọng của tầm nhìn trong việc kiến tạo hiện thực.",
+"tvi": "Henry Miller bàn về bí quyết phát triển trong nghệ thuật và cuộc sống",
+"ldvi": "Thực tế luôn ở đó, và nó được đi trước bởi tầm nhìn. Và nếu người ta tiếp tục nhìn chăm chú, tầm nhìn sẽ kết tinh thành hiện thực hoặc hành động. Không thể trốn chạy khỏi điều đó. Đi con đường nào không quan trọng.",
+"words": [
+{
+"w": "preceded",
+"ipa": "/prɪˈsiːdɪd/",
+"loai": "động từ",
+"nghia": "được đi trước",
+"vd": "Lightning is preceded by thunder. (Sấm sét đi trước chớp - chớp được đi trước bởi sấm.)"
+},
+{
+"w": "crystallizes",
+"ipa": "/ˈkrɪstəlaɪzɪz/",
+"loai": "động từ",
+"nghia": "kết tinh",
+"vd": "His ideas crystallized into a solid plan. (Ý tưởng của anh ấy đã kết tinh thành một kế hoạch vững chắc.)"
+},
+{
+"w": "escaping",
+"ipa": "/ɪˈskeɪpɪŋ/",
+"loai": "động từ",
+"nghia": "trốn thoát, tránh",
+"vd": "There is no escaping the truth. (Không thể trốn chạy khỏi sự thật.)"
+}
+]
+},
+"https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time/": {
+"sum": "Mary Oliver bàn luận về mối quan hệ giữa sự sáng tạo và thời gian của con người. Đáng chú ý là lời cảnh tỉnh về sự hối tiếc của những ai bỏ quên tiếng gọi sáng tạo bên trong mình.",
+"tvi": "Cái ngã thứ ba: Mary Oliver viết về sự sáng tạo và thời gian",
+"ldvi": "Những người hối tiếc nhất trên đời là những người cảm thấy tiếng gọi làm công việc sáng tạo, cảm thấy sức mạnh sáng tạo của chính họ đang trăn trở và trỗi dậy, nhưng lại không dành cho nó cả năng lượng lẫn thời gian.",
+"words": [
+{
+"w": "regretful",
+"ipa": "/rɪˈɡretfl/",
+"loai": "tính từ",
+"nghia": "hối tiếc",
+"vd": "He was regretful about his past mistakes. (Anh ấy cảm thấy hối tiếc về những lỗi lầm quá khứ.)"
+},
+{
+"w": "restive",
+"ipa": "/ˈrestɪv/",
+"loai": "tính từ",
+"nghia": "bồn chồn, trăn trở",
+"vd": "The crowd grew restive while waiting. ( đám đông trở nên bồn chồn trong lúc chờ đợi.)"
+},
+{
+"w": "uprising",
+"ipa": "/ˈʌprɪzɪŋ/",
+"loai": "tính từ",
+"nghia": "trỗi dậy",
+"vd": "An uprising wave of innovation changed the industry. (Một làn sóng đổi mới trỗi dậy đã thay đổi ngành công nghiệp.)"
+}
+]
 }
 }
