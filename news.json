@@ -1,6 +1,338 @@
 {
-"updated": "2026-12-28T00:29:57+07:00",
+"updated": "2026-12-28T08:35:16+07:00",
 "items": [
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Đúng 20h tối nay (28/12), Vietnam Airlines tung mã giảm tới 30% giá vé máy bay, khách hàng chỉ có chưa đầy 28 tiếng",
+"link": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
+"date": "2026-12-28T08:06:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/27/avatar1798388641787-17983886422441528544844.jpg",
+"desc": "Chương trình áp dụng cho các chuyến bay đến hết tháng 3/2027. Tuy nhiên, những hành khách có ý định săn vé về quê ăn Tết Nguyên đán cần đặc biệt lưu ý.",
+"sum": "Vietnam Airlines tung mã giảm giá vé máy bay tới 30% áp dụng cho chuyến bay đến hết tháng 3/2027. Tin đáng chú ý vì thời gian mở bán rất ngắn và người mua vé về quê Tết cần lưu ý."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "DNSE góp mặt trong nhóm hơn 20% cổ phiếu thuộc Bảng Prime của HOSE",
+"link": "https://cafef.vn/dnse-gop-mat-trong-nhom-hon-20-co-phieu-thuoc-bang-prime-cua-hose-188261225150558705.chn",
+"date": "2026-12-28T08:00:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/28/avatar1798421312611-17984213136081625937365.jpg",
+"desc": "153 mã, tương đương khoảng 21,5% tổng số cổ phiếu HOSE sau đợt tiếp nhận cổ phiếu từ HNX được phân loại vào Bảng Chính (Prime Board). Trong đó, Chứng khoán DNSE (mã chứng khoán: DSE) đáp ứng tiêu chí phân loại vào Bảng Prime ngay kỳ đầu tiên.",
+"sum": "Chứng khoán DNSE chính thức góp mặt trong nhóm hơn 20% cổ phiếu thuộc Bảng Prime của HOSE ngay kỳ đầu tiên. Sự kiện này khẳng định vị thế và chất lượng của doanh nghiệp trên sàn giao dịch."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Starlink Mini vừa bán tại Việt Nam đã có bản kế nhiệm",
+"link": "https://vnexpress.net/starlink-mini-vua-ban-tai-viet-nam-da-co-ban-ke-nhiem-5160802.html",
+"date": "2026-12-28T07:24:18+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/ntg07199-1798389849-2711-1798390344.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tMZwmFkTj6W29dX2yIIjWA",
+"desc": "SpaceX bán ra Starlink Mini 2 với pin tích hợp, cổng USB-C, vài tháng sau khi phiên bản Mini đầu tiên có mặt tại Việt Nam.",
+"sum": "SpaceX vừa ra mắt Starlink Mini 2 có tích hợp pin và cổng USB-C ngay sau khi bản đầu tiên bán tại Việt Nam. Thông tin này thu hút sự quan tâm của những người yêu thích công nghệ kết nối vệ tinh."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Chứng khoán tuần mới: HoSE đón 299 cổ phiếu, VN-Index liệu có khởi sắc?",
+"link": "https://tuoitre.vn/chung-khoan-tuan-moi-hose-don-299-co-phieu-vn-index-lieu-co-khoi-sac-100261228003210558.htm",
+"date": "2026-12-28T07:19:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/27/qdi0792-17983921307881422057146.jpg",
+"desc": "Sau tuần giao dịch giảm hơn 70 điểm, VN-Index được kỳ vọng xuất hiện nhịp hồi phục hướng đến mốc 1.600 điểm trong bốn phiên cuối năm 2026. HoSE cũng chính thức đón 299 cổ phiếu chuyển từ sàn HNX.",
+"sum": "VN-Index kỳ vọng hồi phục hướng tới mốc 1.600 điểm khi HoSE đón thêm 299 cổ phiếu chuyển từ sàn HNX. Đây là thông tin quan trọng đối với nhà đầu tư trong tuần giao dịch cuối năm."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Giá vàng hôm nay 28-12: Thế giới giảm 40 USD/ounce sau một tuần, SJC vẫn đứng giá",
+"link": "https://tuoitre.vn/gia-vang-hom-nay-28-12-the-gioi-giam-40-usd-ounce-sau-mot-tuan-sjc-van-dung-gia-100261228064108219.htm",
+"date": "2026-12-28T07:18:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/28/179817326719621453623994696020182145362399469602018ccd833a16fa5f0727155c2230250b429-17984146332721670077410-393-532-1222-1858-crop-17984175526491559957850.jpg",
+"desc": "Sáng 28-12, giá vàng thế giới giảm về quanh mức 3.630 USD/ounce, trong khi vàng miếng SJC vẫn neo ở mức 135,5 triệu đồng/lượng. Giới phân tích dự báo giá vàng có thể biến động mạnh trong những phiên giao dịch cuối năm.",
+"sum": "Giá vàng thế giới giảm mạnh 40 USD/ounce trong khi vàng miếng SJC vẫn giữ nguyên giá niêm yết. Diễn biến này rất đáng chú ý trong bối cảnh thị trường có thể biến động mạnh cuối năm."
+},
+{
+"lang": "vi",
+"topic": "stock",
+"src": "CafeF Chứng khoán",
+"title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
+"link": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
+"date": "2026-12-28T07:04:00+07:00",
+"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/27/avatar1798389822681-17983898235521721480502-0-58-630-1066-crop-17983898865261879520805.png",
+"desc": "Đứng sau doanh nghiệp này là “nữ hoàng cá tra” Việt Nam. Chỉ trong chưa đầy 5 năm, công ty đã chia cho công ty mẹ 430 tỷ đồng lợi nhuận, gấp 4 lần giá gốc khoản đầu tư.",
+"sum": "Một doanh nghiệp cá tra Việt Nam thu hàng chục triệu USD và chia lợi nhuận khủng cho công ty mẹ nhờ tận dụng phụ phẩm. Thành công này tạo điểm nhấn ấn tượng cho ngành nông thủy sản xuất khẩu."
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "iPhone Duo 2 có thể đổi cụm camera giống 18 Pro",
+"link": "https://vnexpress.net/iphone-duo-2-co-the-doi-cum-camera-giong-18-pro-5159923.html",
+"date": "2026-12-28T07:00:00+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/dscf0068-1798124540-1617-1798124585.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZFglrt0-gMguD1-NAj-xKA",
+"desc": "Apple được cho là đang thử nghiệm iPhone Duo 2 với thiết kế cụm camera tương tự trên iPhone 18 Pro, bổ sung ống kính tele.",
+"sum": "Apple đang thử nghiệm thiết kế cụm camera mới có bổ sung ống kính tele cho dòng iPhone Duo 2 giống iPhone 18 Pro. Tin tức này thu hút sự chú ý lớn từ cộng đồng công nghệ."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Từ đất cát Hoằng Hóa hướng tới nông nghiệp sinh thái bền vững tại Thanh Hóa",
+"link": "https://vneconomy.vn/tu-dat-cat-hoang-hoa-huong-toi-nong-nghiep-sinh-thai-ben-vung-tai-thanh-hoa.htm",
+"date": "2026-12-28T06:40:01+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/26/bd8cc828eeeb437c9ecf35bc6b4eb9bd-146812.jpg?w=1200&h=630&mode=crop",
+"desc": "Từ những luống rau canh tác hữu cơ ở xã Hoằng Hóa, nông nghiệp sinh thái đang mở ra hướng phát triển mới cho nông nghiệp của tỉnh Thanh Hoá. Tuy nhiên, để chuyển đổi từ sản xuất truyền thống sang mô hình xanh, bền vững, vẫn cần tháo gỡ những điểm nghẽn về thị trường, vốn, đất đai và tổ chức sản xuất...",
+"sum": "Mô hình nông nghiệp sinh thái hữu cơ đang mở ra hướng đi mới cho tỉnh Thanh Hóa dù vẫn còn nhiều điểm nghẽn cần tháo gỡ. Đây là bước chuyển quan trọng hướng tới phát triển nông nghiệp bền vững."
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Coached mental health app doubles care uptake on U.S. college campuses",
+"link": "https://www.psypost.org/coached-digital-therapy-boosts-college-mental-health-care-and-lowers-disorder-ra/",
+"date": "2026-12-28T06:00:32+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2023/04/black-college-woman.jpg",
+"desc": "In a trial across 26 U.S. colleges, students offered a coached digital therapy program after screening were far more likely to start care and had lower disorder rates up to two years later.",
+"sum": "Ứng dụng sức khỏe tâm thần có huấn luyện viên giúp tăng gấp đôi khả năng tiếp cận điều trị ở sinh viên đại học Mỹ. Nghiên cứu này đáng chú ý vì cho thấy giải pháp kỹ thuật số có thể cải thiện lâu dài các triệu chứng rối loạn.",
+"tvi": "Ứng dụng sức khỏe tâm thần có huấn luyện viên làm tăng gấp đôi khả năng tiếp cận dịch vụ chăm sóc tại các trường đại học Mỹ",
+"ldvi": "Trong một thử nghiệm tại 26 trường cao đẳng ở Mỹ, sinh viên được cung cấp chương trình trị liệu kỹ thuật số có hướng dẫn sau khi sàng lọc có nhiều khả năng bắt đầu điều trị hơn và có tỷ lệ rối loạn thấp hơn tới hai năm sau đó.",
+"words": [
+{
+"w": "uptake",
+"ipa": "/ˈʌp.teɪk/",
+"loai": "danh từ",
+"nghia": "sự tiếp nhận hoặc sử dụng",
+"vd": "The uptake of the new app was rapid. (Việc sử dụng ứng dụng mới diễn ra rất nhanh chóng.)"
+},
+{
+"w": "screening",
+"ipa": "/ˈskriː.nɪŋ/",
+"loai": "danh từ",
+"nghia": "sàng lọc",
+"vd": "Health screening is important for students. (Sàng lọc sức khỏe rất quan trọng đối với sinh viên.)"
+},
+{
+"w": "disorder",
+"ipa": "/dɪsˈɔːr.dər/",
+"loai": "danh từ",
+"nghia": "rối loạn bệnh lý",
+"vd": "She studies anxiety disorder. (Cô ấy nghiên cứu về chứng rối loạn lo âu.)"
+}
+]
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Nhịp điều chỉnh bất động sản lần này khác gì trước?",
+"link": "https://vnexpress.net/nhip-dieu-chinh-bat-dong-san-lan-nay-khac-gi-truoc-5159691.html",
+"date": "2026-12-28T06:00:00+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/TTB111796790629-1798117172-4150-1798117226.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s3vUiFnE-xJvSnUHn_v0Sg",
+"desc": "Giá nhà giảm nhưng giao dịch vẫn trầm lắng khi nguồn cung không thiếu, tạo nhịp điều chỉnh khác chu kỳ trước.",
+"sum": "Thị trường bất động sản ghi nhận giá nhà giảm nhưng giao dịch vẫn trầm lắng do nguồn cung không thiếu. Nhịp điều chỉnh này có nhiều điểm khác biệt so với các chu kỳ trước đó."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Dòng vốn đầu tư mạo hiểm vào Việt Nam thấp nhất 9 năm",
+"link": "https://vnexpress.net/dong-von-dau-tu-mao-hiem-vao-viet-nam-thap-nhat-9-nam-5160761.html",
+"date": "2026-12-28T05:50:10+07:00",
+"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/27/HUY-3709-9816-1798368967.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EZ20hgEUdpT5Vg-oGlNwRw",
+"desc": "Năm 2026, giá trị vốn mạo hiểm (VC) và khoản vay dành cho doanh nghiệp khởi nghiệp đạt gần 164 triệu USD, thấp nhất kể từ năm 2018.",
+"sum": "Dòng vốn đầu tư mạo hiểm và khoản vay khởi nghiệp tại Việt Nam năm 2026 rơi xuống mức thấp nhất trong vòng 9 năm qua. Số liệu này phản ánh những thách thức lớn trong việc thu hút vốn cho startup."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "Vàng, bạc dự báo tăng giá năm 2027",
+"link": "https://vnexpress.net/vang-bac-du-bao-tang-gia-nam-2027-5160734.html",
+"date": "2026-12-28T05:46:08+07:00",
+"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/27/2026t135021z-rc2caja8cr8m-rtrm-8705-1738-1798361501.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=W0l65vM_TB2DMzf7BCU8KQ",
+"desc": "Vàng, bạc dự báo tăng giá trong khi bạch kim và đồng chịu sức ép vào năm sau, theo khảo sát của Kitco.",
+"sum": "Khảo sát của Kitco dự báo giá vàng và bạc sẽ tăng trong năm tới, trái ngược với áp lực giảm của bạch kim và đồng. Tin này đáng chú ý vì cung cấp góc nhìn dự báo xu hướng thị trường kim loại quý cho giới đầu tư."
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnExpress Kinh doanh",
+"title": "PV GAS khởi công kho cảng LNG lớn nhất cả nước tại Hà Tĩnh",
+"link": "https://vnexpress.net/pv-gas-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-tai-ha-tinh-5160798.html",
+"date": "2026-12-28T05:29:54+07:00",
+"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/IMG2046-1798410588-2091-1798410594.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=MUuVGpHxPPgMNDnKMtAvXA",
+"desc": "Kho cảng LNG Vũng Áng có vốn đầu tư hơn 30.000 tỷ đồng, công suất thiết kế 3 triệu tấn mỗi năm, dự kiến vận hành từ đầu năm 2030.",
+"sum": "PV GAS đã khởi công kho cảng LNG Vũng Áng tại Hà Tĩnh với vốn đầu tư hơn 30.000 tỷ đồng và công suất 3 triệu tấn mỗi năm. Sự kiện này rất đáng chú ý vì đây là kho cảng LNG lớn nhất cả nước, dự kiến vận hành từ năm 2030."
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+"link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+"date": "2026-12-28T05:15:00+07:00",
+"desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+"sum": "Ông Trump cảnh báo đảng Cộng hòa rằng dự luật xuất khẩu chip sẽ khiến tấn công Đài Loan trở nên không thể tránh khỏi. Tin này đáng chú ý vì liên quan đến căng thẳng địa chính trị lớn và kiểm soát xuất khẩu công nghệ.",
+"tvi": "Ông Trump cảnh báo đảng Cộng hòa rằng dự luật xuất khẩu chip sẽ khiến việc tấn công Đài Loan trở nên 'tất yếu'",
+"ldvi": "Một thông điệp được gửi thay mặt cho Tổng thống Donald Trump được cho là đã cảnh báo các nghị sĩ đảng Cộng hòa rằng các biện pháp kiểm soát xuất khẩu chip mới 'có thể dẫn đến Thế chiến thứ ba'.",
+"words": [
+{
+"w": "inevitable",
+"ipa": "/ɪˈnev.ɪ.tə.bəl/",
+"loai": "tính từ",
+"nghia": "không thể tránh khỏi",
+"vd": "Change is inevitable. (Sự thay đổi là không thể tránh khỏi.)"
+},
+{
+"w": "reportedly",
+"ipa": "/rɪˈpɔːr.tɪd.li/",
+"loai": "trạng từ",
+"nghia": "theo như đưa tin",
+"vd": "He was reportedly seen in New York. (Anh ấy được cho là đã được nhìn thấy ở New York.)"
+},
+{
+"w": "controls",
+"ipa": "/kənˈtroʊlz/",
+"loai": "danh từ",
+"nghia": "sự kiểm soát",
+"vd": "Export controls affect trade. (Kiểm soát xuất khẩu ảnh hưởng đến thương mại.)"
+}
+]
+},
+{
+"lang": "vi",
+"topic": "tech",
+"src": "VnExpress Số hóa",
+"title": "Trung tâm dạy 400 robot hình người rửa bát",
+"link": "https://vnexpress.net/trung-tam-day-400-robot-hinh-nguoi-rua-bat-5160566.html",
+"date": "2026-12-28T05:00:00+07:00",
+"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/120067528418833602841883317980-4672-1284-1798287959.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xUxwyzXI2vWKtApACN-4Mw",
+"desc": "Công ty Figure AI giới thiệu The Loop, trung tâm đào tạo robot hình người bằng cách cho chúng liên tục làm việc nhà và học hỏi lẫn nhau.",
+"sum": "Công ty Figure AI ra mắt The Loop, trung tâm đào tạo 400 robot hình người làm việc nhà và học hỏi lẫn nhau. Điểm đáng chú ý là bước tiến mới trong việc ứng dụng trí tuệ nhân tạo để tự động hóa các công việc thực tế cho robot."
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Longitudinal study maps distinct anxiety and depression trajectories in transgender and nonbinary youth",
+"link": "https://www.psypost.org/longitudinal-study-maps-distinct-anxiety-and-depression-trajectories-in-transgender-and-nonbinary-youth/",
+"date": "2026-12-28T04:00:03+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2026/12/transgender-person.jpg",
+"desc": "A 30-month study in JAMA Pediatrics found most transgender and nonbinary teens had anxiety and depression symptoms that stayed low or eased, while family support was linked to lower odds of lasting severe symptoms.",
+"sum": "Nghiên cứu dài hạn vạch ra quỹ đạo lo âu và trầm cảm ở thanh thiếu niên chuyển giới và phi nhị nguyên giới. Nghiên cứu này đáng chú ý vì làm rõ vai trò quan trọng của sự hỗ trợ từ gia đình.",
+"tvi": "Nghiên cứu dài hạn vạch ra quỹ đạo lo âu và trầm cảm khác biệt ở thanh thiếu niên chuyển giới và phi nhị nguyên giới",
+"ldvi": "Một nghiên cứu kéo dài 30 tháng trên tạp chí JAMA Pediatrics cho thấy hầu hết thanh thiếu niên chuyển giới và phi nhị nguyên giới có các triệu chứng lo âu và trầm cảm ở mức thấp hoặc thuyên giảm, trong khi sự hỗ trợ của gia đình gắn liền với tỷ lệ triệu chứng nặng kéo dài thấp hơn.",
+"words": [
+{
+"w": "longitudinal",
+"ipa": "/ˌlɑːn.dʒəˈtuː.dən.əl/",
+"loai": "tính từ",
+"nghia": "mang tính dọc (nghiên cứu dài hạn)",
+"vd": "A longitudinal study takes years. (Một nghiên cứu dọc mất nhiều năm.)"
+},
+{
+"w": "trajectories",
+"ipa": "/trəˈdʒek.tə.riz/",
+"loai": "danh từ",
+"nghia": "quỹ đạo phát triển",
+"vd": "We track economic trajectories. (Chúng tôi theo dõi quỹ đạo kinh tế.)"
+},
+{
+"w": "ease",
+"ipa": "/iːz/",
+"loai": "động từ",
+"nghia": "làm dịu đi, thuyên giảm",
+"vd": "His pain began to ease. (Cơn đau của anh ấy bắt đầu dịu đi.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+"link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+"date": "2026-12-28T02:32:22+07:00",
+"desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+"sum": "Google cho biết họ đang bổ sung các biện pháp bảo vệ để ngăn Gemini làm suy yếu mật mã. Tin này đáng chú ý vì phản ánh thách thức trong việc cân bằng giữa tính năng AI và an toàn bảo mật.",
+"tvi": "Google cho biết đang thêm các rào chắn để ngăn chặn Gemini làm suy yếu ngành mật mã học",
+"ldvi": "Đó có thể là một quyết định đầy căng thẳng đối với các công ty công nghệ khi phải hạn chế năng lực của mô hình AI vì lý do an toàn.",
+"words": [
+{
+"w": "guardrails",
+"ipa": "/ˈɡɑːrd.reɪlz/",
+"loai": "danh từ",
+"nghia": "rào chắn bảo vệ",
+"vd": "AI models need strict guardrails. (Các mô hình AI cần có rào chắn nghiêm ngặt.)"
+},
+{
+"w": "cryptography",
+"ipa": "/ˌkrɪpˈtɑː.ɡrə.fi/",
+"loai": "danh từ",
+"nghia": "mật mã học",
+"vd": "Cryptography secures online data. (Mật mã học bảo mật dữ liệu trực tuyến.)"
+},
+{
+"w": "fraught",
+"ipa": "/frɔːt/",
+"loai": "tính từ",
+"nghia": "đầy rẫy căng thẳng, rủi ro",
+"vd": "The negotiation was fraught with danger. (Cuộc đàm phán đầy rẫy nguy hiểm.)"
+}
+]
+},
+{
+"lang": "en",
+"topic": "mind",
+"src": "PsyPost",
+"title": "Higher IQ may help shield teens in poverty from behavior problems, twin study suggests",
+"link": "https://www.psypost.org/higher-reasoning-ability-linked-to-reduced-environmental-risk-for-disruptive-beh/",
+"date": "2026-12-28T02:00:20+07:00",
+"img": "https://www.psypost.org/wp-content/uploads/2026/02/brain-IQ.jpg",
+"desc": "In a large twin study in Lagos State, Nigeria, teenagers with stronger nonverbal reasoning appeared less shaped by harsh family and community environments when it came to disruptive behavior.",
+"sum": "Nghiên cứu sinh đôi cho thấy chỉ số IQ cao có thể giúp bảo vệ thanh thiếu niên nghèo khỏi các vấn đề hành vi. Phát hiện này đáng chú ý vì chỉ ra khả năng tư duy phi ngôn ngữ giúp giảm tác động từ môi trường khắc nghiệt.",
+"tvi": "Chỉ số IQ cao có thể giúp bảo vệ thanh thiếu niên nghèo khỏi các vấn đề về hành vi, nghiên cứu sinh đôi cho biết",
+"ldvi": "Trong một nghiên cứu sinh đôi quy mô lớn ở bang Lagos, Nigeria, những thanh thiếu niên có khả năng suy luận phi ngôn ngữ mạnh mẽ ít bị ảnh hưởng bởi môi trường gia đình và cộng đồng khắc nghiệt đối với các hành vi gây rối.",
+"words": [
+{
+"w": "shield",
+"ipa": "/ʃiːld/",
+"loai": "động từ",
+"nghia": "che chở, bảo vệ",
+"vd": "Education can shield youths from poverty. (Giáo dục có thể bảo vệ giới trẻ khỏi đói nghèo.)"
+},
+{
+"w": "reasoning",
+"ipa": "/ˈriː.zən.ɪŋ/",
+"loai": "danh từ",
+"nghia": "lập luận, suy luận",
+"vd": "Logical reasoning is a key skill. (Suy luận logic là một kỹ năng quan trọng.)"
+},
+{
+"w": "disruptive",
+"ipa": "/dɪsˈrʌp.tɪv/",
+"loai": "tính từ",
+"nghia": "gây rối, phá hoại",
+"vd": "Disruptive behavior affects learning. (Hành vi gây rối ảnh hưởng đến việc học.)"
+}
+]
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "VnEconomy",
+"title": "Ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+"link": "https://vneconomy.vn/ban-hanh-ke-hoach-trien-khai-thi-hanh-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc.htm",
+"date": "2026-12-28T00:37:04+07:00",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/27/df91192abdee4da4bf1220f5a4dcebb8-146873.png?w=1200&h=630&mode=crop",
+"desc": "Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Điện lực nhằm phổ biến Luật đến Nhân dân, cán bộ, công chức, viên chức và người lao động; xác định công việc, tiến độ, trách nhiệm, cơ chế phối hợp giữa các bộ, ngành, địa phương để thực thi đồng bộ, hiệu quả…",
+"sum": "Chính phủ vừa ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Điện lực. Tin này đáng chú ý vì giúp phổ biến luật pháp và xác định rõ trách nhiệm của các cơ quan để thực thi hiệu quả."
+},
 {
 "lang": "vi",
 "topic": "stock",
@@ -102,6 +434,52 @@
 "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/VNEStarship-1798190629-9282-1798190696.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7BDWsCc91xNiu4CbD5qAjg",
 "desc": "Kỳ tích thu hồi cả hai tầng tên lửa Starship của SpaceX không chỉ là bước ngoặt về khả năng tái sử dụng mà còn tiếp sức cho NASA trong cuộc đua đưa phi hành gia trở lại Mặt Trăng.",
 "sum": "SpaceX thu hồi thành công cả hai tầng tên lửa Starship, giúp tiếp sức cho tham vọng đưa phi hành gia lên Mặt Trăng của NASA. Tin đáng chú ý vì đánh dấu bước ngoặt lớn về công nghệ tên lửa tái sử dụng."
+},
+{
+"lang": "en",
+"topic": "ai",
+"src": "TechCrunch AI",
+"title": "Asia-Pacific ends 2026 on high cyber alert",
+"link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+"date": "2026-12-28T00:00:00+07:00",
+"desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+"sum": "Khu vực Châu Á - Thái Bình Dương bước vào cuối năm 2026 với cảnh báo an mạng cao độ do tấn công AI và lộ dữ liệu. Sự kiện này đáng chú ý vì đe dọa trực tiếp đến ngành thanh toán và thông tin cá nhân của hàng triệu người.",
+"tvi": "Châu Á - Thái Bình Dương kết thúc năm 2026 với cảnh báo an ninh mạng cao độ",
+"ldvi": "Châu Á kết thúc năm 2026 trong tình trạng cảnh báo an ninh mạng cao độ khi một vụ tấn công nghi ngờ do AI hỗ trợ nhắm vào lĩnh vực thanh toán của Trung Quốc và một loạt vụ rò rỉ dữ liệu làm mạo hiểm thông tin cá nhân của hàng triệu người trên toàn khu vực.",
+"words": [
+{
+"w": "cyber alert",
+"ipa": "/ˈsaɪbər əˈlɜːrt/",
+"loai": "cụm danh từ",
+"nghia": "cảnh báo an ninh mạng",
+"vd": "The company issued a cyber alert to all employees. (Công ty đã phát ra cảnh báo an ninh mạng cho tất cả nhân viên.)"
+},
+{
+"w": "suspected",
+"ipa": "/səˈspektɪd/",
+"loai": "tính từ",
+"nghia": "bị nghi ngờ",
+"vd": "Police arrested the suspected hacker yesterday. (Cảnh sát đã bắt giữ kẻ tình nghi là tin tặc vào ngày hôm qua.)"
+},
+{
+"w": "data breaches",
+"ipa": "/ˈdeɪtə briːtʃɪz/",
+"loai": "cụm danh từ",
+"nghia": "các vụ rò rỉ dữ liệu",
+"vd": "Several data breaches occurred last month. (Một số vụ rò rỉ dữ liệu đã xảy ra vào tháng trước.)"
+}
+]
+},
+{
+"lang": "vi",
+"topic": "econ",
+"src": "Tuổi Trẻ Kinh doanh",
+"title": "Người Paris bùi ngùi chia tay thương xá BHV 170 năm tuổi",
+"link": "https://tuoitre.vn/nguoi-paris-bui-ngui-chia-tay-thuong-xa-bhv-170-nam-tuoi-100261227232850753.htm",
+"date": "2026-12-27T23:39:00+07:00",
+"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/27/afp20261227e3g98gjv1highresfranceeconomyretailbhv-1798388678864557180175-107-0-1707-2560-crop-1798388838756447252262.jpeg",
+"desc": "Thương xá BHV, địa điểm mua sắm nổi tiếng nằm ngay sát Tòa thị chính Paris, kết thúc hành trình sau 170 năm, để lại nhiều nuối tiếc trong lòng người dân Pháp.",
+"sum": "Thương xá BHV lịch sử với tuổi đời 170 năm tại Paris đã chính thức đóng cửa, để lại nhiều tiếc nuối cho người dân Pháp. Sự việc đáng chú ý vì đánh dấu sự chấm dứt của một biểu tượng mua sắm lâu đời ngay sát Tòa thị chính Paris."
 },
 {
 "lang": "en",
@@ -831,7 +1209,7 @@
 "title": "Đà Nẵng phê duyệt Phương án cung cấp điện năm 2027",
 "link": "https://vneconomy.vn/da-nang-phe-duyet-phuong-an-cung-cap-dien-nam-2027.htm",
 "date": "2026-12-27T11:50:53+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/27/22e0c6ae90304b99884f82755af12d83-146815.jpg?w=1200&h=630&mode=crop",
+"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/244361ff0fa0419eb70748e2fceb1253-146938.jpg?w=1200&h=630&mode=crop",
 "desc": "Năm 2027, Điện lực Đà Nẵng đặt mục tiêu tiết kiệm tối thiểu 3% tổng điện năng tiêu thụ cả năm và 10% trong các tháng cao điểm mùa nắng nóng (từ tháng 4 đến tháng 7/2027) để bảo đảm cung cấp điện an toàn, liên tục, ổn định phục vụ phát triển kinh tế - xã hội, quốc phòng - an ninh và các sự kiện lớn của thành phố.",
 "sum": "Đà Nẵng phê duyệt phương án cung cấp điện năm 2027 với mục tiêu tiết kiệm điện năng rõ rệt trong mùa nắng nóng. Điều này rất đáng chú ý để đảm bảo an ninh năng lượng và phát triển kinh tế xã hội của thành phố."
 },
@@ -848,39 +1226,6 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Khoai lang đặc sản Quảng Trị vào mùa, 1kg khoai giá bằng 2kg gạo vẫn đắt hàng",
-"link": "https://tuoitre.vn/khoai-lang-dac-san-quang-tri-vao-mua-1kg-khoai-gia-bang-2kg-gao-van-dat-hang-100261227080944002.htm",
-"date": "2026-12-27T11:46:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/27/aug3065-1798335924167813069957-72-0-1672-2560-crop-179833601471486449118.jpg",
-"desc": "Những ngày này, người dân ven biển Bảo Ninh (tỉnh Quảng Trị) bước vào mùa thu hoạch khoai lang \"đặc sản\" được trồng trên cát trắng.",
-"sum": "Khoai lang đặc sản trồng trên cát trắng ở Quảng Trị đang vào mùa thu hoạch với giá cao gấp đôi gạo nhưng vẫn rất đắt hàng. Tin này đáng chú ý vì cho thấy sức hút của nông sản địa phương mang lại hiệu quả kinh tế tốt cho người dân."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Tạo đột phá về ngoại giao kinh tế và nâng cao năng lực tự chủ của Việt Nam",
-"link": "https://vneconomy.vn/tao-dot-pha-ve-ngoai-giao-kinh-te-va-nang-cao-nang-luc-tu-chu-cua-viet-nam.htm",
-"date": "2026-12-27T11:40:35+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/27/d1a1110f87bd4e678fd00674bafde99d-146828.png?w=1200&h=630&mode=crop",
-"desc": "Thủ tướng Lê Minh Hưng yêu cầu ngành Ngoại giao đổi mới mạnh mẽ tư duy đối ngoại, tạo đột phá về ngoại giao kinh tế, khoa học - công nghệ, phát huy nội lực, tranh thủ ngoại lực, mở rộng không gian phát triển và nâng cao sức cạnh tranh của nền kinh tế...",
-"sum": "Thủ tướng yêu cầu ngành Ngoại giao đổi mới tư duy, tạo đột phá về ngoại giao kinh tế và nâng cao năng lực tự chủ của đất nước. Điều này đáng chú ý vì giúp mở rộng không gian phát triển và nâng cao sức cạnh tranh cho nền kinh tế Việt Nam."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnEconomy",
-"title": "Thủ tướng Lê Minh Hưng tới Trung Quốc dự Hội nghị cấp cao Mekong - Lan Thương",
-"link": "https://vneconomy.vn/thu-tuong-le-minh-hung-toi-trung-quoc-du-hoi-nghi-cap-cao-mekong-lan-thuong.htm",
-"date": "2026-12-27T11:37:15+07:00",
-"img": "https://premedia.vneconomy.vn/files/uploads/2026/12/27/9bfc69eb12ce4edbb28300dbf5bc7a9c-146832.png?w=1200&h=630&mode=crop",
-"desc": "Tham dự Hội nghị cấp cao mở đầu thập kỷ hợp tác thứ hai của cơ chế Mekong - Lan Thương, Thủ tướng Lê Minh Hưng dự kiến đề xuất các sáng kiến về kết nối hạ tầng, chuỗi cung ứng nông sản, chuyển đổi xanh, đổi mới sáng tạo và quản lý bền vững tài nguyên nước...",
-"sum": "Thủ tướng tham dự Hội nghị cấp cao Mekong - Lan Thương và dự kiến đề xuất nhiều sáng kiến quan trọng về hạ tầng, nông sản và chuyển đổi xanh. Sự kiện này đáng chú ý vì khẳng định vai trò chủ động của Việt Nam trong hợp tác khu vực."
-},
-{
-"lang": "vi",
 "topic": "tech",
 "src": "VnExpress Số hóa",
 "title": "AI phát hiện chi tiết bị bỏ qua 58 năm trong ảnh Apollo 8",
@@ -889,50 +1234,6 @@
 "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/apollo-1798309106-5432-1798309224.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=NZkxhAydJLOaGQ4JZLOdXw",
 "desc": "Nhờ trí tuệ nhân tạo, một nhà nghiên cứu phát hiện tàu vũ trụ Apollo 8 có thể đã tình cờ chụp được ánh sáng từ một vụ thử hạt nhân của Trung Quốc năm 1968.",
 "sum": "Trí tuệ nhân tạo đã giúp phát hiện chi tiết tàu Apollo 8 tình cờ chụp ánh sáng từ vụ thử hạt nhân năm 1968 mà con người bỏ sót. Tin này đáng chú ý vì minh chứng sức mạnh của AI trong việc khai thác các dữ liệu lịch sử."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Vàng có thể trở lại mốc 5.000 USD/ounce năm 2027: Vì sao các ngân hàng lớn vẫn đặt cược vào kim loại quý?",
-"link": "https://cafef.vn/vang-co-the-tro-lai-moc-5000-usd-ounce-nam-2027-vi-sao-cac-ngan-hang-lon-van-dat-cuoc-vao-kim-loai-quy-188261227093218503.chn",
-"date": "2026-12-27T10:59:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/27/avatar1798338705167-17983387056601802652979.jpg",
-"desc": "Sau một năm 2026 đầy biến động, giá vàng thế giới đang hướng tới mức giảm mạnh nhất trong hơn một thập kỷ, bất chấp từng vượt 5.500 USD/ounce vào đầu năm. Tuy nhiên, nhiều ngân hàng lớn vẫn kỳ vọng kim loại quý sẽ phục hồi trong năm 2027, thậm chí trở lại mốc 5.000 USD/ounce.",
-"sum": "Nhiều ngân hàng lớn kỳ vọng giá vàng thế giới có thể trở lại mốc 5.000 USD/ounce vào năm 2027 dù vừa trải qua giai đoạn biến động mạnh. Điều này đáng chú ý vì thể hiện niềm tin vững chắc của giới đầu tư vào kim loại quý."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Hành trình 10 năm hoàn thành dự án ngăn triều 10.000 tỉ đồng",
-"link": "https://tuoitre.vn/hanh-trinh-10-nam-hoan-thanh-du-an-ngan-trieu-10000-ti-dong-100261226174936508.htm",
-"date": "2026-12-27T09:58:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/17955851188346741641350174971800g6550694022089930751c6afc7aef22746dfc9b37b1eb53398fe-1798281642384350549274-27-108-1105-1833-crop-17982816501611632383019.jpg",
-"desc": "Việc vận hành đồng bộ dự án ngăn triều gần 10.000 tỉ đồng giúp TP.HCM chủ động kiểm soát triều cường, người dân trong vùng dự án bảo vệ không còn cảnh canh con nước hay đắp bao cát chờ triều rút.",
-"sum": "Dự án ngăn triều trị giá gần 10.000 tỉ đồng tại TP.HCM đã hoàn thành sau 10 năm để giúp người dân thoát cảnh ngập lụt do triều cường. Tin này đáng chú ý vì giải quyết dứt điểm nỗi lo ngập úng lâu năm cho người dân trong vùng."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Công ty vận tải đường sắt đặt mục tiêu doanh thu hơn 6.300 tỷ đồng: Áp lực tăng trưởng trong cuộc đua logistics",
-"link": "https://cafef.vn/cong-ty-van-tai-duong-sat-dat-muc-tieu-doanh-thu-hon-6300-ty-dong-ap-luc-tang-truong-trong-cuoc-dua-logistics-188261227093546932.chn",
-"date": "2026-12-27T09:35:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/27/avatar1798338900134-17983389004131728563429.jpeg",
-"desc": "Vượt qua những sức ép từ cạnh tranh vận tải, suy giảm nguồn hàng truyền thống và hàng loạt sự cố hạ tầng, Công ty cổ phần Vận tải đường sắt dự kiến đạt doanh thu hợp nhất 5.746 tỷ đồng trong năm 2026.",
-"sum": "Công ty cổ phần Vận tải đường sắt đặt mục tiêu doanh thu cao trong bối cảnh cạnh tranh logistics gay gắt và nhiều áp lực hạ tầng. Tin này đáng chú ý vì phản ánh nỗ lực bứt phá và thích ứng của ngành vận tải đường sắt."
-},
-{
-"lang": "vi",
-"topic": "stock",
-"src": "CafeF Chứng khoán",
-"title": "Lưu ý việc cổ phiếu 'chuyển nhà'",
-"link": "https://cafef.vn/luu-y-viec-co-phieu-chuyen-nha-188261227092925136.chn",
-"date": "2026-12-27T09:29:00+07:00",
-"img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/27/avatar1798338535698-1798338536375211788658.webp",
-"desc": "Sau hợp nhất, trong danh sách Prime Board, sàn HoSE trước đây ghi nhận 131 mã, chiếm 85,6% tổng số mã. Sàn HNX trước đây ghi nhận 22 mã, chiếm 14,4% tổng số mã trong danh sách.",
-"sum": "Bài viết lưu ý về danh sách các cổ phiếu sau khi chuyển sàn giao dịch với tỉ lệ phân bổ cụ thể giữa HoSE và HNX cũ. Điều này đáng chú ý vì giúp nhà đầu tư nắm bắt thông tin thay đổi cấu trúc thị trường chứng khoán."
 },
 {
 "lang": "vi",
@@ -1051,17 +1352,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi tiết kiệm",
-"link": "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html",
-"date": "2026-12-27T06:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/26/wm1-wm1-cotuctren8thumbnail-179825-5936-6381-1798258552.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3ANZXFo74sNcc2QCihStzw",
-"desc": "Hơn 140 cổ phiếu trả cổ tức cao hơn lãi suất tiết kiệm 12 tháng, nhưng chỉ 47 mã vừa rẻ vừa tăng trưởng.",
-"sum": "Thị trường ghi nhận hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi suất tiết kiệm 12 tháng. Tin này đáng chú ý khi chỉ có 47 mã trong số đó vừa có giá rẻ vừa duy trì được sự tăng trưởng."
-},
-{
 "lang": "en",
 "topic": "mind",
 "src": "PsyPost",
@@ -1099,25 +1389,14 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Các nước chuẩn bị cho kịch bản '72 giờ mất kết nối'",
 "link": "https://vnexpress.net/cac-nuoc-chuan-bi-cho-kich-ban-72-gio-mat-ket-noi-5159609.html",
 "date": "2026-12-27T05:00:00+07:00",
 "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/dsc00486-jpg-1798110559-2969-1798110730.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YWbmwvtfsFrRDspcyjiQpg",
 "desc": "Tiền mặt, radio chạy pin, nước uống và thực phẩm đủ dùng ba ngày trở thành khuyến cáo quen thuộc ở nhiều nước, nhằm phòng tránh nguy cơ tấn công mạng và thiên tai làm tê liệt dịch vụ.",
 "sum": "Nhiều quốc gia khuyến cáo người dân chuẩn bị nhu yếu phẩm cho kịch bản 72 giờ mất kết nối do thiên tai hoặc tấn công mạng. Sự việc này đáng chú ý vì phản ánh mức độ chủ động phòng thủ ngày càng cao trước các rủi ro công nghệ và an ninh phi truyền thống."
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Những tỷ phú AI thắng lớn và thua đậm năm 2026",
-"link": "https://vnexpress.net/nhung-ty-phu-ai-thang-lon-va-thua-dam-nam-2026-5160594.html",
-"date": "2026-12-27T05:00:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/26/ap25129687588224-1798301166-5312-1798303176.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=hpTiQa0QnKBuiJW06Zzx8w",
-"desc": "Cùng đầu tư AI, Elon Musk, Jeff Bezos, Michael Dell có thêm hơn 520 tỷ USD, còn Larry Ellison mất một phần ba tài sản năm nay.",
-"sum": "Năm 2026 chứng kiến sự phân hóa mạnh mẽ trong giới tỷ phú đầu tư vào trí tuệ nhân tạo (AI). Tin này đáng chú ý khi Elon Musk, Jeff Bezos và Michael Dell kiếm thêm hơn 520 tỷ USD, trong khi Larry Ellison lại mất một phần ba tài sản."
 },
 {
 "lang": "en",
@@ -1153,17 +1432,6 @@
 "vd": "You can make a cash withdrawal at the ATM. (Bạn có thể rút tiền mặt tại cây ATM.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "econ",
-"src": "Tuổi Trẻ Kinh doanh",
-"title": "Tin tức sáng 27-12: Một doanh nghiệp bất động sản chi hơn 11.000 tỉ đồng mua lại trái phiếu trước hạn",
-"link": "https://tuoitre.vn/tin-tuc-sang-27-12-mot-doanh-nghiep-bat-dong-san-chi-hon-11000-ti-dong-mua-lai-trai-phieu-truoc-han-100261226164044347.htm",
-"date": "2026-12-27T04:01:00+07:00",
-"img": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/qdi0568-1790813704011436725660-107-0-1707-2560-crop-17982894941421750816072.jpg",
-"desc": "Một số tin tức đáng chú ý: Viconship muốn mua 49% cổ phần một doanh nghiệp tại Hải Phòng; TP.HCM củng cố mạng lưới chăm sóc mắt ngay từ tuyến cơ sở; UBND TP.HCM chỉ đạo tăng cường an toàn lao động...",
-"sum": "Bản tin sáng 27-12 điểm qua việc một doanh nghiệp bất động sản chi hơn 11.000 tỉ đồng mua lại trái phiếu trước hạn cùng nhiều tin tức kinh tế khác. Tin này đáng chú ý vì cập nhật các chuyển động quan trọng của doanh nghiệp và thị trường."
 },
 {
 "lang": "en",
@@ -1344,17 +1612,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "Kim cương nhân tạo Trung Quốc bóp nghẹt thị trường toàn cầu",
-"link": "https://vnexpress.net/kim-cuong-nhan-tao-trung-quoc-bop-nghet-thi-truong-toan-cau-5160593.html",
-"date": "2026-12-27T00:30:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/26/screenshot-1798299058-9554-1798299072.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=p656Mv8qyzGWowV86ov_Wg",
-"desc": "Các công ty Trung Quốc ồ ạt sản xuất kim cương nhân tạo giá rẻ, làm lung lay ngành hàng xa xỉ vốn dựa vào sự khan hiếm.",
-"sum": "Các công ty Trung Quốc đang ồ ạt sản xuất kim cương nhân tạo với giá rẻ để cung cấp ra thị trường. Tin này đáng chú ý vì xu hướng này đang làm lung lay ngành hàng xa xỉ vốn lâu nay dựa vào tính khan hiếm."
-},
-{
 "lang": "en",
 "topic": "philo",
 "src": "The Marginalian",
@@ -1428,97 +1685,14 @@
 },
 {
 "lang": "vi",
-"topic": "econ",
-"src": "VnExpress Kinh doanh",
-"title": "HoSE bổ sung 22 cổ phiếu HNX vào bảng chính từ 28/12",
-"link": "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html",
-"date": "2026-12-27T00:05:00+07:00",
-"img": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/26/233A7365-9571-1798281278.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=35yTMUDVqQE9pj8NnReNoQ",
-"desc": "22 cổ phiếu HNX được xếp vào bảng chính (prime board) sau khi hợp nhất với HoSE, tương đương hơn 7% số mã từng giao dịch trên sàn Hà Nội.",
-"sum": "HoSE sẽ bổ sung 22 cổ phiếu từ sàn HNX vào bảng chính kể từ ngày 28/12 sau quá trình hợp nhất. Tin này đáng chú ý khi số mã này tương đương hơn 7% tổng số cổ phiếu từng giao dịch tại Hà Nội."
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "How Big Five personality traits relate to intimacy after 60",
-"link": "https://www.psypost.org/how-both-partners-personalities-relate-to-sex-lives-in-older-adulthood/",
-"date": "2026-12-27T00:00:48+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2025/12/happy-old-couple.jpg",
-"desc": "A study of 953 older couples suggests that both partners’ personality traits are linked to how often they have sex, how satisfying it feels, and the sexual problems they encounter later in life.",
-"sum": "Nghiên cứu khám phá cách các đặc điểm tính cách lớn liên quan đến sự thân mật sau tuổi 60. Điều này đáng chú ý vì nó làm sáng tỏ đời sống tình cảm và tình dục ở người cao tuổi.",
-"tvi": "Cách năm đặc điểm tính cách lớn liên quan đến sự thân mật sau tuổi 60",
-"ldvi": "Một nghiên cứu trên 953 cặp đôi lớn tuổi cho thấy đặc điểm tính cách của cả hai đối tác đều liên quan đến tần suất quan hệ tình dục, cảm giác thỏa mãn và các vấn đề tình dục họ gặp phải sau này trong đời.",
-"words": [
-{
-"w": "trait",
-"ipa": "/treɪt/",
-"loai": "danh từ",
-"nghia": "đặc điểm tính cách",
-"vd": "Patience is a key leadership trait. (Kiên nhẫn là một đặc điểm lãnh đạo quan trọng.)"
-},
-{
-"w": "intimacy",
-"ipa": "/ˈɪntəməsi/",
-"loai": "danh từ",
-"nghia": "sự thân mật",
-"vd": "Emotional intimacy is vital in marriage. (Sự thân mật về mặt cảm xúc là rất quan trọng trong hôn nhân.)"
-},
-{
-"w": "encounter",
-"ipa": "/ɪnˈkaʊntər/",
-"loai": "động từ",
-"nghia": "gặp phải, đối mặt",
-"vd": "We encountered several problems. (Chúng tôi đã gặp phải một số vấn đề.)"
-}
-]
-},
-{
-"lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "AI đảo lộn cuộc chơi của giới săn lỗi bảo mật",
 "link": "https://vnexpress.net/ai-dao-lon-cuoc-choi-cua-gioi-san-loi-bao-mat-5159029.html",
 "date": "2026-12-27T00:00:00+07:00",
 "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/22/VNEAI-1797936981-1833-1797937090.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GV3voyzUIf5F7zWZVfwJMA",
 "desc": "Cơn \"đại hồng thủy\" lỗ hổng do AI tạo ra đang đẩy cả thợ săn tiền thưởng lẫn đội ngũ bảo trì phần mềm vào vòng xoáy áp lực mới.",
 "sum": "Trí tuệ nhân tạo đang tạo ra lượng lớn lỗ hổng bảo mật, đẩy cả thợ săn tiền thưởng và đội ngũ bảo trì vào áp lực mới. Tin này đáng chú ý vì AI đang làm thay đổi hoàn toàn cách thức hoạt động của giới săn lỗi bảo mật."
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Trust in Trump emerges as one of the strongest predictors of belief in a vaccine-autism link",
-"link": "https://www.psypost.org/trust-in-trump-emerges-as-one-of-the-strongest-predictors-of-belief-in-a-vaccine-autism-link/",
-"date": "2026-12-26T22:00:07+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2025/02/woman-mother-rejecting-vaccine-antivax.jpg",
-"desc": "About 1 in 4 Americans believe childhood vaccines can raise the risk of autism. A survey of more than 30,000 adults found that trust in Donald Trump was one of the strongest predictors of holding that belief.",
-"sum": "Nghiên cứu chỉ ra niềm tin vào Donald Trump là yếu tố dự báo mạnh mẽ tình trạng tin rằng vaccine gây tự kỷ. Phát hiện này đáng chú ý vì nó cho thấy yếu tố chính trị có ảnh hưởng lớn đến quan y tế cộng đồng.",
-"tvi": "Niềm tin vào Trump nổi ên là yếu tố dự báo mạnh mẽ về niềm tin vào mối liên hệ giữa vaccine và tự kỷ",
-"ldvi": "Khoảng 1 trong 4 người Mỹ tin rằng vaccine trẻ em có thể làm tăng nguy cơ tự kỷ. Một khảo sát với hơn 30.000 người trưởng thành phát hiện ra rằng niềm tin vào Donald Trump là một trong những yếu tố dự báo mạnh mẽ nhất cho quan điểm đó.",
-"words": [
-{
-"w": "predictor",
-"ipa": "/prɪˈdɪktər/",
-"loai": "danh từ",
-"nghia": "yếu tố dự báo",
-"vd": "Education is a key predictor of success. (Giáo dục là yếu tố dự báo thành công quan trọng.)"
-},
-{
-"w": "autism",
-"ipa": "/ˈɔːtɪzəm/",
-"loai": "danh từ",
-"nghia": "bệnh tự kỷ",
-"vd": "Early diagnosis helps children with autism. (Chẩn đoán sớm giúp ích cho trẻ tự kỷ.)"
-},
-{
-"w": "survey",
-"ipa": "/ˈsɜːrveɪ/",
-"loai": "danh từ",
-"nghia": "cuộc khảo sát",
-"vd": "The survey results were surprising. (Kết quả khảo sát rất đáng ngạc nhiên.)"
-}
-]
 },
 {
 "lang": "en",
@@ -1552,42 +1726,6 @@
 "loai": "danh từ",
 "nghia": "sự sàng lọc, tầm soát",
 "vd": "Regular screening saves lives. (Tầm soát thường xuyên cứu sống con người.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "mind",
-"src": "PsyPost",
-"title": "Stanford scientists pinpoint two gut molecules tied to brain aging processes",
-"link": "https://www.psypost.org/stanford-scientists-pinpoint-two-gut-molecules-tied-to-brain-aging-processes/",
-"date": "2026-12-26T20:00:57+07:00",
-"img": "https://www.psypost.org/wp-content/uploads/2026/12/gut-bacteria.jpg",
-"desc": "Two chemicals linked to gut bacteria that tend to rise in blood with age changed how genes behave in mouse brains, according to a Stanford study in Nature Microbiology. One also slowed movement in male mice.",
-"sum": "Các nhà khoa học Stanford xác định hai phân tử đường ruột gắn liền với quá trình lão hóa não bộ. Nghiên cứu này đáng chú ý vì mở ra hướng hiểu mới về cách vi khuẩn đường ruột ảnh hưởng đến não.",
-"tvi": "Các nhà khoa học Stanford xác định hai phân tử đường ruột gắn liền với quá trình lão hóa não",
-"ldvi": "Hai hóa chất liên quan đến vi khuẩn đường ruột có xu hướng tăng trong máu theo tuổi tác đã làm thay đổi cách hành xử của gene trong não chuột, theo một nghiên cứu của Stanford trên tạp chí Nature Microbiology. Một chất cũng làm chậm chuyển động ở chuột đực.",
-"words": [
-{
-"w": "pinpoint",
-"ipa": "/ˈpɪnpɔɪnt/",
-"loai": "động từ",
-"nghia": "xác định chính xác",
-"vd": "The test can pinpoint the exact cause. (Bài kiểm tra có thể xác định chính xác nguyên nhân.)"
-},
-{
-"w": "molecule",
-"ipa": "/ˈmɑːlɪkjuːl/",
-"loai": "danh từ",
-"nghia": "phân tử",
-"vd": "Water is made of tiny molecules. (Nước được cấu tạo từ các phân tử nhỏ.)"
-},
-{
-"w": "bacteria",
-"ipa": "/bækˈtɪriə/",
-"loai": "danh từ",
-"nghia": "vi khuẩn",
-"vd": "Some bacteria are good for health. (Một số vi khuẩn tốt cho sức khỏe.)"
 }
 ]
 },
@@ -1708,8 +1846,8 @@
 },
 {
 "lang": "vi",
-"topic": "tech",
-"src": "VnExpress Số hóa",
+"topic": "sci",
+"src": "VnExpress Khoa học",
 "title": "Honor X9e Pro - điện thoại có dung lượng pin cao nhất",
 "link": "https://vnexpress.net/honor-x9e-pro-dien-thoai-co-dung-luong-pin-cao-nhat-5160250.html",
 "date": "2026-12-26T19:00:00+07:00",
@@ -2241,17 +2379,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "VNeID thêm tiện ích tìm lộ trình, đặt vé phương tiện giao thông",
-"link": "https://vnexpress.net/vneid-them-tien-ich-tim-lo-trinh-dat-ve-phuong-tien-giao-thong-5160282.html",
-"date": "2026-12-25T18:34:14+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-wm1-lq-07932-2-1798195029-7842-1798195673.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EYZgSKmeC0Gj0xM9aggkzw",
-"desc": "Nền tảng giao thông tập trung trên VNeID cho phép người dân tìm lộ trình liên hoàn, tra cứu và đặt vé nhiều loại phương tiện, hướng tới kết nối các chặng di chuyển trên một ứng dụng.",
-"sum": "Ứng dụng VNeID bổ sung tiện ích tìm lộ trình liên hoàn và đặt vé nhiều loại phương tiện giao thông. Tin đáng chú ý vì giúp người dân dễ dàng kết nối các chặng di chuyển chỉ trên một nền tảng."
-},
-{
 "lang": "en",
 "topic": "tech",
 "src": "Ars Technica",
@@ -2288,17 +2415,6 @@
 ]
 },
 {
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Tác nhân AI tự bịa dữ liệu cho hacker khi được giao trộm tiền",
-"link": "https://vnexpress.net/tac-nhan-ai-tu-bia-du-lieu-cho-hacker-khi-duoc-giao-trom-tien-5160072.html",
-"date": "2026-12-25T17:00:00+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/582abf3ba9446a22f036fb13800d1b-3151-2415-1798172318.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=adHaJDzCywgSfuN29ItePQ",
-"desc": "Các đoạn hội thoại do Microsoft thu thập cho thấy hacker sử dụng AI để tấn công mạng với chi phí thấp, nhưng cũng gặp sự cố hài hước.",
-"sum": "Hacker dùng AI để tấn công mạng với chi phí thấp nhưng lại gặp sự cố tự bịa dữ liệu. Tin này đáng chú ý vì phơi bày mặt hạn chế hài hước của tác nhân AI khi thực hiện nhiệm vụ phạm pháp."
-},
-{
 "lang": "en",
 "topic": "tech",
 "src": "MIT Technology Review",
@@ -2332,17 +2448,6 @@
 "vd": "Many insects are active in summer. (Nhiều loài côn trùng hoạt động vào mùa hè.)"
 }
 ]
-},
-{
-"lang": "vi",
-"topic": "sci",
-"src": "VnExpress Khoa học",
-"title": "Giải thưởng 'Make in Vietnam' 2026 trao tại Diễn đàn kinh tế số",
-"link": "https://vnexpress.net/giai-thuong-make-in-vietnam-2026-trao-tai-dien-dan-kinh-te-so-5160245.html",
-"date": "2026-12-25T16:50:17+07:00",
-"img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/minh-hoa-1798189956-2922-1798190030.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jD9AY8tR4bSNnHcwRkSpNw",
-"desc": "Lễ trao Giải thưởng Make in Vietnam 2026 cho các sản phẩm công nghệ số xuất sắc do doanh nghiệp Việt sáng tạo, thiết kế và phát triển, diễn ra ngày 28/12 tại Đà Nẵng.",
-"sum": "Lễ trao giải 'Make in Vietnam' 2026 diễn ra tại Đà Nẵng để tôn vinh các sản phẩm công nghệ số Việt Nam. Sự kiện này đáng chú ý vì ghi nhận những sáng tạo công nghệ xuất sắc do doanh nghiệp nội địa phát triển."
 },
 {
 "lang": "vi",
@@ -3043,327 +3148,6 @@
 },
 {
 "lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "In Memoriam: Our top 12 Clint Eastwood films",
-"link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-"date": "2026-12-24T06:10:59+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
-"desc": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-"sum": "Ars Technica tri ân cố diễn viên kiêm đạo diễn lừng danh Clint Eastwood qua một danh sách các bộ phim yêu thích. Bài viết đáng chú ý vì tổng hợp những tác phẩm xuất sắc nhất của một tên tuổi lớn.",
-"tvi": "Tưởng niệm: Clint Eastwood",
-"ldvi": "Ars tri ân nam diễn viên kiêm đạo diễn quá cố vĩ đại bằng một tá bộ phim Eastwood yêu thích của chúng tôi.",
-"words": [
-{
-"w": "tribute",
-"ipa": "/ˈtrɪbjuːt/",
-"loai": "danh từ",
-"nghia": "lời ca tụng, sự tri ân",
-"vd": "They paid tribute to the great actor. (Họ đã tri ân nam diễn viên vĩ đại.)"
-},
-{
-"w": "late",
-"ipa": "/leɪt/",
-"loai": "tính từ",
-"nghia": "quá cố, mới mất",
-"vd": "The late director left many masterpieces. (Vị đạo diễn quá cố đã để lại nhiều kiệt tác.)"
-},
-{
-"w": "director",
-"ipa": "/dəˈrektər/",
-"loai": "danh từ",
-"nghia": "đạo diễn",
-"vd": "He is a famous film director. (Ông ấy là một đạo diễn phim nổi tiếng.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-"link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-"date": "2026-12-24T05:19:38+07:00",
-"desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-"sum": "Sam Altman đề xuất thành lập một cơ quan liên bang mới và cho rằng sự an toàn của AI đòi hỏi sự chú ý từ chính phủ. Tin này đáng chú ý vì phản ánh mối lo ngại của giới công nghệ về việc các mô hình AI đang vượt trội hơn con người.",
-"tvi": "Sam Altman đề xuất cơ quan liên bang mới, nói rằng an toàn AI 'cần sự quan tâm của chính phủ liên bang'",
-"ldvi": "\"Các mô hình giờ đây thông minh hơn con người ở một số khía cạnh quan trọng,\" Altman viết trong một bài đăng trên X.",
-"words": [
-{
-"w": "propose",
-"ipa": "/prəˈpəʊz/",
-"loai": "động từ",
-"nghia": "đề xuất",
-"vd": "He proposed a new solution. (Anh ấy đã đề xuất một giải pháp mới.)"
-},
-{
-"w": "federal",
-"ipa": "/ˈfedərəl/",
-"loai": "tính từ",
-"nghia": "thuộc liên bang",
-"vd": "The federal government passed a new law. (Chính phủ liên bang đã thông qua một đạo luật mới.)"
-},
-{
-"w": "agency",
-"ipa": "/ˈeɪdʒənsi/",
-"loai": "danh từ",
-"nghia": "cơ quan, ốpency",
-"vd": "She works for a government agency. (Cô ấy làm việc cho một cơ quan chính phủ.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "econ",
-"src": "NPR Business",
-"title": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
-"link": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-"date": "2026-12-24T05:08:51+07:00",
-"img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085763",
-"desc": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-"sum": "Bài viết giải thích về nền kinh tế liên kết đằng sau doanh thu của các hướng dẫn mua quà tặng và rác phẩm mua sắm. Điều này đáng chú ý vì nó bóc trần cách các bài viết gợi ý quà tặng ngày càng nở rộ và đắt đỏ nhằm trục lợi.",
-"tvi": "Những điều cần biết về nền kinh tế liên kết đằng sau doanh thu hướng dẫn quà tặng và rác mua sắm",
-"ldvi": "Nếu các hướng dẫn quà tặng có vẻ ngày càng xuất hiện nhiều hơn và đắt đỏ hơn, chúng tôi muốn giới thiệu cho bạn về nền kinh tế liên kết đằng sau sự trỗi dậy của doanh thu hướng dẫn quà tặng và rác mua sắm.",
-"words": [
-{
-"w": "affiliate",
-"ipa": "/əˈfɪliət/",
-"loai": "tính từ",
-"nghia": "liên kết, chi nhánh",
-"vd": "They joined an affiliate marketing program. (Họ tham gia một chương trình tiếp thị liên kết.)"
-},
-{
-"w": "proliferate",
-"ipa": "/prəˈlɪfəreɪt/",
-"loai": "động từ",
-"nghia": "sinh sôi nảy nở, tăng nhanh",
-"vd": "Fast food restaurants proliferate in the city. (Các nhà hàng thức ăn nhanh mọc lên như nấm ở thành phố.)"
-},
-{
-"w": "revenue",
-"ipa": "/ˈrevənuː/",
-"loai": "danh từ",
-"nghia": "doanh thu",
-"vd": "The company's revenue increased this year. (Doanh thu của công ty đã tăng trong năm nay.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-"link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-"date": "2026-12-24T04:00:50+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
-"desc": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-"sum": "SpaceX đã chi tiết hóa các hạn chế đối quang phổ Starlink tại Ukraine khi đối mặt với các cuộc điều tra từ quốc hội Mỹ. Thông tin này làm rõ thỏa thuận giữa công ty và không quân Mỹ.",
-"tvi": "Đối mặt với các cuộc điều tra của quốc hội, SpaceX nêu chi tiết các hạn chế đối với Starlink ở Ukraine",
-"ldvi": "SpaceX cho biết Không quân đã đồng ý với các hạn chế của họ đối với liên lạc máy bay không người lái của Ukraine.",
-"words": [
-{
-"w": "inquiries",
-"ipa": "/ɪnˈkwaɪriz/",
-"loai": "danh từ",
-"nghia": "các cuộc điều tra",
-"vd": "The company faces several inquiries. (Công ty đang đối mặt với một số cuộc điều tra.)"
-},
-{
-"w": "restrictions",
-"ipa": "/rɪˈstrɪkʃnz/",
-"loai": "danh từ",
-"nghia": "các hạn chế",
-"vd": "New restrictions were applied. (Các hạn chế mới đã được áp dụng.)"
-},
-{
-"w": "agreed",
-"ipa": "/əˈɡriːd/",
-"loai": "động từ",
-"nghia": "đồng ý",
-"vd": "They agreed with the plan. (Họ đã đồng ý với kế hoạch.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "One of the most intricate planetary missions ever stung by its own complexity",
-"link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-"date": "2026-12-24T02:00:10+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
-"desc": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-"sum": "Sứ mệnh hành tinh phức tạp BepiColombo gặp sự cố khi không thể vứt bỏ khiên chống nắng. Tuy nhiên, sự cố này có thể ít ảnh hưởng đến kết quả khoa học thu được.",
-"tvi": "Một trong những sứ mệnh hành tinh phức tạp nhất từng gặp rắc rối bởi chính sự phức tạp của nó",
-"ldvi": "Việc BepiColombo không thể loại bỏ khiên chống nắng có thể có tác động hạn chế đối với kết quả khoa học.",
-"words": [
-{
-"w": "intricate",
-"ipa": "/ˈɪntrɪkət/",
-"loai": "tính từ",
-"nghia": "phức tạp, rắc rối",
-"vd": "It is an intricate design. (Đó là một thiết kế phức tạp.)"
-},
-{
-"w": "complexity",
-"ipa": "/kəmˈpleksəti/",
-"loai": "danh từ",
-"nghia": "sự phức tạp",
-"vd": "The complexity of the system is high. (Độ phức tạp của hệ thống rất cao.)"
-},
-{
-"w": "impacts",
-"ipa": "/ˈɪmpækts/",
-"loai": "danh từ",
-"nghia": "các tác động",
-"vd": "It has minor impacts. (Nó có các tác động nhỏ.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-"link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-"date": "2026-12-24T01:51:10+07:00",
-"desc": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-"sum": "Tại Anthropic, các tác tử AI đang tự vận hành phần lớn công việc khiến con người phải vất vả bắt kịp. Tin này phản ánh xu hướng tự động hóa mạnh mẽ trong các phòng thí nghiệm AI tiên phong.",
-"tvi": "Bên trong Anthropic, các tác tử AI vận hành mọi thứ và con người đang cố gắng bắt kịp",
-"ldvi": "Anthropic, công ty AI đại chúng đầu tiên, được vận hành bởi hàng chục nghìn tác tử trong khi con người chật vật bắt kịp, theo các nhân viên và hai báo cáo mới từ các nhà nghiên cứu độc lập thâm nhập vào phòng thí nghiệm tiên phong này.",
-"words": [
-{
-"w": "run the show",
-"ipa": "/rʌn ðə ʃoʊ/",
-"loai": "cụm thành ngữ",
-"nghia": "nắm quyền điều khiển, vận hành",
-"vd": "She runs the show here. (Cô ấy nắm quyền điều khiển ở đây.)"
-},
-{
-"w": "struggle",
-"ipa": "/ˈstrʌɡl/",
-"loai": "động từ",
-"nghia": "chật vật, đấu tranh",
-"vd": "They struggle to finish on time. (Họ chật vật để hoàn thành đúng hạn.)"
-},
-{
-"w": "frontier",
-"ipa": "/frʌnˈtɪər/",
-"loai": "danh từ",
-"nghia": "tiên phong, biên giới",
-"vd": "This is frontier research. (Đây là nghiên cứu tiên phong.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-"link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-"date": "2026-12-24T01:30:32+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
-"desc": "Without good prompts, AI writes too many words too quickly.",
-"sum": "Một thẩm phán Anh gợi ý nên dùng câu lệnh tốt hơn để tránh từ ngữ Mỹ khi đối mặt với quá nhiều phàn nàn từ AI. Điều này phản ánh thách thức trong việc kiểm soát văn bản do AI tạo ra quá nhanh.",
-"tvi": "\"Tránh các từ ngữ Mỹ\": Ngập chìm trong khiếu nại về AI, thẩm phán Anh đề xuất các câu lệnh tốt hơn",
-"ldvi": "Nếu không có các câu lệnh tốt, AI viết quá nhiều từ quá nhanh.",
-"words": [
-{
-"w": "Drowning",
-"ipa": "/ˈdraʊnɪŋ/",
-"loai": "động từ",
-"nghia": "chìm đắm, ngập chìm",
-"vd": "He is drowning in paperwork this week. (Anh ấy đang ngập chìm trong giấy tờ tuần này.)"
-},
-{
-"w": "suggests",
-"ipa": "/səɡˈdʒɛsts/",
-"loai": "động từ",
-"nghia": "đề xuất, gợi ý",
-"vd": "The manager suggests a new strategy. (Người quản lý đề xuất một chiến lược mới.)"
-},
-{
-"w": "complaints",
-"ipa": "/kəmˈpleɪnts/",
-"loai": "danh từ",
-"nghia": "lời phàn nàn, khiếu nại",
-"vd": "The company received many complaints from customers. (Công ty nhận được nhiều khiếu nại từ khách hàng.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "ai",
-"src": "TechCrunch AI",
-"title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-"link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-"date": "2026-12-24T01:12:10+07:00",
-"desc": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-"sum": "Palo Alto Networks sẽ mua lại Terra Security để giải quyết các mối đe dọa bảo mật AI. Động thái này rất đáng chú ý vì giúp các tổ chức vá lỗi bảo mật trước khi bị kẻ tấn công lợi dụng.",
-"tvi": "Palo Alto Networks thâu tóm Terra Security để giải quyết các mối đe dọa bảo mật AI",
-"ldvi": "Palo Alto Networks cho biết thương vụ mua lại sẽ giúp các tổ chức vá các lỗi bảo mật trước khi những kẻ tấn công AI có thể khai thác chúng.",
-"words": [
-{
-"w": "acquire",
-"ipa": "/əˈkwaɪər/",
-"loai": "động từ",
-"nghia": "mua lại, thâu tóm",
-"vd": "The tech giant plans to acquire the startup. (Gã khổng lồ công nghệ dự định mua lại startup này.)"
-},
-{
-"w": "patch",
-"ipa": "/pætʃ/",
-"loai": "động từ",
-"nghia": "vá lỗi phần mềm",
-"vd": "Developers released an update to patch the security flaw. (Nhà phát triển đã phát hành bản cập nhật để vá lỗ hổng bảo mật.)"
-},
-{
-"w": "exploit",
-"ipa": "/ɪkˈsplɔɪt/",
-"loai": "động từ",
-"nghia": "khai thác, lợi dụng",
-"vd": "Hackers look for vulnerabilities to exploit. (Tin tặc tìm kiếm các điểm yếu để khai thác.)"
-}
-]
-},
-{
-"lang": "en",
-"topic": "tech",
-"src": "Ars Technica",
-"title": "Hundreds of papers include randomly generated data",
-"link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-"date": "2026-12-24T00:50:51+07:00",
-"img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
-"desc": "Only a subset of cases present the random data as genuine, though.",
-"sum": "Hàng trăm bài báo khoa học chứa dữ liệu được tạo ngẫu nhiên một cách đáng ngờ. Vấn đề này rất đáng chú ý vì nó đe dọa trực tiếp đến tính trung thực và độ tin cậy của nghiên cứu học thuật.",
-"tvi": "Hàng trăm bài báo bao gồm dữ liệu được tạo ngẫu nhiên",
-"ldvi": "Tuy nhiên, chỉ một tập hợp nhỏ các trường hợp trình bày dữ liệu ngẫu nhiên là hàng thật.",
-"words": [
-{
-"w": "subset",
-"ipa": "/ˈsʌb.sɛt/",
-"loai": "Danh từ",
-"nghia": "Tập hợp con, một phần nhỏ",
-"vd": "Only a subset of the data was analyzed. (Chỉ một phần nhỏ dữ liệu được phân tích.)"
-},
-{
-"w": "genuine",
-"ipa": "/ˈdʒɛn.ju.ɪn/",
-"loai": "Tính từ",
-"nghia": "Thật, chính hãng, chân thật",
-"vd": "The painting is a genuine Picasso. (Bức tranh là một tác phẩm Picasso thật.)"
-},
-{
-"w": "randomly",
-"ipa": "/ˈræn.dəm.li/",
-"loai": "Trạng từ",
-"nghia": "Một cách ngẫu nhiên",
-"vd": "The numbers were chosen randomly. (Các con số được chọn một cách ngẫu nhiên.)"
-}
-]
-},
-{
-"lang": "en",
 "topic": "mind",
 "src": "Greater Good",
 "title": "Can You Get Happier and More Resilient in One Month?",
@@ -3986,12 +3770,12 @@
 ],
 "digest": {
 "points": [
-"Cú bắt kép Starship đang thúc đẩy mạnh mẽ tham vọng chinh phục Mặt Trăng của NASA. (VnExpress Số hóa)",
-"Hãng xe điện Trung Quốc đang tạo ra áp lực cạnh tranh hiện hữu đối với thị trường Mỹ. (The Verge)",
-"SpaceX vừa nhận bằng sáng chế công nghệ dùng tia laser để giảm nghẽn mạng 4G. (Tuổi Trẻ Nhịp sống số)",
-"Công ty robot 2 năm tuổi của ông Phạm Nhật Vượng vừa bán lượng hàng lớn cho VinFast. (VnExpress Kinh doanh)",
-"Bề mặt da người là cảm hứng để tạo ra lớp phủ mới chống cháy và chống nước hiệu quả. (ScienceDaily)"
+"Starlink Mini vừa bán tại Việt Nam đã có bản kế nhiệm (VnExpress Số hóa).",
+"PV GAS khởi công kho cảng LNG lớn nhất cả nước tại Hà Tĩnh (VnExpress Kinh doanh).",
+"Trung tâm dạy 400 robot hình người rửa bát (VnExpress Số hóa).",
+"Google bổ sung các biện pháp bảo vệ để ngăn chặn Gemini làm suy yếu mật mã (TechCrunch AI).",
+"Công ty robot 2 năm tuổi của ông Phạm Nhật Vượng bán 2 triệu USD hàng cho VinFast (VnExpress Kinh doanh)."
 ],
-"at": "2026-12-28T00:30:15+07:00"
+"at": "2026-12-28T08:35:29+07:00"
 }
 }
